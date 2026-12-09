@@ -1,0 +1,105 @@
+{
+ "PRICE": {
+  "WAT": [
+   10.99,
+   14.49
+  ],
+  "Otowatt": [
+   10.99,
+   13.99
+  ],
+  "Otopriz": [
+   9.9,
+   13.9
+  ],
+  "Trugo": [
+   9.95,
+   14.98
+  ],
+  "ZES": [
+   10.99,
+   16.49
+  ],
+  "Eşarj": [
+   9.9,
+   14.9
+  ],
+  "Voltrun": [
+   10.9,
+   13.9
+  ],
+  "Shell Recharge": [
+   12.99,
+   16.99
+  ],
+  "Astor": [
+   8.99,
+   10.9
+  ],
+  "Ovolt": [
+   9.99,
+   14.49
+  ]
+ },
+ "PSRC": {
+  "Trugo": {
+   "st": "ok",
+   "url": "trugo.com.tr/price",
+   "d": "7 Ara 2026",
+   "dc": "12,00–14,98"
+  },
+  "ZES": {
+   "st": "ok",
+   "url": "zes.net/tr/fiyatlandirma",
+   "d": "7 Ara 2026",
+   "dc": "12,99–16,49"
+  },
+  "Voltrun": {
+   "st": "ok",
+   "url": "voltrun.com/tr/tarifeler",
+   "d": "7 Ara 2026"
+  },
+  "Eşarj": {
+   "st": "ok",
+   "url": "esarj.com/fiyatlandirma",
+   "d": "7 Ara 2026",
+   "dc": "9,90–14,90"
+  },
+  "Shell Recharge": {
+   "st": "user",
+   "d": "6 Ara 2026",
+   "dc": "13,99 / 16,99",
+   "tier": 1
+  },
+  "Astor": {
+   "st": "ok",
+   "url": "astorsarj.com.tr",
+   "d": "7 Ara 2026"
+  },
+  "WAT": {
+   "st": "ok",
+   "url": "watmobilite.com/cozumler/kamusal-alanlar",
+   "d": "7 Ara 2026",
+   "ac": "9,99–10,99",
+   "dc": "11,99–14,49"
+  },
+  "Otowatt": {
+   "st": "ok",
+   "url": "otowatt.com.tr/tarifelerimiz",
+   "d": "7 Ara 2026"
+  },
+  "Otopriz": {
+   "st": "ok",
+   "url": "otopriz.com.tr/uyelik-ve-tarifeler",
+   "d": "7 Ara 2026",
+   "ac": "7,92–9,90",
+   "dc": "9,73–13,90"
+  },
+  "Ovolt": {
+   "st": "ok",
+   "url": "ovolt.com.tr",
+   "d": "7 Ara 2026",
+   "dc": "10,49–14,49"
+  }
+ }
+}

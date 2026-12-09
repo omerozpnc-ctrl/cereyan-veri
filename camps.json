@@ -1,0 +1,428 @@
+[
+ {
+  "id": "c_paraf",
+  "prov": "Halkbank",
+  "label": "Halkbank Paraf Doğal",
+  "card": "Paraf Doğal kredi kartı",
+  "anyNet": true,
+  "net": [],
+  "pct": 10,
+  "cap": 300,
+  "per": "Süresiz · her ay yeniden",
+  "ch": "SMS: SARJ yazıp 3404'e gönder",
+  "until": "",
+  "checked": "7 Ara 2026",
+  "terms": [
+   "Sadece Paraf Doğal kredi kartıyla yurt içi şarj harcamalarında geçerli.",
+   "Her ay en fazla 300 TL indirim.",
+   "Harcamadan önce Halkbank'ta kayıtlı numaradan SARJ yazıp 3404'e ücretsiz SMS gönder.",
+   "ParafPara ile yapılan işlemler, iptal ve iadeler kapsam dışı.",
+   "Halkbank koşulları değiştirme veya kampanyayı durdurma hakkını saklı tutar."
+  ],
+  "url": "https://www.paraf.com.tr/tr/parafi-taniyin/elektrikli-arac-sarj-istasyonu-indirimi.html"
+ },
+ {
+  "id": "c_paraf450",
+  "prov": "Halkbank",
+  "label": "Halkbank Paraf",
+  "card": "Paraf, Parafly, sanal ve ek kartlar",
+  "anyNet": true,
+  "net": [],
+  "pct": 0,
+  "fix": {
+   "min": 350,
+   "amt": 75
+  },
+  "cap": 450,
+  "per": "1–31 Aralık 2026",
+  "ch": "Paraf Mobil veya Halkbank Mobil › Hemen Katıl (harcamadan önce)",
+  "until": "2026-12-31",
+  "checked": "7 Ara 2026",
+  "terms": [
+   "Yurt içi şarj istasyonlarında tek seferde 350 TL ve üzeri harcamaya 75 TL ParafPara, toplam en fazla 450 TL.",
+   "Aynı gün aynı iş yerindeki 350 TL üzeri harcamalardan sadece ilki sayılır.",
+   "Harcamadan önce Paraf Mobil veya Halkbank Mobil'de Hemen Katıl'a bas; tüm Paraf kartların dahil olur.",
+   "Paraf Genç, Paraf Gençİz, banka kartları, ticari kartlar, Halkcard ve ParafPara ile ödemeler hariç."
+  ],
+  "url": "https://www.paraf.com.tr/tr/kampanyalar/akaryakit/elektrikli-arac-sarj-istasyonu-harcamalariniza-450-tl-parafpara11.html"
+ },
+ {
+  "id": "c_isbank",
+  "prov": "İş Bankası",
+  "label": "İş Bankası Maximum",
+  "card": "TROY logolu aidatlı bireysel İş Bankası kredi kartları",
+  "net": [
+   "360 Enerji",
+   "5 Şarj",
+   "Astor",
+   "Beefull",
+   "En Yakıt",
+   "Epsis",
+   "Eşarj",
+   "G-charge",
+   "Oncharge",
+   "RHG Enertürk",
+   "Tesla",
+   "Trugo",
+   "Uşarj",
+   "Vec",
+   "Voltla",
+   "Voltrun",
+   "WAT",
+   "ZES",
+   "Wattreise",
+   "Ovolt",
+   "Zeplin"
+  ],
+  "pct": 20,
+  "min": 400,
+  "maxTx": 3000,
+  "txCap": 100,
+  "cap": 500,
+  "per": "1 Aralık 2026 – 4 Ocak 2027",
+  "ch": "Maximum Mobil veya İşCep › Kampanyalar › KATIL (ödemeden önce veya sonra)",
+  "until": "2027-01-04",
+  "checked": "7 Ara 2026",
+  "terms": [
+   "Kampanyalı şarj ağlarında her 400 TL ve üzeri ödemeye %20 MaxiPuan; işlem başı en fazla 100 TL, toplam en fazla 500 TL.",
+   "400 TL altı ve 3.000 TL ve üzeri işlemler sayılmaz.",
+   "Sadece TROY logolu aidatlı bireysel İş Bankası kredi kartları. Ticari, aidatsız, Bankamatik, Nays ve MaxiPara kartlar hariç.",
+   "Kampanyalı ağlar: 360 Enerji, 5 Şarj, Astor, Beefull, En Yakıt, EPSIS, Eşarj, G-charge, Oncharge, RHG Enertürk, Tesla, Trugo, Uşarj, Vec, Voltla, Voltrun, WAT Mobilite, ZES, Wattreise, Ovolt, Zeplin.",
+   "MaxiPuanlar kampanya bitiminden sonraki 10 iş günü içinde yüklenir, son kullanım 28 Şubat 2027."
+  ],
+  "url": "https://www.maximum.com.tr/kampanyalar/elektrikli-sarj-istasyonlari-harcamalariniza-maxipuan-kampanyasi"
+ },
+ {
+  "id": "c_vakif",
+  "prov": "VakıfBank",
+  "label": "VakıfBank kredi kartı",
+  "card": "VakıfBank bireysel kredi kartları (ek ve sanal kart dahil)",
+  "net": [
+   "Trugo",
+   "ZES",
+   "CTG",
+   "En Yakıt",
+   "MyCharge",
+   "Voltrun",
+   "Hunat"
+  ],
+  "pct": 20,
+  "maxTx": 5000,
+  "cap": 300,
+  "per": "1–31 Aralık 2026",
+  "ch": "VakıfBank Mobil › Kartınla Kazan › Hemen Katıl (önce veya sonra)",
+  "until": "2026-12-31",
+  "checked": "7 Ara 2026",
+  "terms": [
+   "Seçili şarj istasyonlarındaki harcamaların %20'si ekstre indirimi, ayda en fazla 300 TL.",
+   "Geçerli ağlar: Trugo, ZES, CTG Elektrik, En Yakıt, MyCharge, Voltrun, Hunat Enerji.",
+   "5.000 TL ve üzeri işlemler, ticari kartlar, Bankomat ve Recycle Card hariç; mobil temassız ödeme hariç.",
+   "İndirim 6 Ocak 2027'de karta yansır. Express Card için katılım bedeli 9,99 TL."
+  ],
+  "url": "https://www.vakifkart.com.tr/kampanyalar/elektrikli-sarj-istasyonlarindan-harcamalariniza-20-indirim-41255"
+ },
+ {
+  "id": "c_vakifrec",
+  "prov": "VakıfBank",
+  "label": "VakıfBank Recycle Card",
+  "card": "VakıfBank Recycle Card",
+  "net": [
+   "Trugo",
+   "ZES",
+   "CTG",
+   "En Yakıt",
+   "MyCharge",
+   "Voltrun",
+   "Eşarj",
+   "Tesla",
+   "Solargize",
+   "RHG Enertürk",
+   "Ovolt",
+   "Sharz"
+  ],
+  "pct": 20,
+  "maxTx": 5000,
+  "cap": 500,
+  "per": "1–31 Aralık 2026",
+  "ch": "VakıfBank Mobil › Kartınla Kazan › Hemen Katıl (önce veya sonra)",
+  "until": "2026-12-31",
+  "checked": "7 Ara 2026",
+  "terms": [
+   "Sadece Recycle Card ile seçili şarj istasyonlarında %20 ekstre indirimi, ayda en fazla 500 TL.",
+   "Geçerli ağlar: Trugo, ZES, CTG Elektrik, En Yakıt, MyCharge, Voltrun, Eşarj, Tesla, Solargize, RHG Enertürk, Ovolt, Sharz.net.",
+   "5.000 TL ve üzeri işlemler, mobil temassız ödeme ve diğer VakıfBank kartları hariç.",
+   "İndirim 6 Ocak 2027'de karta yansır."
+  ],
+  "url": "https://www.vakifkart.com.tr/kampanyalar/recycle-card-ile-secili-elektrikli-sarj-istasyonlarindan-harcamalariniza-500-tl-indirim-41256"
+ },
+ {
+  "id": "c_ziraat",
+  "prov": "Ziraat Bankası",
+  "label": "Ziraat Bankkart",
+  "card": "Bireysel Bankkart kredi kartları (Jest, Prestij, Genç)",
+  "net": [
+   "Trugo",
+   "WAT",
+   "Eşarj",
+   "Astor",
+   "Petrol Ofisi",
+   "Voltrun",
+   "Otopriz",
+   "Otojet",
+   "En Yakıt",
+   "Zeplin",
+   "Tunçmatik",
+   "Mercury",
+   "RHG Enertürk"
+  ],
+  "pct": 20,
+  "cap": 750,
+  "per": "1–31 Aralık 2026",
+  "ch": "Bankkart Mobil veya bankkart.com.tr (ödemeden önce katıl)",
+  "until": "2026-12-31",
+  "checked": "7 Ara 2026",
+  "terms": [
+   "Bankkart'ın anlaşmalı şarj istasyonlarında Bankkart POS'undan yapılan her ödemenin %20'si kadar Jest Lira, toplam en fazla 750 TL.",
+   "Anlaşmalı ağlardan bazıları: Trugo, WAT Mobilite, Eşarj, Astor, Petrol Ofisi, Voltrun, Otopriz, Otojet, En Yakıt, Zeplin, Tunçmatik, Mercury Şarj, RHG Enertürk. Tam liste Bankkart sitesinde.",
+   "Ödemeden önce Bankkart Mobil'den veya bankkart.com.tr'den katıl. Sadece asıl kart sahibi katılabilir.",
+   "Bankkart Başak, Ticari, Business ve ücretsiz kartlar hariç."
+  ],
+  "url": "https://bankkart.com.tr/kampanyalar/akaryakit/elektrikli-sarj-istasyonlarinda-750-tl-jest-lira"
+ },
+ {
+  "id": "c_qnb",
+  "prov": "QNB",
+  "label": "QNB kredi kartı",
+  "card": "QNB bireysel kredi kartları (Miles&Smiles ve ticari hariç)",
+  "anyNet": true,
+  "net": [],
+  "pct": 0,
+  "fix": {
+   "min": 750,
+   "amt": 50
+  },
+  "cap": 500,
+  "per": "1–31 Aralık 2026",
+  "ch": "QNB Mobil › Kampanyalar veya SMS: SARJ yazıp 2273'e (harcamadan önce)",
+  "until": "2026-12-31",
+  "checked": "7 Ara 2026",
+  "terms": [
+   "Yurt içi şarj istasyonlarında her 750 TL ve üzeri harcamaya 50 TL ParaPuan, toplam en fazla 500 TL.",
+   "Aynı gün aynı iş yerindeki işlemlerden sadece ilki sayılır.",
+   "Harcamadan önce QNB Mobil'den, SARJ yazıp 2273'e SMS ile veya 0850 222 09 00'dan katıl.",
+   "ParaPuanlar 31 Ocak 2027'ye kadar kullanılabilir."
+  ],
+  "url": "https://www.qnbcard.com.tr/kampanyalar/elektrikli-arac-sarj-istasyonlarinda-500-tlye-varan-parapuan-kazanin-43761"
+ },
+ {
+  "id": "c_on",
+  "prov": "ON Dijital",
+  "label": "ON Kredi Kartı",
+  "card": "Fiziki veya sanal ON Kredi Kartı",
+  "anyNet": true,
+  "net": [],
+  "pct": 20,
+  "cap": 500,
+  "per": "1–31 Aralık 2026",
+  "ch": "ON Dijital › Hemen Katıl (ilk harcamadan önce)",
+  "until": "2026-12-31",
+  "checked": "7 Ara 2026",
+  "terms": [
+   "Şarj istasyonu harcamalarının %20'si nakit iade, toplam en fazla 500 TL.",
+   "İlk harcamadan önce ON Dijital uygulamasında Hemen Katıl'a bas.",
+   "Firmaların kendi cüzdan uygulamalarına para yükleme ve bakiye yüklemeleri hariç.",
+   "İade 5 iş gününde karta yansır."
+  ],
+  "url": "https://on.com.tr/on-kredi-karti-elektrikli-arac-sarj-kampanyasi",
+  "not": "7 Ara 2026 gece kontrolünde resmi sayfa açılamadı; son doğrulama tarihi korunuyor."
+ },
+ {
+  "id": "c_ykwat",
+  "prov": "Yapı Kredi",
+  "label": "Yapı Kredi Worldcard",
+  "card": "Yapı Kredi bireysel kredi kartları ve TLcard",
+  "net": [
+   "WAT"
+  ],
+  "pct": 0,
+  "fix": {
+   "min": 400,
+   "amt": 100
+  },
+  "cap": 435,
+  "per": "1–31 Aralık 2026",
+  "ch": "World Mobil > Hemen Katıl (ilk harcamadan önce)",
+  "until": "2026-12-31",
+  "checked": "7 Ara 2026",
+  "terms": [
+   "WAT Mobilite istasyonlarında tek seferde 400 TL ve üzeri şarja 100 TL Worldpuan; 4. harcamada 135 TL. Toplam en fazla 435 TL.",
+   "Aynı işyerinde günde sadece ilk harcama sayılır.",
+   "İlk harcamadan önce World Mobil uygulamasından Hemen Katıl'a bas.",
+   "Worldpuanlar 7 Ocak 2027'de yüklenir. VakıfBank, Albaraka, Anadolubank Worldcard'ları ve Business kartlar hariç."
+  ],
+  "url": "https://www.worldcard.com.tr/kampanyalar/worldun-35-yilina-ozel-wat-mobilitede-400-tl-ve-uzeri-harcamaya-435-tlye-varan-worldpuan-aralik"
+ },
+ {
+  "id": "c_garshell",
+  "prov": "Garanti BBVA",
+  "label": "Garanti BBVA Bonus",
+  "card": "Bonus, Bonus Genç, Money Bonus, Bonus Business (sanal ve ek dahil)",
+  "net": [
+   "Shell Recharge"
+  ],
+  "pct": 50,
+  "min": 500,
+  "cap": 750,
+  "per": "1–31 Aralık 2026",
+  "ch": "BonusFlaş › Hemen Katıl (ilk harcamadan önce) + Shell Recharge uygulaması",
+  "until": "2026-12-31",
+  "checked": "7 Ara 2026",
+  "terms": [
+   "Shell Recharge uygulamasından tek seferde 500 TL ve üzeri şarja %50 bonus.",
+   "Takvim gününde en fazla 1 kez bonus; kampanya boyunca toplam en fazla 750 TL bonus.",
+   "İlk harcamadan önce BonusFlaş'ta Hemen Katıl'a bas ve Shell Recharge Türkiye uygulamasına kayıt ol.",
+   "Altın Bonus, Bonus Paracard ve Bonus Flexi hariç. Bonuslar 5 Ocak – 5 Şubat 2027 arasında kullanılabilir."
+  ],
+  "url": "https://www.bonus.com.tr/kampanyalar/shell-recharge-bonus-kampanyasi"
+ },
+ {
+  "id": "c_garovolt",
+  "prov": "Garanti BBVA",
+  "label": "Garanti BBVA Bonus",
+  "card": "Bonus, Bonus Genç, Money Bonus, Bonus Business, Paracard (sanal ve ek dahil)",
+  "net": [
+   "Ovolt"
+  ],
+  "pct": 0,
+  "fix": {
+   "min": 350,
+   "amt": 75
+  },
+  "cap": 750,
+  "per": "1–31 Aralık 2026",
+  "ch": "BonusFlaş › Hemen Katıl (ilk harcamadan önce)",
+  "until": "2026-12-31",
+  "checked": "7 Ara 2026",
+  "terms": [
+   "Ovolt istasyonlarında veya Ovolt uygulamasında tek seferde 350 TL ve üzeri harcamaya 75 TL bonus.",
+   "Günde sadece ilk harcama sayılır; toplam en fazla 750 TL bonus.",
+   "İlk harcamadan önce BonusFlaş'ta Hemen Katıl'a bas. Ödeme Garanti BBVA POS'undan geçmeli.",
+   "Altın Bonus ve Bonus Flexi hariç. Bonuslar 5 Ocak – 5 Şubat 2027 arasında kullanılabilir."
+  ],
+  "url": "https://www.bonus.com.tr/kampanyalar/ovolt-akaryakit-bonus-kampanyasi"
+ },
+ {
+  "id": "c_vfred",
+  "prov": "Vodafone",
+  "label": "Vodafone Red",
+  "card": "Vodafone Red Premium ve Red Elite hattı",
+  "net": [
+   "ZES"
+  ],
+  "pct": 15,
+  "cap": 1000000000,
+  "capTxt": "Ayda 2 (Premium) veya 3 (Elite) şarj",
+  "per": "31 Aralık 2026'ya kadar",
+  "ch": "Vodafone Happy'den kodu al, Zes uygulamasında Profil › Kampanyalar › Kod Ekle",
+  "until": "2026-12-31",
+  "checked": "7 Ara 2026",
+  "terms": [
+   "ZES'in halka açık AC, DC ve HPC istasyonlarında kodla başlatılan her şarja %15 indirim.",
+   "Red Premium ayda 2 kez, Red Elite ayda 3 kez yararlanır. Kodlar tek kullanımlık.",
+   "Her şarjdan önce Vodafone Happy'den kodu al ve Zes uygulamasına tanımla. Zes üyeliği gerekir.",
+   "Solarşarj istasyonları ve kurumsal müşteriler hariç. Başka kampanyayla birleşmez."
+  ],
+  "url": "https://zes.net/tr/kampanyalar/vodafonered"
+ },
+ {
+  "id": "c_vfpay",
+  "prov": "Vodafone",
+  "label": "Vodafone Pay",
+  "card": "Vodafone Pay fiziksel veya sanal kart",
+  "net": [
+   "ZES"
+  ],
+  "pct": 15,
+  "cap": 500,
+  "per": "31 Aralık 2026'ya kadar",
+  "ch": "Vodafone Pay › Kampanyalar › Vodafone Pay ZES Kampanyası › Kampanyaya Katıl (önce)",
+  "until": "2026-12-31",
+  "checked": "7 Ara 2026",
+  "terms": [
+   "Vodafone Pay kartıyla ZES istasyonlarındaki her harcamaya %15 nakit iade, toplam en fazla 500 TL.",
+   "Harcamadan önce Vodafone Pay uygulamasında Kampanyaya Katıl'a bas.",
+   "Vodafone Pay'deki diğer kart kampanyalarıyla birleşmez."
+  ],
+  "url": "https://zes.net/tr/kampanyalar/vodafonepay"
+ },
+ {
+  "id": "c_wat",
+  "prov": "WAT Mobilite",
+  "all": true,
+  "net": [
+   "WAT"
+  ],
+  "pct": 10,
+  "cap": 1000000000,
+  "per": "Her salı · 29 Aralık 2026'ya kadar",
+  "ch": "WAT Mobilite Şarj uygulaması (kod gerekmez)",
+  "until": "2026-12-29",
+  "days": [
+   2
+  ],
+  "checked": "7 Ara 2026",
+  "terms": [
+   "Sadece salı günleri başlatılan şarjlarda: 8, 15, 22 ve 29 Aralık.",
+   "Tüm AC ve DC tarifelerde %10 indirim, otomatik uygulanır.",
+   "Şarj WAT Mobilite uygulamasından, uygulamaya kayıtlı kredi kartıyla başlatılmalı.",
+   "Sadece bireysel kullanıcılar; kurumsal ve filo hesapları hariç.",
+   "Sadece WAT istasyonlarında; roaming istasyonları hariç. Başka kampanyayla birleşmez."
+  ],
+  "url": "https://www.watmobilite.com/kampanyalar/watla-avantaji-katla-sali-mode-on"
+ },
+ {
+  "id": "c_otowatt",
+  "prov": "Otowatt",
+  "all": true,
+  "sel": true,
+  "net": [
+   "Otowatt"
+  ],
+  "pct": 25,
+  "cap": 1000000000,
+  "per": "24 Aralık 2026'ya kadar",
+  "ch": "Otomatik · indirimli fiyat ekranda görünür",
+  "until": "2026-12-24",
+  "checked": "6 Ara 2026",
+  "terms": [
+   "Sadece seçili 44 Otowatt DC hızlı şarj istasyonunda geçerli (liste Otowatt sitesinde ve uygulamasında).",
+   "Birim fiyattan %25 indirim; indirimli fiyat şarj başlamadan önce gösterilir.",
+   "Diğer indirim ve kampanyalarla birleşmez; birden fazla avantaj varsa en avantajlısı uygulanır."
+  ],
+  "url": "https://www.otowatt.com.tr/haber/secili-otowatt-istasyonlarinda-25-indirim-firsati",
+  "not": "7 Ara 2026 gece kontrolünde resmi sayfa açılamadı; son doğrulama tarihi korunuyor."
+ },
+ {
+  "id": "c_otopriz",
+  "prov": "Otopriz",
+  "all": true,
+  "lastDay": true,
+  "dcOnly": true,
+  "net": [
+   "Otopriz"
+  ],
+  "pct": 30,
+  "cap": 1000000000,
+  "per": "Her ayın son günü (31 Aralık)",
+  "ch": "Otomatik · kayıt veya kod gerekmez",
+  "until": "",
+  "checked": "7 Ara 2026",
+  "terms": [
+   "Her ayın son günü 00:00–23:59 arası Otopriz DC hızlı şarj cihazlarında %30 indirim. AC hariç.",
+   "Kayıt, kod veya aktivasyon gerekmez; indirim şarj sırasında otomatik uygulanır. Kullanım sınırı yok.",
+   "Kurumsal filo şarjlarında da geçerli. Başka kampanyalarla birleşmez.",
+   "Otopriz kampanyayı istediği zaman bitirebilir."
+  ],
+  "url": "https://otopriz.com.tr/kampanyalar/otopriz-gunu-kampanyasi/kampanya-detaylari"
+ }
+]

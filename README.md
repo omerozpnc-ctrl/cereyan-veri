@@ -7,4 +7,4 @@ Kaynaklar:
 - Fiyatlar: şarj firmalarının kendi resmi web siteleri
 - Kampanyalar: bankaların ve operatörlerin resmi kampanya sayfaları
 
-Veri her sabah 07:30'da otomatik güncellenir (`data.json`). Resmi kaynaktan okunamayan bilgi uydurulmaz; son doğrulanan değer, doğrulama tarihiyle birlikte gösterilir.
+Kampanya ve fiyatlar her sabah 07:12'de (İstanbul) resmi sayfalardan kontrol edilip `data.json`, `camps.json` ve `prices.json`'a yazılır. İstasyon listesi EPDK güncellemesiyle yenilenir. Resmi kaynaktan okunamayan bilgi uydurulmaz; son doğrulanan değer, doğrulama tarihiyle birlikte gösterilir.
