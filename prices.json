@@ -45,19 +45,19 @@
   "Trugo": {
    "st": "ok",
    "url": "trugo.com.tr/price",
-   "d": "10 Ara 2026",
+   "d": "11 Ara 2026",
    "dc": "12,00–14,98"
   },
   "ZES": {
    "st": "ok",
    "url": "zes.net/tr/fiyatlandirma",
-   "d": "10 Ara 2026",
+   "d": "11 Ara 2026",
    "dc": "12,99–16,49"
   },
   "Voltrun": {
    "st": "ok",
    "url": "voltrun.com/tr/tarifeler",
-   "d": "10 Ara 2026"
+   "d": "11 Ara 2026"
   },
   "Eşarj": {
    "st": "ok",
@@ -79,26 +79,26 @@
   "WAT": {
    "st": "ok",
    "url": "watmobilite.com/cozumler/kamusal-alanlar",
-   "d": "10 Ara 2026",
+   "d": "11 Ara 2026",
    "ac": "9,99–10,99",
    "dc": "11,99–14,49"
   },
   "Otowatt": {
    "st": "ok",
    "url": "otowatt.com.tr/tarifelerimiz",
-   "d": "10 Ara 2026"
+   "d": "11 Ara 2026"
   },
   "Otopriz": {
    "st": "ok",
    "url": "otopriz.com.tr/uyelik-ve-tarifeler",
-   "d": "10 Ara 2026",
+   "d": "11 Ara 2026",
    "ac": "7,92–9,90",
    "dc": "9,73–13,90"
   },
   "Ovolt": {
    "st": "ok",
    "url": "ovolt.com.tr",
-   "d": "10 Ara 2026",
+   "d": "11 Ara 2026",
    "dc": "10,49–14,49"
   }
  }
