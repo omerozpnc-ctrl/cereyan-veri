@@ -1,0 +1,4 @@
+{
+  "_aciklama": "Ham HTML'i eski fiyat gösteren veya otomatik ziyaretçiyi engelleyen siteler. Bu ağların fiyatı günlük bottan ALINMAZ; yalnızca tarayıcıda (JS çalıştıktan sonra) resmi sayfadan okunup buraya elle yazılır. Doğrulama 3 günden eskiyse uygulamada 'son bilinen fiyat' (st=no) olarak gösterilir.",
+  "Voltrun": {"price": [10.9, 13.9], "iso": "2026-12-11", "d": "11 Ara 2026", "url": "voltrun.com/tr/tarifeler"}
+}
