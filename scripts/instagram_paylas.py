@@ -1,13 +1,14 @@
 """Cereyan Instagram kuyruğu: sıradaki gönderiyi Instagram API (Instagram ile giriş) üzerinden paylaşır.
 
 Gizli değişken: IG_TOKEN (Instagram hesabının uzun ömürlü erişim anahtarı). Yoksa hiçbir şey yapmaz.
-Medya, GitHub Pages adresinden (herkese açık) Instagram'a verilir.
+Kuyruk ve medya ICERIK_DALI dalında durur; medya Instagram'a raw.githubusercontent adresinden verilir.
 """
 import json, os, sys, time, datetime, urllib.request, urllib.parse
 from zoneinfo import ZoneInfo
 
 API = "https://graph.instagram.com/v26.0"
-BASE = "https://omerozpnc-ctrl.github.io/cereyan-veri/instagram/medya/"
+DAL = os.environ.get("ICERIK_DALI", "main")
+BASE = f"https://raw.githubusercontent.com/omerozpnc-ctrl/cereyan-veri/{DAL}/instagram/medya/"
 KUYRUK = os.path.join(os.path.dirname(__file__), "..", "instagram", "kuyruk.json")
 
 
