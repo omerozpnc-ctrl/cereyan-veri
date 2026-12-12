@@ -1,0 +1,79 @@
+{
+ "not": "Sıradaki \"bekliyor\" gönderi, tarihi geldiğinde 20:30 (İstanbul) paylaşılır. dogrulama_gerekli olan gönderi, dogrulandi alanı o günün tarihi değilse paylaşılmaz ve sıra bekler.",
+ "gonderiler": [
+  {
+   "no": 3,
+   "tur": "foto",
+   "medya": "03.jpg",
+   "tarih": "2026-12-13",
+   "aciklama": "Cereyan'ı kullanmak 3 adım:\n1️⃣ Haritayı aç, yakındaki istasyonları gör.\n2️⃣ Ağların güncel kWh fiyatlarını karşılaştır.\n3️⃣ Kartını ve operatörünü seç, sana uyan kampanyayı gör.\n\nNe kadar tasarruf edeceğin seçtiğin istasyona ve kampanya koşullarına göre değişir; uygulama hesabı koşullarla birlikte gösterir.\n\n#elektrikliaraç #şarjistasyonu #elektrikliaraba #tasarruf #togg #cereyan",
+   "durum": "business_suite_planlandi"
+  },
+  {
+   "no": 4,
+   "tur": "reels",
+   "medya": "04.mp4",
+   "kapak": "04_kapak.jpg",
+   "tarih": "2026-12-14",
+   "aciklama": "Şarjdan önce 10 saniye: nerede, kaça, hangi kartla? ⏱️\n\nCereyan'ın Android sürümünden kısa bir tur. Çok yakında Google Play'de; teste katılmak için DM'den Gmail adresini gönder.\n\n#reels #elektrikliaraç #şarjistasyonu #elektrikliaraba #togg #cereyan",
+   "durum": "business_suite_planlandi",
+   "not": "Business Suite'te video yerine kapak görseli fotoğraf olarak planlandı; video ileride ayrı Reels olarak paylaşılacak."
+  },
+  {
+   "no": 5,
+   "tur": "foto",
+   "medya": "05.jpg",
+   "tarih": "2026-12-15",
+   "dogrulama_gerekli": true,
+   "dogrulama_kaynagi": "https://www.paraf.com.tr/tr/parafi-taniyin/elektrikli-arac-sarj-istasyonu-indirimi.html",
+   "dogrulandi": null,
+   "aciklama": "Kampanya örneği: Paraf Doğal ile şarja %10 indirim 💳\n\nParaf'ın resmi sitesindeki koşullar (11 Aralık 2026'da kontrol edildi):\n• Paraf Doğal kredi kartıyla yurt içinde yapılan elektrikli araç şarj istasyonu harcamalarında %10 indirim.\n• Bir müşteri ayda en fazla 300 TL indirim kazanabilir.\n• Katılım için SARJ yazıp 3404'e SMS gönder (Halkbank'a kayıtlı numarandan, ücretsiz). İndirim, katıldıktan sonraki harcamalara uygulanır.\n• ParafPara ile yapılan işlemler, iptal ve iadeler dahil değil.\n• Başka indirimle birleşmez; çakışırsa büyük olan uygulanır.\n• İşyerinin sektör kaydı uygun değilse indirim yansımaz.\n• Halkbank koşulları değiştirme veya kampanyayı durdurma hakkını saklı tutar.\n\nKaynak: paraf.com.tr › Parafı Tanıyın › Elektrikli Araç Şarj İstasyonu İndirimi\n\nCereyan bu tür kampanyaları kartına göre süzer, süresi biteni gizler.\n\n#elektrikliaraç #şarjistasyonu #kampanya #paraf #elektrikliaraba #cereyan",
+   "durum": "business_suite_planlandi",
+   "not": "15 Ara 20:30 Business Suite'te planlı. 15 Ara sabahı paraf.com.tr'den kontrol et; koşul değiştiyse Business Suite'te gönderiyi düzenle ya da iptal et."
+  },
+  {
+   "no": 6,
+   "tur": "foto",
+   "medya": "06.jpg",
+   "tarih": "2026-12-16",
+   "aciklama": "Bilgiler nereden geliyor? 🔎\n\n• Fiyatlar: her sabah şarj ağlarının kendi resmi sitelerinden.\n• Kampanyalar: bankaların ve operatörlerin resmi kampanya sayfalarından, koşullarıyla birlikte.\n• İstasyonlar: EPDK'nın resmi şarj istasyonu listesinden.\n\nTahmin yok, sadece resmi kaynak. Yanlış bir bilgi görürsen DM'den yaz, düzeltelim.\n\n#elektrikliaraç #şarjistasyonu #epdk #elektrikliaraba #cereyan",
+   "durum": "business_suite_planlandi"
+  },
+  {
+   "no": 7,
+   "tur": "reels",
+   "medya": "07.mp4",
+   "kapak": "07_kapak.jpg",
+   "tarih": "2026-12-17",
+   "aciklama": "Kampanyaya katılmayı unutma! 📲\n\nBirçok şarj kampanyasında indirim, sen önce katılım SMS'i gönderdikten veya uygulamadan katıldıktan sonra başlar. Katılmadan yapılan harcamaya indirim genelde geriye dönük yansımaz. Cereyan her kampanyanın yanında katılım adımını da gösterir. Videoda uygulamadan kısa bir kesit var.\n\nSeslendirme yapay zekâ ile oluşturulmuştur.\n\n#elektrikliaraç #şarjistasyonu #kampanya #elektrikliaraba #cereyan",
+   "durum": "business_suite_planlandi",
+   "not": "Video yerine kapak görseli fotoğraf olarak planlandı."
+  },
+  {
+   "no": 8,
+   "tur": "foto",
+   "medya": "08.jpg",
+   "tarih": "2026-12-18",
+   "aciklama": "Kartın hangisi? 💳📱\n\nKredi kartın, banka kartın, hat operatörün ve dijital cüzdanın... Cereyan'da bunları bir kez seç, sana uyan şarj kampanyalarını gör.\n\nAndroid sürümü çok yakında. Teste katılmak için DM'den Gmail adresini gönder.\n\n#elektrikliaraç #şarjistasyonu #elektrikliaraba #togg #cereyan",
+   "durum": "business_suite_planlandi"
+  },
+  {
+   "no": 9,
+   "tur": "reels",
+   "medya": "04.mp4",
+   "kapak": "04_kapak.jpg",
+   "tarih": "2026-12-19",
+   "aciklama": "Cereyan'dan kısa bir tur: haritada yakındaki şarj istasyonları, ağların güncel kWh fiyatları ve kartına uyan kampanyalar. ⚡\n\nAndroid sürümü çok yakında. Teste katılmak için DM'den Gmail adresini gönder.\n\n#reels #elektrikliaraç #şarjistasyonu #elektrikliaraba #togg #cereyan",
+   "durum": "bekliyor"
+  },
+  {
+   "no": 10,
+   "tur": "reels",
+   "medya": "07.mp4",
+   "kapak": "07_kapak.jpg",
+   "tarih": "2026-12-20",
+   "aciklama": "Kampanyaya katılmayı unutma! 📲\n\nBirçok şarj kampanyasında indirim, sen önce katılım SMS'i gönderdikten veya uygulamadan katıldıktan sonra başlar. Katılmadan yapılan harcamaya indirim genelde geriye dönük yansımaz. Cereyan her kampanyanın yanında katılım adımını da gösterir. Videoda uygulamadan kısa bir kesit var.\n\nSeslendirme yapay zekâ ile oluşturulmuştur.\n\n#elektrikliaraç #şarjistasyonu #kampanya #elektrikliaraba #cereyan",
+   "durum": "bekliyor"
+  }
+ ]
+}
