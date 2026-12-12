@@ -1,0 +1,32 @@
+In twenty ten, the battery for one electric car could cost more than an entire petrol car. Today, that same battery costs a fraction of it. So why do electric cars still feel expensive in some countries, and almost cheap in others? Let's follow the numbers.
+#
+This line is the average price of a lithium-ion battery pack, measured in dollars per kilowatt hour. The numbers come from the yearly battery price survey by Bloomberg New Energy Finance.
+In twenty ten, the average pack cost more than eleven hundred dollars per kilowatt hour. By twenty nineteen, it was one hundred and fifty-six dollars. That is a drop of eighty-seven percent in less than ten years.
+And it kept going. One hundred and thirty-seven dollars in twenty twenty. One hundred and thirty-two in twenty twenty-one.
+#
+Then, in twenty twenty-two, something unusual happened. For the first time since the survey began, the price went up, to one hundred and fifty-one dollars. The reason was simple: the raw materials inside the battery, like lithium, got much more expensive, and inflation was high almost everywhere.
+The rise was short-lived. In twenty twenty-three, the price fell to one hundred and thirty-nine dollars. In twenty twenty-four, it fell twenty percent in a single year, to one hundred and fifteen dollars. And in twenty twenty-five, it reached a new record low of one hundred and eight dollars.
+#
+So what pushed it down? the survey points to a few things.
+First, scale. Factories got much bigger, and big factories make each battery cheaper.
+Second, there are now more factories than the market needs. When there is too much supply, prices fall.
+Third, cheaper chemistry. More and more batteries use lithium iron phosphate, often called L F P. In twenty twenty-five, L F P packs averaged eighty-one dollars per kilowatt hour. The other main type averaged one hundred and twenty-eight.
+#
+Now let's make this real. Imagine a car with a sixty kilowatt hour battery. That is a common size for a family electric car.
+At twenty ten prices, sixty kilowatt hours would cost more than sixty-six thousand dollars, just for the battery.
+For electric cars, the average pack price in twenty twenty-five was ninety-nine dollars per kilowatt hour. At that price, the same battery costs about six thousand dollars.
+That is my own simple calculation, using the survey averages. Real cars are more complicated, but the direction is very clear.
+#
+So, are electric cars cheap now? It depends a lot on where you live.
+In China, according to the International Energy Agency, seventy percent of the battery electric cars sold in twenty twenty-five were cheaper than the average conventional car.
+In Thailand, electric cars have cost about the same as petrol cars for the past two years.
+In Indonesia, electric cars are still around forty percent more expensive on average.
+In Europe and the United States, the picture is different. In twenty twenty-four, a small electric car in Germany cost around forty-five percent more than a small petrol car. And in the United States, only two electric models were priced under thirty thousand dollars.
+#
+Why such a big gap? One clue is the battery itself. In twenty twenty-five, packs in China averaged eighty-four dollars per kilowatt hour. In North America they were forty-four percent more expensive, and in Europe fifty-six percent more expensive.
+Another clue is which cars are on sale. China has many small, simple electric models. In Europe and the United States, most electric models are bigger and more expensive.
+#
+What happens next? the same survey expects pack prices to fall again in twenty twenty-six, even though some raw material prices are rising.
+The battery is no longer the main reason electric cars are expensive. In many places, the remaining gap is about which cars are built, where they are built, and who they are built for.
+#
+All the sources are linked in the description. If you want more questions answered with data, subscribe. See you on Friday.

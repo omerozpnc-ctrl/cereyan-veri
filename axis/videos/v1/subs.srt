@@ -1,0 +1,235 @@
+1
+00:00:00,000 --> 00:00:06,120
+In twenty ten, the battery for one electric car could cost more than an entire petrol car.
+
+2
+00:00:06,469 --> 00:00:09,869
+Today, that same battery costs a fraction of it.
+
+3
+00:00:10,219 --> 00:00:16,500
+So why do electric cars still feel expensive in some countries, and almost cheap in others?
+
+4
+00:00:16,850 --> 00:00:18,370
+Let's follow the numbers.
+
+5
+00:00:19,520 --> 00:00:25,840
+This line is the average price of a lithium-ion battery pack, measured in dollars per kilowatt hour.
+
+6
+00:00:26,190 --> 00:00:30,830
+The numbers come from the yearly battery price survey by Bloomberg New Energy Finance (BNEF).
+
+7
+00:00:31,180 --> 00:00:35,580
+In twenty ten, the average pack cost more than eleven hundred dollars per kilowatt hour.
+
+8
+00:00:35,930 --> 00:00:39,090
+By twenty nineteen, it was one hundred and fifty-six dollars.
+
+9
+00:00:39,440 --> 00:00:43,040
+That is a drop of eighty-seven percent in less than ten years.
+
+10
+00:00:43,390 --> 00:00:45,430
+And it kept going.
+
+11
+00:00:45,780 --> 00:00:48,540
+One hundred and thirty-seven dollars in twenty twenty.
+
+12
+00:00:48,890 --> 00:00:51,810
+One hundred and thirty-two in twenty twenty-one.
+
+13
+00:00:52,960 --> 00:00:56,400
+Then, in twenty twenty-two, something unusual happened.
+
+14
+00:00:56,750 --> 00:01:01,510
+For the first time since the survey began, the price went up, to one hundred and fifty-one dollars.
+
+15
+00:01:01,860 --> 00:01:09,620
+The reason was simple: the raw materials inside the battery, like lithium, got much more expensive, and inflation was high almost everywhere.
+
+16
+00:01:09,969 --> 00:01:11,650
+The rise was short-lived.
+
+17
+00:01:12,000 --> 00:01:16,560
+In twenty twenty-three, the price fell to one hundred and thirty-nine dollars.
+
+18
+00:01:16,909 --> 00:01:22,590
+In twenty twenty-four, it fell twenty percent in a single year, to one hundred and fifteen dollars.
+
+19
+00:01:22,939 --> 00:01:28,700
+And in twenty twenty-five, it reached a new record low of one hundred and eight dollars.
+
+20
+00:01:29,849 --> 00:01:32,209
+So what pushed it down?
+
+21
+00:01:32,559 --> 00:01:34,759
+the survey points to a few things.
+
+22
+00:01:35,109 --> 00:01:36,309
+First, scale.
+
+23
+00:01:36,659 --> 00:01:42,699
+Factories got much bigger, and big factories make each battery cheaper.
+
+24
+00:01:43,049 --> 00:01:46,729
+Second, there are now more factories than the market needs.
+
+25
+00:01:47,079 --> 00:01:49,999
+When there is too much supply, prices fall.
+
+26
+00:01:50,349 --> 00:01:52,109
+Third, cheaper chemistry.
+
+27
+00:01:52,459 --> 00:01:57,139
+More and more batteries use lithium iron phosphate, often called L F P.
+
+28
+00:01:57,489 --> 00:02:02,129
+In twenty twenty-five, L F P packs averaged eighty-one dollars per kilowatt hour.
+
+29
+00:02:02,479 --> 00:02:05,999
+The other main type averaged one hundred and twenty-eight.
+
+30
+00:02:07,149 --> 00:02:08,869
+Now let's make this real.
+
+31
+00:02:09,219 --> 00:02:12,099
+Imagine a car with a sixty kilowatt hour battery.
+
+32
+00:02:12,449 --> 00:02:15,449
+That is a common size for a family electric car.
+
+33
+00:02:15,799 --> 00:02:24,039
+At twenty ten prices, sixty kilowatt hours would cost more than sixty-six thousand dollars, just for the battery.
+
+34
+00:02:24,389 --> 00:02:31,069
+For electric cars, the average pack price in twenty twenty-five was ninety-nine dollars per kilowatt hour.
+
+35
+00:02:31,419 --> 00:02:34,899
+At that price, the same battery costs about six thousand dollars.
+
+36
+00:02:35,249 --> 00:02:39,849
+That is my own simple calculation, using the survey averages.
+
+37
+00:02:40,199 --> 00:02:43,719
+Real cars are more complicated, but the direction is very clear.
+
+38
+00:02:44,869 --> 00:02:47,669
+So, are electric cars cheap now?
+
+39
+00:02:48,019 --> 00:02:49,939
+It depends a lot on where you live.
+
+40
+00:02:50,289 --> 00:03:00,009
+In China, according to the International Energy Agency, seventy percent of the battery electric cars sold in twenty twenty-five were cheaper than the average conventional car.
+
+41
+00:03:00,359 --> 00:03:06,159
+In Thailand, electric cars have cost about the same as petrol cars for the past two years.
+
+42
+00:03:06,509 --> 00:03:11,189
+In Indonesia, electric cars are still around forty percent more expensive on average.
+
+43
+00:03:11,539 --> 00:03:14,739
+In Europe and the United States, the picture is different.
+
+44
+00:03:15,089 --> 00:03:21,849
+In twenty twenty-four, a small electric car in Germany cost around forty-five percent more than a small petrol car.
+
+45
+00:03:22,199 --> 00:03:28,639
+And in the United States, only two electric models were priced under thirty thousand dollars.
+
+46
+00:03:29,789 --> 00:03:31,629
+Why such a big gap?
+
+47
+00:03:31,979 --> 00:03:34,459
+One clue is the battery itself.
+
+48
+00:03:34,809 --> 00:03:39,409
+In twenty twenty-five, packs in China averaged eighty-four dollars per kilowatt hour.
+
+49
+00:03:39,759 --> 00:03:46,199
+In North America they were forty-four percent more expensive, and in Europe fifty-six percent more expensive.
+
+50
+00:03:46,549 --> 00:03:49,629
+Another clue is which cars are on sale.
+
+51
+00:03:49,979 --> 00:03:52,819
+China has many small, simple electric models.
+
+52
+00:03:53,169 --> 00:03:58,689
+In Europe and the United States, most electric models are bigger and more expensive.
+
+53
+00:03:59,839 --> 00:04:01,199
+What happens next?
+
+54
+00:04:01,549 --> 00:04:07,429
+the same survey expects pack prices to fall again in twenty twenty-six, even though some raw material prices are rising.
+
+55
+00:04:07,779 --> 00:04:11,859
+The battery is no longer the main reason electric cars are expensive.
+
+56
+00:04:12,209 --> 00:04:18,609
+In many places, the remaining gap is about which cars are built, where they are built, and who they are built for.
+
+57
+00:04:19,759 --> 00:04:22,679
+All the sources are linked in the description.
+
+58
+00:04:23,029 --> 00:04:26,029
+If you want more questions answered with data, subscribe.
+
+59
+00:04:26,379 --> 00:04:27,500
+See you on Friday.
