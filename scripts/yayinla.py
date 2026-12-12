@@ -6,6 +6,10 @@ Kullanım: python3 -I scripts/yayinla.py <bulut_klasoru> <depo_klasoru>
   1000'den az istasyonu olan dosyayı reddettiği için bu şarttır.
 - camps, price, psrc, updated, updated_tr buluttaki data.json'dan alınır.
 - camps.json ve prices.json da depoya kopyalanır.
+- kaynak/epdk_stations.json (Mac'in EPDK'dan ürettiği liste) 3 günden yeni ve
+  en az 10.000 istasyonluysa stations ondan alınır; değilse eldeki liste korunur.
+- Hangi ağ olursa olsun, fiyat doğrulama tarihi ('d') 3 günden eskiyse
+  st="ok" kaldırılır, st="no" yapılır (uygulama "son bilinen fiyat" gösterir).
 """
 import json, shutil, sys, os, datetime
 
@@ -30,6 +34,49 @@ def elle_dogrulananlar(depo, veri):
         adlar.append(f"{ad} ({k['d']}, {'ok' if yas <= GECERLILIK_GUN else 'no'})")
     return adlar
 
+def tarih(d):
+    """'11 Ara 2026' -> date; çözülemezse None."""
+    try:
+        g, a, y = d.split()
+        return datetime.date(int(y), AY.index(a) + 1, int(g))
+    except Exception:
+        return None
+
+
+def bayatlari_isaretle(psrc):
+    """Doğrulama tarihi 3 günden eski ya da tarihsiz 'ok' fiyatları 'no' yap."""
+    bugun = datetime.date.today()
+    bayat = []
+    for ad, k in psrc.items():
+        if k.get("st") != "ok":
+            continue
+        t = tarih(k.get("d", ""))
+        if t is None or (bugun - t).days > GECERLILIK_GUN:
+            k["st"] = "no"
+            bayat.append(f"{ad} ({k.get('d', 'tarihsiz')})")
+    return bayat
+
+
+def epdk_listesi(depo, eski):
+    """Mac'in yayınladığı EPDK listesi yeni ve yeterliyse stations'ı değiştir."""
+    yol = os.path.join(depo, "kaynak", "epdk_stations.json")
+    if not os.path.exists(yol):
+        return "kaynak/epdk_stations.json yok, eldeki liste korundu"
+    try:
+        k = json.load(open(yol, encoding="utf-8"))
+        rows = k["rows"]
+        t = datetime.date.fromisoformat(k["fetched"])
+    except Exception as e:
+        return f"kaynak/epdk_stations.json okunamadı ({e}), eldeki liste korundu"
+    yas = (datetime.date.today() - t).days
+    if yas > GECERLILIK_GUN or len(rows) < 10000:
+        return f"EPDK listesi kullanılmadı ({k['fetched']}, {len(rows)} istasyon), eldeki liste korundu"
+    eski["stations"] = {"src": k.get("src", "EPDK Serbest Erişim Platformu"),
+                        "url": k.get("url", "https://apigateway.epdk.gov.tr/sarjIstasyonlari"),
+                        "fetched": k["fetched"], "n": len(rows), "rows": rows}
+    return f"EPDK listesi güncellendi ({k['fetched']}, {len(rows)} istasyon)"
+
+
 bulut, depo = sys.argv[1], sys.argv[2]
 yeni = json.load(open(os.path.join(bulut, "data.json"), encoding="utf-8"))
 yol = os.path.join(depo, "data.json")
@@ -47,6 +94,9 @@ for k in ("v", "updated", "updated_tr", "camps", "price", "psrc"):
         eski[k] = yeni[k]
 
 elle = elle_dogrulananlar(depo, eski)
+bayat = bayatlari_isaretle(eski["psrc"])
+epdk = epdk_listesi(depo, eski)
+rows = eski["stations"]["rows"]
 
 tmp = yol + ".tmp"
 with open(tmp, "w", encoding="utf-8") as f:
@@ -59,13 +109,15 @@ for ad in ("camps.json", "prices.json"):
         shutil.copyfile(src, os.path.join(depo, ad))
 # prices.json kopyasını da elle doğrulanan değerlerle hizala
 pj = os.path.join(depo, "prices.json")
-if os.path.exists(pj) and elle:
+if os.path.exists(pj):
     p = json.load(open(pj, encoding="utf-8"))
     pk = "PRICE" if "PRICE" in p else "price"
     sk = "PSRC" if "PSRC" in p else "psrc"
     for ad in [e.split(" (")[0] for e in elle]:
         p.setdefault(pk, {})[ad] = eski["price"][ad]
-        p.setdefault(sk, {})[ad] = eski["psrc"][ad]
+    p[sk] = eski["psrc"]
     json.dump(p, open(pj, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print("elle doğrulanan:", ", ".join(elle) or "yok")
-print(f"tamam: {len(rows)} istasyon korundu, {len(eski['camps'])} kampanya, güncelleme {eski.get('updated')}")
+print("3 günden eski, st=no yapılan:", ", ".join(bayat) or "yok")
+print(epdk)
+print(f"tamam: {len(rows)} istasyon, {len(eski['camps'])} kampanya, güncelleme {eski.get('updated')}")
