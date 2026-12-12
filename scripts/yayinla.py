@@ -77,6 +77,19 @@ def epdk_listesi(depo, eski):
     return f"EPDK listesi güncellendi ({k['fetched']}, {len(rows)} istasyon)"
 
 
+if sys.argv[1] == "--istasyon":
+    # Yalnızca istasyon listesini kaynak/epdk_stations.json'dan yenile; fiyat/kampanyaya dokunma.
+    depo = sys.argv[2]
+    yol = os.path.join(depo, "data.json")
+    eski = json.load(open(yol, encoding="utf-8"))
+    print(epdk_listesi(depo, eski))
+    tmp = yol + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(eski, f, ensure_ascii=False, separators=(",", ":"))
+    json.load(open(tmp, encoding="utf-8"))
+    os.replace(tmp, yol)
+    sys.exit(0)
+
 bulut, depo = sys.argv[1], sys.argv[2]
 yeni = json.load(open(os.path.join(bulut, "data.json"), encoding="utf-8"))
 yol = os.path.join(depo, "data.json")
