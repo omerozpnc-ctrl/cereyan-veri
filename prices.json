@@ -45,17 +45,17 @@
   "Trugo": {
    "st": "ok",
    "url": "trugo.com.tr/price",
-   "d": "13 Ara 2026",
+   "d": "16 Ara 2026",
    "dc": "12,00–14,98"
   },
   "ZES": {
    "st": "ok",
    "url": "zes.net/tr/fiyatlandirma",
-   "d": "13 Ara 2026",
+   "d": "16 Ara 2026",
    "dc": "12,99–16,49"
   },
   "Voltrun": {
-   "st": "ok",
+   "st": "no",
    "url": "voltrun.com/tr/tarifeler",
    "d": "11 Ara 2026"
   },
@@ -79,7 +79,7 @@
   "WAT": {
    "st": "ok",
    "url": "watmobilite.com/cozumler/kamusal-alanlar",
-   "d": "13 Ara 2026",
+   "d": "16 Ara 2026",
    "ac": "9,99–10,99",
    "dc": "11,99–14,49"
   },
@@ -91,14 +91,14 @@
   "Otopriz": {
    "st": "ok",
    "url": "otopriz.com.tr/uyelik-ve-tarifeler",
-   "d": "13 Ara 2026",
+   "d": "16 Ara 2026",
    "ac": "7,92–9,90",
    "dc": "9,73–13,90"
   },
   "Ovolt": {
    "st": "ok",
    "url": "ovolt.com.tr",
-   "d": "13 Ara 2026",
+   "d": "16 Ara 2026",
    "dc": "10,49–14,49"
   }
  }
