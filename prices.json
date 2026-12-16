@@ -439,6 +439,18 @@
   "Proşarj Araç": [
    9.9,
    13.9
+  ],
+  "Er Elektronik": [
+   11.99,
+   13.99
+  ],
+  "Full Elektrikli": [
+   10.5,
+   13.49
+  ],
+  "Akden Gemi": [
+   11.5,
+   13.6
   ]
  },
  "PSRC": {
@@ -1139,6 +1151,25 @@
    "url": "getacharge.com.tr/fiyatlar",
    "d": "16 Ara 2026",
    "marka": "GetaCharge"
+  },
+  "Er Elektronik": {
+   "st": "ok",
+   "url": "geldol.com/tarifelerimiz",
+   "d": "16 Ara 2026",
+   "marka": "GelDol"
+  },
+  "Full Elektrikli": {
+   "st": "ok",
+   "url": "multiforce.com.tr/fiyatlar",
+   "d": "16 Ara 2026",
+   "marka": "Multi Force"
+  },
+  "Akden Gemi": {
+   "st": "ok",
+   "url": "mypower.net.tr",
+   "d": "16 Ara 2026",
+   "marka": "MyPower",
+   "dc": "13,50–13,60"
   }
  }
 }
