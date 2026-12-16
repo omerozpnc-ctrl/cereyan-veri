@@ -303,6 +303,42 @@
   "Şarjzone Enerji": [
    8.9,
    12.9
+  ],
+  "Artaş Enerji": [
+   10.99,
+   15.99
+  ],
+  "Tekno Metal": [
+   10.49,
+   13.99
+  ],
+  "Magicline Enerji": [
+   9.0,
+   13.5
+  ],
+  "Çelikler Global": [
+   9.99,
+   12.99
+  ],
+  "Cns Solar": [
+   9.15,
+   10.0
+  ],
+  "Evcil Yatirim": [
+   9.79,
+   13.79
+  ],
+  "Meta Mobilite": [
+   9.95,
+   14.98
+  ],
+  "Tcdd Teknik": [
+   9.95,
+   12.9
+  ],
+  "Zey Enerji": [
+   8.9,
+   11.9
   ]
  },
  "PSRC": {
@@ -788,6 +824,63 @@
    "url": "evroad.com.tr",
    "d": "16 Ara 2026",
    "marka": "evroad"
+  },
+  "Artaş Enerji": {
+   "st": "ok",
+   "url": "efish.com.tr/tr/fiyatlandirma",
+   "d": "16 Ara 2026",
+   "marka": "efish"
+  },
+  "Tekno Metal": {
+   "st": "ok",
+   "url": "tam-sarj.com/tarifeler",
+   "d": "16 Ara 2026",
+   "marka": "TamŞarj"
+  },
+  "Magicline Enerji": {
+   "st": "ok",
+   "url": "magiclinesarj.com/fiyatlandirma",
+   "d": "16 Ara 2026",
+   "marka": "Magic Line"
+  },
+  "Çelikler Global": {
+   "st": "ok",
+   "url": "celiklerenerji.com/ucretler",
+   "d": "16 Ara 2026",
+   "marka": "Çelikler Enerji",
+   "ac": "8,99–9,99",
+   "dc": "11,99–12,99"
+  },
+  "Cns Solar": {
+   "st": "ok",
+   "url": "cnssolarsarj.com/tarife.php",
+   "d": "16 Ara 2026",
+   "marka": "CNS Solar Şarj"
+  },
+  "Evcil Yatirim": {
+   "st": "ok",
+   "url": "evccharge.com",
+   "d": "16 Ara 2026",
+   "marka": "EVC Charge"
+  },
+  "Meta Mobilite": {
+   "st": "ok",
+   "url": "metamobilite.com/#regulation",
+   "d": "16 Ara 2026",
+   "marka": "Q Charge"
+  },
+  "Tcdd Teknik": {
+   "st": "ok",
+   "url": "usarj.com.tr/fiyat-tarifesi",
+   "d": "16 Ara 2026",
+   "marka": "U-Şarj",
+   "ac": "9,90–9,95"
+  },
+  "Zey Enerji": {
+   "st": "ok",
+   "url": "zeyenerji.com.tr/tarifeler.html",
+   "d": "16 Ara 2026",
+   "marka": "Green Science"
   }
  }
 }
