@@ -39,6 +39,162 @@
   "Ovolt": [
    9.99,
    14.49
+  ],
+  "D-Charge": [
+   10.9,
+   14.9
+  ],
+  "En Yakıt": [
+   14.9,
+   14.9
+  ],
+  "Tunçmatik": [
+   10.99,
+   15.49
+  ],
+  "Beefull": [
+   9.9,
+   13.99
+  ],
+  "Aksa": [
+   10.9,
+   13.99
+  ],
+  "Cw Enerji": [
+   9.99,
+   13.49
+  ],
+  "Mionti Enerji": [
+   9.9,
+   13.39
+  ],
+  "Şarjon Yenilenebilir": [
+   10.99,
+   13.99
+  ],
+  "Lumhouse Enerji": [
+   9.99,
+   13.49
+  ],
+  "Tora Teknik": [
+   9.99,
+   13.49
+  ],
+  "Rst Teknoloji": [
+   5.9,
+   13.99
+  ],
+  "Evbee Elektrikli": [
+   9.95,
+   14.98
+  ],
+  "Kalyon": [
+   9.99,
+   13.5
+  ],
+  "Elaris Enerji": [
+   9.49,
+   10.0
+  ],
+  "Volnet Enerji": [
+   9.99,
+   15.7
+  ],
+  "White Rose": [
+   9.9,
+   10.9
+  ],
+  "Ayhan Teknoloji": [
+   10.9,
+   14.9
+  ],
+  "Zeplin": [
+   9.5,
+   12.0
+  ],
+  "Desa Enerji": [
+   9.9,
+   14.9
+  ],
+  "Neva İç": [
+   9.9,
+   13.9
+  ],
+  "Voltgo Şarj": [
+   9.5,
+   12.4
+  ],
+  "Asplus Şarj": [
+   9.49,
+   13.9
+  ],
+  "İspirli Şarj": [
+   9.98,
+   13.49
+  ],
+  "Alfamet Enerji": [
+   9.4,
+   13.4
+  ],
+  "Manas İplik": [
+   9.81,
+   13.0
+  ],
+  "Asm Dekorasyon": [
+   9.9,
+   13.95
+  ],
+  "Şarjmatik Enerji": [
+   9.99,
+   12.5
+  ],
+  "Enay Enerji": [
+   9.99,
+   12.9
+  ],
+  "Sepaş Akilli": [
+   9.9,
+   12.9
+  ],
+  "Wattarya Enerji": [
+   9.95,
+   13.45
+  ],
+  "Jetco Elektrik": [
+   9.99,
+   12.99
+  ],
+  "360 Enerji": [
+   9.49,
+   12.49
+  ],
+  "Charge Teknoloji": [
+   8.5,
+   11.0
+  ],
+  "Tedy Enerji": [
+   9.9,
+   12.9
+  ],
+  "Pgd Enerji": [
+   9.99,
+   12.99
+  ],
+  "Monokon Elektrik": [
+   9.5,
+   12.5
+  ],
+  "Tripy Mobility": [
+   9.5,
+   12.99
+  ],
+  "Dicle Kök": [
+   9.9,
+   13.9
+  ],
+  "Aydem Plus": [
+   10.99,
+   13.99
   ]
  },
  "PSRC": {
@@ -100,6 +256,250 @@
    "url": "ovolt.com.tr",
    "d": "16 Ara 2026",
    "dc": "10,49–14,49"
+  },
+  "D-Charge": {
+   "st": "ok",
+   "url": "dcharge.com.tr/tarifeler",
+   "d": "16 Ara 2026",
+   "marka": "D-Charge"
+  },
+  "En Yakıt": {
+   "st": "ok",
+   "url": "enyakit.com.tr/ucretlendirme",
+   "d": "16 Ara 2026",
+   "marka": "En Yakıt",
+   "not": "yalnız DC"
+  },
+  "Tunçmatik": {
+   "st": "ok",
+   "url": "tuncmatikcharge.com/fiyatlar",
+   "d": "16 Ara 2026",
+   "marka": "Tunçmatik Charge"
+  },
+  "Beefull": {
+   "st": "ok",
+   "url": "beefull.com/tarifeler/elektrikli-arac-tarifesi",
+   "d": "16 Ara 2026",
+   "marka": "Beefull"
+  },
+  "Aksa": {
+   "st": "ok",
+   "url": "aksasarj.com.tr/tr/ucretler",
+   "d": "16 Ara 2026",
+   "marka": "Aksa Şarj",
+   "ac": "9,90–10,90",
+   "dc": "11,99–13,99"
+  },
+  "Cw Enerji": {
+   "st": "ok",
+   "url": "cv-charging.com/tr/arac-sarj-tarifeleri",
+   "d": "16 Ara 2026",
+   "marka": "CV Charging"
+  },
+  "Mionti Enerji": {
+   "st": "ok",
+   "url": "toger.co/pricing",
+   "d": "16 Ara 2026",
+   "marka": "Toger"
+  },
+  "Şarjon Yenilenebilir": {
+   "st": "ok",
+   "url": "sarjon.com.tr/fiyatlar",
+   "d": "16 Ara 2026",
+   "marka": "Şarjon",
+   "dc": "11,99–13,99"
+  },
+  "Lumhouse Enerji": {
+   "st": "ok",
+   "url": "lumicle.com.tr/tarifelerimiz",
+   "d": "16 Ara 2026",
+   "marka": "Lumicle"
+  },
+  "Tora Teknik": {
+   "st": "ok",
+   "url": "torasarj.com/fiyatlar",
+   "d": "16 Ara 2026",
+   "marka": "Tora Şarj"
+  },
+  "Rst Teknoloji": {
+   "st": "ok",
+   "url": "rstchargepoint.com",
+   "d": "16 Ara 2026",
+   "marka": "RST Charge Point"
+  },
+  "Evbee Elektrikli": {
+   "st": "ok",
+   "url": "ev-bee.com/sabit-sarj-istasyonlari-fiyat-listesi",
+   "d": "16 Ara 2026",
+   "marka": "EV-Bee"
+  },
+  "Kalyon": {
+   "st": "ok",
+   "url": "oncharge.com.tr/fiyatlar",
+   "d": "16 Ara 2026",
+   "marka": "Oncharge"
+  },
+  "Elaris Enerji": {
+   "st": "ok",
+   "url": "elaris.com.tr/elaris-tarife",
+   "d": "16 Ara 2026",
+   "marka": "Elaris",
+   "ac": "8,49–9,49"
+  },
+  "Volnet Enerji": {
+   "st": "ok",
+   "url": "volti.com/elektrikli-arac-sarj-fiyatlari",
+   "d": "16 Ara 2026",
+   "marka": "Volti",
+   "dc": "12,99–15,70"
+  },
+  "White Rose": {
+   "st": "ok",
+   "url": "powersarj.com/fiyatlandirma",
+   "d": "16 Ara 2026",
+   "marka": "Powerşarj"
+  },
+  "Ayhan Teknoloji": {
+   "st": "ok",
+   "url": "aostechnology.com.tr",
+   "d": "16 Ara 2026",
+   "marka": "AOS Technology"
+  },
+  "Zeplin": {
+   "st": "ok",
+   "url": "zeplinenerji.com",
+   "d": "16 Ara 2026",
+   "marka": "Zeplin Enerji"
+  },
+  "Desa Enerji": {
+   "st": "ok",
+   "url": "varr.com.tr",
+   "d": "16 Ara 2026",
+   "marka": "Varr"
+  },
+  "Neva İç": {
+   "st": "ok",
+   "url": "nevasarj.com/sayfalar/istasyonlarimiz/arac-sarj-ac-dc-kwh-fiyat-tarifeleri.html",
+   "d": "16 Ara 2026",
+   "marka": "Neva Şarj"
+  },
+  "Voltgo Şarj": {
+   "st": "ok",
+   "url": "voltgo.com.tr/tarife",
+   "d": "16 Ara 2026",
+   "marka": "Voltgo"
+  },
+  "Asplus Şarj": {
+   "st": "ok",
+   "url": "asplussarj.com/fiyatlar",
+   "d": "16 Ara 2026",
+   "marka": "Asplus Şarj"
+  },
+  "İspirli Şarj": {
+   "st": "ok",
+   "url": "ispirlisarj.com/tarifeler",
+   "d": "16 Ara 2026",
+   "marka": "İspirli Şarj"
+  },
+  "Alfamet Enerji": {
+   "st": "ok",
+   "url": "adze.com/en/fiyat-tarifesi",
+   "d": "16 Ara 2026",
+   "marka": "ADZE Charge"
+  },
+  "Manas İplik": {
+   "st": "ok",
+   "url": "mycharge.com.tr/sarj-istasyonu-fiyatlari",
+   "d": "16 Ara 2026",
+   "marka": "MyCharge"
+  },
+  "Asm Dekorasyon": {
+   "st": "ok",
+   "url": "onizsarj.com/tr/fiyat-tarifesi",
+   "d": "16 Ara 2026",
+   "marka": "Önizşarj"
+  },
+  "Şarjmatik Enerji": {
+   "st": "ok",
+   "url": "sarjmatik.com.tr/ChargingPrices",
+   "d": "16 Ara 2026",
+   "marka": "Şarjmatik"
+  },
+  "Enay Enerji": {
+   "st": "ok",
+   "url": "biogreen.com.tr/tr/ucretlendirme",
+   "d": "16 Ara 2026",
+   "marka": "BioGreen"
+  },
+  "Sepaş Akilli": {
+   "st": "ok",
+   "url": "sepascharge.com/sarj-ucretleri",
+   "d": "16 Ara 2026",
+   "marka": "Sepaş Charge"
+  },
+  "Wattarya Enerji": {
+   "st": "ok",
+   "url": "wattarya.com/tarifeler",
+   "d": "16 Ara 2026",
+   "marka": "Wattarya"
+  },
+  "Jetco Elektrik": {
+   "st": "ok",
+   "url": "hizzlan.com/ucretlendirme-ve-tarifeler",
+   "d": "16 Ara 2026",
+   "marka": "Hızzlan"
+  },
+  "360 Enerji": {
+   "st": "ok",
+   "url": "sarj.360enerji.com.tr/tarifeler",
+   "d": "16 Ara 2026",
+   "marka": "360 Enerji",
+   "ac": "8,99–9,49"
+  },
+  "Charge Teknoloji": {
+   "st": "ok",
+   "url": "electrise.com.tr",
+   "d": "16 Ara 2026",
+   "marka": "Electrise"
+  },
+  "Tedy Enerji": {
+   "st": "ok",
+   "url": "gotedygo.com/fiyatarifeleri",
+   "d": "16 Ara 2026",
+   "marka": "Tedy GO",
+   "dc": "9,90–12,90"
+  },
+  "Pgd Enerji": {
+   "st": "ok",
+   "url": "pgdenergy.com/fiyatlandirma",
+   "d": "16 Ara 2026",
+   "marka": "PGD Enerji"
+  },
+  "Monokon Elektrik": {
+   "st": "ok",
+   "url": "monokonev.com/Price",
+   "d": "16 Ara 2026",
+   "marka": "MonokonEV"
+  },
+  "Tripy Mobility": {
+   "st": "ok",
+   "url": "tripy.mobi/sarj-istasyonlari/fiyatlandirma",
+   "d": "16 Ara 2026",
+   "marka": "Tripy Charge"
+  },
+  "Dicle Kök": {
+   "st": "ok",
+   "url": "otopriz.com.tr/uyelik-ve-tarifeler",
+   "d": "16 Ara 2026",
+   "ac": "7,92–9,90",
+   "dc": "9,73–13,90",
+   "marka": "Otopriz"
+  },
+  "Aydem Plus": {
+   "st": "ok",
+   "url": "otowatt.com.tr/tarifelerimiz",
+   "d": "16 Ara 2026",
+   "marka": "Otowatt"
   }
  }
 }
