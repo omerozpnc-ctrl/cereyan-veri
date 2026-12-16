@@ -833,8 +833,7 @@
    "st": "ok",
    "url": "ekosmobility.com/fiyatlandirma",
    "d": "16 Ara 2026",
-   "marka": "Ekos Mobility",
-   "kaynak": "resmi mobil uygulama (istasyon bazlı fiyat servisi)"
+   "marka": "Ekos Mobility"
   },
   "Federal Elektrik": {
    "st": "ok",
@@ -980,8 +979,7 @@
    "st": "ok",
    "url": "metamobilite.com/#regulation",
    "d": "16 Ara 2026",
-   "marka": "Q Charge",
-   "kaynak": "resmi mobil uygulama (istasyon bazlı fiyat servisi)"
+   "marka": "Q Charge"
   },
   "Tcdd Teknik": {
    "st": "ok",
@@ -1110,14 +1108,14 @@
   },
   "Otojet": {
    "st": "ok",
-   "url": "https://apimobile.oto-jet.com.tr/exapi/charge_point/1",
+   "url": "apimobile.oto-jet.com.tr/exapi/charge_point/1",
    "d": "16 Ara 2026",
    "marka": "Otojet",
    "kaynak": "resmi mobil uygulama (istasyon bazlı fiyat servisi)"
   },
   "Borenco": {
    "st": "ok",
-   "url": "https://mobileapi.5smartportal.com.tr/api/v1/mobile/sites/1301",
+   "url": "mobileapi.5smartportal.com.tr/api/v1/mobile/sites/1301",
    "d": "16 Ara 2026",
    "marka": "5Şarj",
    "kaynak": "resmi mobil uygulama (istasyon bazlı fiyat servisi)"
