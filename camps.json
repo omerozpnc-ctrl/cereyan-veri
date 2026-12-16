@@ -72,7 +72,11 @@
    "ZES",
    "Wattreise",
    "Ovolt",
-   "Zeplin"
+   "Zeplin",
+   "Borenco",
+   "Kalyon",
+   "Form Elektrik",
+   "Tcdd Teknik"
   ],
   "pct": 20,
   "min": 400,
@@ -104,7 +108,8 @@
    "En Yakıt",
    "MyCharge",
    "Voltrun",
-   "Hunat"
+   "Hunat",
+   "Manas İplik"
   ],
   "pct": 20,
   "maxTx": 5000,
@@ -138,7 +143,8 @@
    "Solargize",
    "RHG Enertürk",
    "Ovolt",
-   "Sharz"
+   "Sharz",
+   "Manas İplik"
   ],
   "pct": 20,
   "maxTx": 5000,
@@ -173,7 +179,8 @@
    "Zeplin",
    "Tunçmatik",
    "Mercury",
-   "RHG Enertürk"
+   "RHG Enertürk",
+   "Dicle Kök"
   ],
   "pct": 20,
   "cap": 750,
@@ -386,7 +393,8 @@
   "all": true,
   "sel": true,
   "net": [
-   "Otowatt"
+   "Otowatt",
+   "Aydem Plus"
   ],
   "pct": 25,
   "cap": 1000000000,
@@ -409,7 +417,8 @@
   "lastDay": true,
   "dcOnly": true,
   "net": [
-   "Otopriz"
+   "Otopriz",
+   "Dicle Kök"
   ],
   "pct": 30,
   "cap": 1000000000,
