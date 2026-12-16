@@ -339,6 +339,42 @@
   "Zey Enerji": [
    8.9,
    11.9
+  ],
+  "Beyttürk Enerji": [
+   9.98,
+   14.98
+  ],
+  "Gwesi Elektrikli": [
+   8.99,
+   10.99
+  ],
+  "Global İnovatif": [
+   9.99,
+   12.49
+  ],
+  "Şarjli Enerji": [
+   10.9,
+   12.0
+  ],
+  "Solinved Güneş": [
+   9.99,
+   13.99
+  ],
+  "Erc Sistem": [
+   8.9,
+   10.9
+  ],
+  "Ultrametrik Enerji": [
+   11.49,
+   16.49
+  ],
+  "Arsima Yenilenebilir": [
+   13.99,
+   14.99
+  ],
+  "Spur Enerji": [
+   10.99,
+   15.49
   ]
  },
  "PSRC": {
@@ -881,6 +917,62 @@
    "url": "zeyenerji.com.tr/tarifeler.html",
    "d": "16 Ara 2026",
    "marka": "Green Science"
+  },
+  "Beyttürk Enerji": {
+   "st": "ok",
+   "url": "fixcharge.io/fiyatlar",
+   "d": "16 Ara 2026",
+   "marka": "FixCharge"
+  },
+  "Gwesi Elektrikli": {
+   "st": "ok",
+   "url": "greenwatt.io/tarifeler",
+   "d": "16 Ara 2026",
+   "marka": "Greenwatt"
+  },
+  "Global İnovatif": {
+   "st": "ok",
+   "url": "econ.net.tr/fiyat-tarifeleri",
+   "d": "16 Ara 2026",
+   "marka": "Econ"
+  },
+  "Şarjli Enerji": {
+   "st": "ok",
+   "url": "sarjli.com/fiyatlar.html",
+   "d": "16 Ara 2026",
+   "marka": "Şarjlı Enerji"
+  },
+  "Solinved Güneş": {
+   "st": "ok",
+   "url": "solinvedcharge.com/price",
+   "d": "16 Ara 2026",
+   "marka": "Solinved Charge"
+  },
+  "Erc Sistem": {
+   "st": "ok",
+   "url": "sarj.ercsistem.com.tr/pricing",
+   "d": "16 Ara 2026",
+   "marka": "ERC Sistem"
+  },
+  "Ultrametrik Enerji": {
+   "st": "ok",
+   "url": "valesarj.com.tr/fiyatlar",
+   "d": "16 Ara 2026",
+   "marka": "Vale",
+   "ac": "9,59–11,49",
+   "dc": "15,33–16,49"
+  },
+  "Arsima Yenilenebilir": {
+   "st": "ok",
+   "url": "arsimaenerji.com/tarifeler.html",
+   "d": "16 Ara 2026",
+   "marka": "Arsima"
+  },
+  "Spur Enerji": {
+   "st": "ok",
+   "url": "carbonage.net",
+   "d": "16 Ara 2026",
+   "marka": "Carbonage"
   }
  }
 }
