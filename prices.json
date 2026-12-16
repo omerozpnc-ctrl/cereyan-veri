@@ -419,6 +419,26 @@
   "Borenco": [
    8.99,
    15.9
+  ],
+  "Sky World": [
+   9.49,
+   11.99
+  ],
+  "Avel Enerji": [
+   8.99,
+   10.99
+  ],
+  "Obişarj Elektrikli": [
+   10.99,
+   15.95
+  ],
+  "3 Sm": [
+   9.99,
+   13.49
+  ],
+  "Proşarj Araç": [
+   9.9,
+   13.9
   ]
  },
  "PSRC": {
@@ -1089,6 +1109,36 @@
    "d": "16 Ara 2026",
    "marka": "5Şarj",
    "kaynak": "resmi mobil uygulama (istasyon bazlı fiyat servisi)"
+  },
+  "Sky World": {
+   "st": "ok",
+   "url": "skyworldotosarj.com/tarifeler",
+   "d": "16 Ara 2026",
+   "marka": "Sky World"
+  },
+  "Avel Enerji": {
+   "st": "ok",
+   "url": "avrupasarj.com",
+   "d": "16 Ara 2026",
+   "marka": "Avrupa Şarj"
+  },
+  "Obişarj Elektrikli": {
+   "st": "ok",
+   "url": "obisarj.com/tarifeler",
+   "d": "16 Ara 2026",
+   "marka": "Obişarj"
+  },
+  "3 Sm": {
+   "st": "ok",
+   "url": "3sm.com.tr/fiyatlar",
+   "d": "16 Ara 2026",
+   "marka": "Şarjen"
+  },
+  "Proşarj Araç": {
+   "st": "ok",
+   "url": "getacharge.com.tr/fiyatlar",
+   "d": "16 Ara 2026",
+   "marka": "GetaCharge"
   }
  }
 }
