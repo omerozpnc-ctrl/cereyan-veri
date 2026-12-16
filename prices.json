@@ -375,6 +375,50 @@
   "Spur Enerji": [
    10.99,
    15.49
+  ],
+  "Gezcar Turizm": [
+   9.99,
+   11.5
+  ],
+  "İncharge Elektrikli": [
+   10.9,
+   14.0
+  ],
+  "Myz Enerji": [
+   9.9,
+   13.9
+  ],
+  "Mywest İnşaat": [
+   11.4,
+   14.88
+  ],
+  "Başari Global": [
+   9.8,
+   12.9
+  ],
+  "Fzy Enerji": [
+   9.9,
+   12.3
+  ],
+  "Mod Malkarlar": [
+   11.11,
+   13.61
+  ],
+  "Yeni Sürdürülebilir": [
+   9.99,
+   12.99
+  ],
+  "Köfteci Yusuf": [
+   9.95,
+   14.98
+  ],
+  "Otojet": [
+   10.99,
+   15.49
+  ],
+  "Borenco": [
+   8.99,
+   15.9
   ]
  },
  "PSRC": {
@@ -757,7 +801,8 @@
    "st": "ok",
    "url": "ekosmobility.com/fiyatlandirma",
    "d": "16 Ara 2026",
-   "marka": "Ekos Mobility"
+   "marka": "Ekos Mobility",
+   "kaynak": "resmi mobil uygulama (istasyon bazlı fiyat servisi)"
   },
   "Federal Elektrik": {
    "st": "ok",
@@ -903,7 +948,8 @@
    "st": "ok",
    "url": "metamobilite.com/#regulation",
    "d": "16 Ara 2026",
-   "marka": "Q Charge"
+   "marka": "Q Charge",
+   "kaynak": "resmi mobil uygulama (istasyon bazlı fiyat servisi)"
   },
   "Tcdd Teknik": {
    "st": "ok",
@@ -973,6 +1019,76 @@
    "url": "carbonage.net",
    "d": "16 Ara 2026",
    "marka": "Carbonage"
+  },
+  "Gezcar Turizm": {
+   "st": "ok",
+   "url": "gezcarenerji.com/fiyatlarimiz",
+   "d": "16 Ara 2026",
+   "marka": "GezCar"
+  },
+  "İncharge Elektrikli": {
+   "st": "ok",
+   "url": "incharge.com.tr",
+   "d": "16 Ara 2026",
+   "marka": "Incharge",
+   "ac": "9,80–10,90",
+   "dc": "13,00–14,00"
+  },
+  "Myz Enerji": {
+   "st": "ok",
+   "url": "myzcocharge.com/fiyatlar",
+   "d": "16 Ara 2026",
+   "marka": "Myzco"
+  },
+  "Mywest İnşaat": {
+   "st": "ok",
+   "url": "sunlightcharge.com.tr/Price.aspx",
+   "d": "16 Ara 2026",
+   "marka": "Sunlight"
+  },
+  "Başari Global": {
+   "st": "ok",
+   "url": "aktifsarj.com/pricing",
+   "d": "16 Ara 2026",
+   "marka": "Aktif Şarj"
+  },
+  "Fzy Enerji": {
+   "st": "ok",
+   "url": "fzyenergy.com/fiyatlandirma.php",
+   "d": "16 Ara 2026",
+   "marka": "FZY Energy"
+  },
+  "Mod Malkarlar": {
+   "st": "ok",
+   "url": "e-mod.com.tr/fiyatlarimiz",
+   "d": "16 Ara 2026",
+   "marka": "E-Mod"
+  },
+  "Yeni Sürdürülebilir": {
+   "st": "ok",
+   "url": "ecojet.com.tr/tr/fiyatlandirma",
+   "d": "16 Ara 2026",
+   "marka": "Ekojet"
+  },
+  "Köfteci Yusuf": {
+   "st": "ok",
+   "url": "kofteciyusufsarj.com/fiyat",
+   "d": "16 Ara 2026",
+   "marka": "Köfteci Yusuf Şarj"
+  },
+  "Otojet": {
+   "st": "ok",
+   "url": "https://apimobile.oto-jet.com.tr/exapi/charge_point/1",
+   "d": "16 Ara 2026",
+   "marka": "Otojet",
+   "kaynak": "resmi mobil uygulama (istasyon bazlı fiyat servisi)"
+  },
+  "Borenco": {
+   "st": "ok",
+   "url": "https://mobileapi.5smartportal.com.tr/api/v1/mobile/sites/1301",
+   "d": "16 Ara 2026",
+   "marka": "5Şarj",
+   "kaynak": "resmi mobil uygulama (istasyon bazlı fiyat servisi)"
   }
  }
 }
