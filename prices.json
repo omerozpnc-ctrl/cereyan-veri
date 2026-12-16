@@ -207,6 +207,102 @@
   "Mithra Pod": [
    10.99,
    15.59
+  ],
+  "Gioev Şarj": [
+   9.99,
+   13.73
+  ],
+  "Gs Mar": [
+   9.99,
+   11.99
+  ],
+  "Petrol Ofisi": [
+   8.99,
+   11.99
+  ],
+  "Form Elektrik": [
+   9.9,
+   12.5
+  ],
+  "Bölgem Mühendislik": [
+   9.59,
+   12.39
+  ],
+  "Pirim Gida": [
+   9.49,
+   12.49
+  ],
+  "RHG Enertürk": [
+   10.99,
+   13.5
+  ],
+  "Ekos Mobilite": [
+   9.99,
+   14.99
+  ],
+  "Federal Elektrik": [
+   9.9,
+   13.75
+  ],
+  "Checkpoint Şarj": [
+   7.89,
+   9.49
+  ],
+  "Tt Ventures": [
+   10.99,
+   15.99
+  ],
+  "Hes Group": [
+   10.49,
+   14.49
+  ],
+  "Enh Şarj": [
+   9.49,
+   12.99
+  ],
+  "Stl Solar": [
+   8.99,
+   11.99
+  ],
+  "Klr Enerji": [
+   11.0,
+   13.0
+  ],
+  "Maksem Elektro": [
+   9.49,
+   13.99
+  ],
+  "Rds Gayrimenkul": [
+   9.95,
+   14.98
+  ],
+  "Özka Enerji": [
+   11.99,
+   15.49
+  ],
+  "Şarjlan Teknoloji": [
+   9.49,
+   13.49
+  ],
+  "Koçaslanlar Akaryakit": [
+   9.5,
+   12.75
+  ],
+  "Karakuşlar Hali": [
+   9.99,
+   12.99
+  ],
+  "Santa Solar": [
+   10.49,
+   13.64
+  ],
+  "Enerjiturk Enerji": [
+   9.4,
+   11.8
+  ],
+  "Şarjzone Enerji": [
+   8.9,
+   12.9
   ]
  },
  "PSRC": {
@@ -214,13 +310,15 @@
    "st": "ok",
    "url": "trugo.com.tr/price",
    "d": "16 Ara 2026",
-   "dc": "12,00–14,98"
+   "dc": "12,00–14,98",
+   "marka": "Trugo"
   },
   "ZES": {
    "st": "ok",
    "url": "zes.net/tr/fiyatlandirma",
    "d": "16 Ara 2026",
-   "dc": "12,99–16,49"
+   "dc": "12,99–16,49",
+   "marka": "ZES"
   },
   "Voltrun": {
    "st": "no",
@@ -231,43 +329,50 @@
    "st": "no",
    "url": "esarj.com/fiyatlandirma",
    "d": "7 Ara 2026",
-   "dc": "9,90–14,90"
+   "dc": "9,90–14,90",
+   "marka": "Eşarj"
   },
   "Shell Recharge": {
    "st": "user",
    "d": "6 Ara 2026",
    "dc": "13,99 / 16,99",
-   "tier": 1
+   "tier": 1,
+   "marka": "Shell Recharge"
   },
   "Astor": {
    "st": "no",
    "url": "astorsarj.com.tr",
-   "d": "7 Ara 2026"
+   "d": "7 Ara 2026",
+   "marka": "Astor Şarj"
   },
   "WAT": {
    "st": "ok",
    "url": "watmobilite.com/cozumler/kamusal-alanlar",
    "d": "16 Ara 2026",
    "ac": "9,99–10,99",
-   "dc": "11,99–14,49"
+   "dc": "11,99–14,49",
+   "marka": "WAT Mobilite"
   },
   "Otowatt": {
    "st": "ok",
    "url": "otowatt.com.tr/tarifelerimiz",
-   "d": "16 Ara 2026"
+   "d": "16 Ara 2026",
+   "marka": "Otowatt"
   },
   "Otopriz": {
    "st": "ok",
    "url": "otopriz.com.tr/uyelik-ve-tarifeler",
    "d": "16 Ara 2026",
    "ac": "7,92–9,90",
-   "dc": "9,73–13,90"
+   "dc": "9,73–13,90",
+   "marka": "Otopriz"
   },
   "Ovolt": {
    "st": "ok",
    "url": "ovolt.com.tr",
    "d": "16 Ara 2026",
-   "dc": "10,49–14,49"
+   "dc": "10,49–14,49",
+   "marka": "Ovolt"
   },
   "D-Charge": {
    "st": "ok",
@@ -530,6 +635,159 @@
    "url": "mithrapod.com/tarife-ve-fiyatlar",
    "d": "16 Ara 2026",
    "marka": "Mithra Pod"
+  },
+  "Gioev Şarj": {
+   "st": "ok",
+   "url": "gioev.com/fiyatlandirma",
+   "d": "16 Ara 2026",
+   "marka": "GIO EV",
+   "ac": "7,99–9,99",
+   "dc": "11,99–13,73"
+  },
+  "Gs Mar": {
+   "st": "ok",
+   "url": "gsmcharge.com.tr/fiyatlar",
+   "d": "16 Ara 2026",
+   "marka": "GSM Charge"
+  },
+  "Petrol Ofisi": {
+   "st": "ok",
+   "url": "petrolofisi.com.tr/urun-ve-hizmetler/e-power",
+   "d": "16 Ara 2026",
+   "marka": "Petrol Ofisi e-POWER"
+  },
+  "Form Elektrik": {
+   "st": "ok",
+   "url": "epsis.net/elektrikli-arac-sarj-tarifeleri",
+   "d": "16 Ara 2026",
+   "marka": "Epsis"
+  },
+  "Bölgem Mühendislik": {
+   "st": "ok",
+   "url": "bolgem.com.tr/fiyat-tarifesi",
+   "d": "16 Ara 2026",
+   "marka": "Bölgem Mobilite"
+  },
+  "Pirim Gida": {
+   "st": "ok",
+   "url": "pirimsarj.com",
+   "d": "16 Ara 2026",
+   "marka": "Pirim Şarj"
+  },
+  "RHG Enertürk": {
+   "st": "ok",
+   "url": "enerturk.com/sarj/uyelik-tarifeler",
+   "d": "16 Ara 2026",
+   "marka": "RHG Enertürk",
+   "ac": "8,25–10,99"
+  },
+  "Ekos Mobilite": {
+   "st": "ok",
+   "url": "ekosmobility.com/fiyatlandirma",
+   "d": "16 Ara 2026",
+   "marka": "Ekos Mobility"
+  },
+  "Federal Elektrik": {
+   "st": "ok",
+   "url": "royalchargers.com/price",
+   "d": "16 Ara 2026",
+   "marka": "Royal Chargers"
+  },
+  "Checkpoint Şarj": {
+   "st": "ok",
+   "url": "checkpointsarj.com.tr",
+   "d": "16 Ara 2026",
+   "marka": "CheckPoint"
+  },
+  "Tt Ventures": {
+   "st": "ok",
+   "url": "e4sarj.com.tr/#tarifeler-ve-ucretler",
+   "d": "16 Ara 2026",
+   "marka": "E4 Şarj",
+   "ac": "9,99–10,99",
+   "dc": "13,99–15,99"
+  },
+  "Hes Group": {
+   "st": "ok",
+   "url": "ekosarj.com/sarj-agi-tarifeleri",
+   "d": "16 Ara 2026",
+   "marka": "Ekoşarj"
+  },
+  "Enh Şarj": {
+   "st": "ok",
+   "url": "enhsarj.com/#fiyatlandirma",
+   "d": "16 Ara 2026",
+   "marka": "ENH Şarj"
+  },
+  "Stl Solar": {
+   "st": "ok",
+   "url": "evsolt.com/fiyat-tarifemiz",
+   "d": "16 Ara 2026",
+   "marka": "EVSolt"
+  },
+  "Klr Enerji": {
+   "st": "ok",
+   "url": "kessarj.com/fiyat-ve-tarifeler",
+   "d": "16 Ara 2026",
+   "marka": "KES"
+  },
+  "Maksem Elektro": {
+   "st": "ok",
+   "url": "mkssarj.com/tarife",
+   "d": "16 Ara 2026",
+   "marka": "MKS Şarj"
+  },
+  "Rds Gayrimenkul": {
+   "st": "ok",
+   "url": "pilstop.com/fiyatlandirma",
+   "d": "16 Ara 2026",
+   "marka": "PilStop"
+  },
+  "Özka Enerji": {
+   "st": "ok",
+   "url": "pleco.com.tr/tr/ucretler",
+   "d": "16 Ara 2026",
+   "marka": "Pleco"
+  },
+  "Şarjlan Teknoloji": {
+   "st": "ok",
+   "url": "sarjlan.com/fiyatlandirma",
+   "d": "16 Ara 2026",
+   "marka": "Şarjlan",
+   "ac": "7,99–9,49",
+   "dc": "10,99–13,49"
+  },
+  "Koçaslanlar Akaryakit": {
+   "st": "ok",
+   "url": "sarjstart.com/Fiyatlandirma",
+   "d": "16 Ara 2026",
+   "marka": "ŞarjStart"
+  },
+  "Karakuşlar Hali": {
+   "st": "ok",
+   "url": "sarjstop.com.tr/tarifeler",
+   "d": "16 Ara 2026",
+   "marka": "ŞarjStop"
+  },
+  "Santa Solar": {
+   "st": "ok",
+   "url": "wattreise.com/tr/fiyatlar",
+   "d": "16 Ara 2026",
+   "marka": "Wattreise",
+   "ac": "8,98–10,49",
+   "dc": "11,64–13,64"
+  },
+  "Enerjiturk Enerji": {
+   "st": "ok",
+   "url": "turksarj.com.tr/ucretlendirme",
+   "d": "16 Ara 2026",
+   "marka": "Türkşarj"
+  },
+  "Şarjzone Enerji": {
+   "st": "ok",
+   "url": "evroad.com.tr",
+   "d": "16 Ara 2026",
+   "marka": "evroad"
   }
  }
 }
