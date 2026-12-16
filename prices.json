@@ -195,6 +195,18 @@
   "Aydem Plus": [
    10.99,
    13.99
+  ],
+  "Bladeco Alüminyum": [
+   9.98,
+   12.98
+  ],
+  "Solargize": [
+   9.99,
+   11.99
+  ],
+  "Mithra Pod": [
+   10.99,
+   15.59
   ]
  },
  "PSRC": {
@@ -500,6 +512,24 @@
    "url": "otowatt.com.tr/tarifelerimiz",
    "d": "16 Ara 2026",
    "marka": "Otowatt"
+  },
+  "Bladeco Alüminyum": {
+   "st": "ok",
+   "url": "bladeco.com.tr/tarifeler",
+   "d": "16 Ara 2026",
+   "marka": "Bladeco Charge"
+  },
+  "Solargize": {
+   "st": "ok",
+   "url": "solargize.com.tr/fiyatlar",
+   "d": "16 Ara 2026",
+   "marka": "Solargize"
+  },
+  "Mithra Pod": {
+   "st": "ok",
+   "url": "mithrapod.com/tarife-ve-fiyatlar",
+   "d": "16 Ara 2026",
+   "marka": "Mithra Pod"
   }
  }
 }

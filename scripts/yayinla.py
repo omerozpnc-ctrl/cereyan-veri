@@ -102,7 +102,7 @@ for k in ("camps", "price", "psrc"):
     if not yeni.get(k):
         sys.exit(f"HATA: bulut data.json'da '{k}' boş; yazılmadı")
 
-for k in ("v", "updated", "updated_tr", "camps", "price", "psrc"):
+for k in ("v", "updated", "updated_tr", "camps", "price", "psrc", "marka"):
     if k in yeni:
         eski[k] = yeni[k]
 
