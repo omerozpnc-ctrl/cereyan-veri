@@ -451,6 +451,38 @@
   "Akden Gemi": [
    11.5,
    13.6
+  ],
+  "Anttech Bilişim": [
+   9.49,
+   12.49
+  ],
+  "Migen Enerji": [
+   9.5,
+   12.5
+  ],
+  "Greenleaf Yenilenebilir": [
+   11.21,
+   13.88
+  ],
+  "Eka Enerji": [
+   9.7,
+   12.8
+  ],
+  "Tayran Grup": [
+   10.99,
+   14.99
+  ],
+  "Tüvturk Kuzey": [
+   9.9,
+   13.7
+  ],
+  "Solar Araç": [
+   12.99,
+   16.49
+  ],
+  "Hunat": [
+   9.15,
+   11.65
   ]
  },
  "PSRC": {
@@ -1168,6 +1200,56 @@
    "d": "16 Ara 2026",
    "marka": "MyPower",
    "dc": "13,50–13,60"
+  },
+  "Anttech Bilişim": {
+   "st": "ok",
+   "url": "voltup.com.tr",
+   "d": "17 Ara 2026",
+   "marka": "VoltUp"
+  },
+  "Migen Enerji": {
+   "st": "ok",
+   "url": "mig-go.com",
+   "d": "17 Ara 2026",
+   "marka": "Miggo"
+  },
+  "Greenleaf Yenilenebilir": {
+   "st": "ok",
+   "url": "acropolsarj.com/#tarifeler",
+   "d": "17 Ara 2026",
+   "marka": "Acropol"
+  },
+  "Eka Enerji": {
+   "st": "ok",
+   "url": "ekaenerjiteknoloji.com.tr/sarj/fiyat",
+   "d": "17 Ara 2026",
+   "marka": "EKA Enerji"
+  },
+  "Tayran Grup": {
+   "st": "ok",
+   "url": "sarjtak.com/fiyat-tarifesi",
+   "d": "17 Ara 2026",
+   "marka": "ŞarjTak"
+  },
+  "Tüvturk Kuzey": {
+   "st": "ok",
+   "url": "tuvturk.com.tr/hizmetlerimiz/muayene-hizmetleri/elektrikli-sarj-uniteleri-tarife-fiyatlari",
+   "d": "17 Ara 2026",
+   "marka": "TÜVTÜRK"
+  },
+  "Solar Araç": {
+   "st": "ok",
+   "url": "solarsarj.org/fiyatlar",
+   "d": "17 Ara 2026",
+   "marka": "Solarşarj",
+   "ac": "9,69–12,99",
+   "dc": "13,89–16,49"
+  },
+  "Hunat": {
+   "st": "ok",
+   "url": "ksarj.com/fiyatlandirma",
+   "d": "17 Ara 2026",
+   "marka": "K-Şarj"
   }
  }
 }
