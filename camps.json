@@ -11,13 +11,14 @@
   "per": "Süresiz · her ay yeniden",
   "ch": "SMS: SARJ yazıp 3404'e gönder",
   "until": "",
-  "checked": "11 Ara 2026",
+  "checked": "17 Ara 2026",
   "terms": [
    "Sadece Paraf Doğal kredi kartıyla yurt içi şarj harcamalarında geçerli.",
    "Her ay en fazla 300 TL indirim.",
    "Harcamadan önce Halkbank'ta kayıtlı numaradan SARJ yazıp 3404'e ücretsiz SMS gönder.",
    "ParafPara ile yapılan işlemler, iptal ve iadeler kapsam dışı.",
-   "Halkbank koşulları değiştirme veya kampanyayı durdurma hakkını saklı tutar."
+   "Halkbank koşulları değiştirme veya kampanyayı durdurma hakkını saklı tutar.",
+   "Bu bir şarj ağıyla anlaşma değil, sektör kampanyasıdır: işyeri bankada 'elektrikli araç şarj' sektöründe kayıtlıysa geçerli olur; banka işyeri sektörü uymazsa indirim vermez. Emin olmak için bankaya sor."
   ],
   "url": "https://www.paraf.com.tr/tr/parafi-taniyin/elektrikli-arac-sarj-istasyonu-indirimi.html"
  },
@@ -37,12 +38,13 @@
   "per": "1–31 Aralık 2026",
   "ch": "Paraf Mobil veya Halkbank Mobil › Hemen Katıl (harcamadan önce)",
   "until": "2026-12-31",
-  "checked": "11 Ara 2026",
+  "checked": "17 Ara 2026",
   "terms": [
    "Yurt içi şarj istasyonlarında tek seferde 350 TL ve üzeri harcamaya 75 TL ParafPara, toplam en fazla 450 TL.",
    "Aynı gün aynı iş yerindeki 350 TL üzeri harcamalardan sadece ilki sayılır.",
    "Harcamadan önce Paraf Mobil veya Halkbank Mobil'de Hemen Katıl'a bas; tüm Paraf kartların dahil olur.",
-   "Paraf Genç, Paraf Gençİz, banka kartları, ticari kartlar, Halkcard ve ParafPara ile ödemeler hariç."
+   "Paraf Genç, Paraf Gençİz, banka kartları, ticari kartlar, Halkcard ve ParafPara ile ödemeler hariç.",
+   "Bu bir şarj ağıyla anlaşma değil, sektör kampanyasıdır: işyeri bankada 'elektrikli araç şarj' sektöründe kayıtlıysa geçerli olur; banka işyeri sektörü uymazsa indirim vermez. Emin olmak için bankaya sor."
   ],
   "url": "https://www.paraf.com.tr/tr/kampanyalar/akaryakit/elektrikli-arac-sarj-istasyonu-harcamalariniza-450-tl-parafpara11.html"
  },
@@ -76,7 +78,9 @@
    "Borenco",
    "Kalyon",
    "Form Elektrik",
-   "Tcdd Teknik"
+   "Tcdd Teknik",
+   "Gersan Şarj",
+   "Santa Solar"
   ],
   "pct": 20,
   "min": 400,
@@ -108,7 +112,6 @@
    "En Yakıt",
    "MyCharge",
    "Voltrun",
-   "Hunat",
    "Manas İplik"
   ],
   "pct": 20,
@@ -120,7 +123,7 @@
   "checked": "17 Ara 2026",
   "terms": [
    "Seçili şarj istasyonlarındaki harcamaların %20'si ekstre indirimi, ayda en fazla 300 TL.",
-   "Geçerli ağlar: Trugo, ZES, CTG Elektrik, En Yakıt, MyCharge, Voltrun, Hunat Enerji.",
+   "Geçerli ağlar: Trugo, ZES, CTG Elektrik, En Yakıt, MyCharge, Voltrun.",
    "5.000 TL ve üzeri işlemler, ticari kartlar, Bankomat ve Recycle Card hariç; mobil temassız ödeme hariç.",
    "İndirim 6 Ocak 2027'de karta yansır. Express Card için katılım bedeli 9,99 TL."
   ],
@@ -175,12 +178,17 @@
    "Voltrun",
    "Otopriz",
    "Otojet",
-   "En Yakıt",
    "Zeplin",
    "Tunçmatik",
    "Mercury",
    "RHG Enertürk",
-   "Dicle Kök"
+   "Dicle Kök",
+   "Form Elektrik",
+   "Artaş Enerji",
+   "Porty Smart",
+   "Migen Enerji",
+   "Wattarya Enerji",
+   "Hunat"
   ],
   "pct": 20,
   "cap": 750,
@@ -190,7 +198,7 @@
   "checked": "17 Ara 2026",
   "terms": [
    "Bankkart'ın anlaşmalı şarj istasyonlarında Bankkart POS'undan yapılan her ödemenin %20'si kadar Jest Lira, toplam en fazla 750 TL.",
-   "Anlaşmalı ağlardan bazıları: Trugo, WAT Mobilite, Eşarj, Astor, Petrol Ofisi, Voltrun, Otopriz, Otojet, En Yakıt, Zeplin, Tunçmatik, Mercury Şarj, RHG Enertürk. Tam liste Bankkart sitesinde.",
+   "Anlaşmalı ağlar (Bankkart resmi listesi): Trugo, Eşarj, WAT Mobilite, Astor, Petrol Ofisi, Voltrun, Otopriz, Otojet, EPSIS, efish, Porty, Zeplin, Tunçmatik, Miggo, Wattarya, Mercury Şarj, K-Şarj, RHG Enertürk, Konya Elektrikli Araçlar.",
    "Ödemeden önce Bankkart Mobil'den veya bankkart.com.tr'den katıl. Sadece asıl kart sahibi katılabilir.",
    "Bankkart Başak, Ticari, Business ve ücretsiz kartlar hariç."
   ],
@@ -217,7 +225,8 @@
    "Yurt içi şarj istasyonlarında her 750 TL ve üzeri harcamaya 50 TL ParaPuan, toplam en fazla 500 TL.",
    "Aynı gün aynı iş yerindeki işlemlerden sadece ilki sayılır.",
    "Harcamadan önce QNB Mobil'den, SARJ yazıp 2273'e SMS ile veya 0850 222 09 00'dan katıl.",
-   "ParaPuanlar 31 Ocak 2027'ye kadar kullanılabilir."
+   "ParaPuanlar 31 Ocak 2027'ye kadar kullanılabilir.",
+   "Bu bir şarj ağıyla anlaşma değil, sektör kampanyasıdır: işyeri bankada 'elektrikli araç şarj' sektöründe kayıtlıysa geçerli olur; banka işyeri sektörü uymazsa indirim vermez. Emin olmak için bankaya sor."
   ],
   "url": "https://www.qnbcard.com.tr/kampanyalar/elektrikli-arac-sarj-istasyonlarinda-500-tlye-varan-parapuan-kazanin-43761"
  },
@@ -238,10 +247,10 @@
    "Şarj istasyonu harcamalarının %20'si nakit iade, toplam en fazla 500 TL.",
    "İlk harcamadan önce ON Dijital uygulamasında Hemen Katıl'a bas.",
    "Firmaların kendi cüzdan uygulamalarına para yükleme ve bakiye yüklemeleri hariç.",
-   "İade 5 iş gününde karta yansır."
+   "İade 5 iş gününde karta yansır.",
+   "Bu bir şarj ağıyla anlaşma değil, sektör kampanyasıdır: işyeri bankada 'elektrikli araç şarj' sektöründe kayıtlıysa geçerli olur; banka işyeri sektörü uymazsa indirim vermez. Emin olmak için bankaya sor."
   ],
-  "url": "https://on.com.tr/on-kredi-karti-elektrikli-arac-sarj-kampanyasi",
-  "not": "7 Ara 2026 gece kontrolünde resmi sayfa açılamadı; son doğrulama tarihi korunuyor."
+  "url": "https://on.com.tr/on-kredi-karti-elektrikli-arac-sarj-kampanyasi"
  },
  {
   "id": "c_ykwat",
@@ -288,7 +297,7 @@
    "Shell Recharge uygulamasından tek seferde 500 TL ve üzeri şarja %50 bonus.",
    "Takvim gününde en fazla 1 kez bonus; kampanya boyunca toplam en fazla 750 TL bonus.",
    "İlk harcamadan önce BonusFlaş'ta Hemen Katıl'a bas ve Shell Recharge Türkiye uygulamasına kayıt ol.",
-   "Altın Bonus, Bonus Paracard ve Bonus Flexi hariç. Bonuslar 5 Ocak – 5 Şubat 2027 arasında kullanılabilir."
+   "Bonus Paracard ve Bonus Flexi hariç. Bonuslar 5 Ocak – 5 Şubat 2027 arasında kullanılabilir."
   ],
   "url": "https://www.bonus.com.tr/kampanyalar/shell-recharge-bonus-kampanyasi"
  },
@@ -309,7 +318,7 @@
   "per": "1–31 Aralık 2026",
   "ch": "BonusFlaş › Hemen Katıl (ilk harcamadan önce)",
   "until": "2026-12-31",
-  "checked": "16 Ara 2026",
+  "checked": "17 Ara 2026",
   "terms": [
    "Ovolt istasyonlarında veya Ovolt uygulamasında tek seferde 350 TL ve üzeri harcamaya 75 TL bonus.",
    "Günde sadece ilk harcama sayılır; toplam en fazla 750 TL bonus.",
@@ -401,14 +410,13 @@
   "per": "24 Aralık 2026'ya kadar",
   "ch": "Otomatik · indirimli fiyat ekranda görünür",
   "until": "2026-12-24",
-  "checked": "16 Ara 2026",
+  "checked": "17 Ara 2026",
   "terms": [
-   "Sadece seçili 44 Otowatt DC hızlı şarj istasyonunda geçerli (liste Otowatt sitesinde ve uygulamasında).",
+   "Sadece seçili 45 Otowatt istasyonunda geçerli (liste Otowatt sitesinde ve uygulamasında).",
    "Birim fiyattan %25 indirim; indirimli fiyat şarj başlamadan önce gösterilir.",
    "Diğer indirim ve kampanyalarla birleşmez; birden fazla avantaj varsa en avantajlısı uygulanır."
   ],
-  "url": "https://www.otowatt.com.tr/haber/secili-otowatt-istasyonlarinda-25-indirim-firsati",
-  "not": "7 Ara 2026 gece kontrolünde resmi sayfa açılamadı; son doğrulama tarihi korunuyor."
+  "url": "https://www.otowatt.com.tr/haber/secili-otowatt-istasyonlarinda-25-indirim-firsati"
  },
  {
   "id": "c_otopriz",
@@ -1480,6 +1488,18 @@
    [
     41.45495,
     31.7644
+   ],
+   [
+    40.810287,
+    27.035573
+   ],
+   [
+    40.811766,
+    27.038673
+   ],
+   [
+    40.99519,
+    39.6664
    ]
   ],
   "net": [
@@ -1492,11 +1512,11 @@
   "until": "2027-01-31",
   "checked": "17 Ara 2026",
   "terms": [
-   "WAT Mobilite'nin resmi tarife sayfasındaki 'İndirimli Tarifeler' listesinde yer alan 140 lokasyonda DC şarj 11,99 ₺/kWh (standart DC tarifesi en fazla 14,49 ₺/kWh).",
+   "WAT Mobilite'nin resmi tarife sayfasındaki 'İndirimli Tarifeler' listesinde yer alan 144 lokasyonda DC şarj 11,99 ₺/kWh (standart DC tarifesi en fazla 14,49 ₺/kWh).",
    "İndirim yalnız listedeki lokasyonlarda ve DC soketlerde geçerlidir; bu istasyon listede.",
    "WAT, lokasyon fiyatlarını değiştirme hakkını saklı tutar; güncel fiyat WAT mobil uygulamasında görünür."
   ],
   "url": "https://www.watmobilite.com/cozumler/kamusal-alanlar#guncel-fiyat-ve-tarifeler",
-  "not": "pts: WAT indirimli tarife listesindeki lokasyonların EPDK kayıtlı konumları (isim eşleşmesi, 135/140). Yüzde, 14,49→11,99 farkıdır."
+  "not": "pts: WAT indirimli tarife listesindeki lokasyonların EPDK kayıtlı konumları (isim eşleşmesi, 140/144). Yüzde, 14,49→11,99 farkıdır."
  }
 ]
