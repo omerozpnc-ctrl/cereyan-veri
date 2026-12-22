@@ -1,0 +1,165 @@
+import json, sys, os, re, difflib, subprocess, numpy as np, soundfile as sf, librosa, hashlib, matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+from matplotlib.patches import Circle, Rectangle, Polygon, FancyBboxPatch, Ellipse, Wedge
+from matplotlib.animation import FuncAnimation, FFMpegWriter
+plt.rcParams.update({"font.family":"Inter"})
+BG="#0E1A2B"; FG="#F4F1EA"; AMB="#FFB020"; RED="#FF6B5A"; MUT="#B9C4D3"; FPS=30; SR=48000
+S={s["id"]:s for s in json.load(open("specs.json"))}
+def key(t): return hashlib.md5(t.encode()).hexdigest()[:10]
+def nw(x): return re.sub(r"[^a-z0-9]","",x.lower())
+# ---------- audio ----------
+def clip(text):
+    a,_=librosa.load(f"vo/{key(text)}.wav",sr=SR)
+    _,(i0,i1)=librosa.effects.trim(a,top_db=35); a=a[max(0,i0-int(0.06*SR)):min(len(a),i1+int(0.04*SR))]
+    # cut junk before first expected word using whisper word timestamps
+    from faster_whisper import WhisperModel
+    global W
+    if "W" not in globals(): W=WhisperModel('base.en',device='cpu',compute_type='int8')
+    segs,_=W.transcribe(librosa.resample(a,orig_sr=SR,target_sr=16000),word_timestamps=True)
+    words=[w for s in segs for w in s.words]
+    first=nw(text.split()[0])
+    for i,w in enumerate(words[:4]):
+        if difflib.SequenceMatcher(None,nw(w.word),first).ratio()>0.6:
+            if i>0:
+                cut=max(0,words[i].start-0.06); a=a[int(cut*SR):]; print("  trimmed",[x.word for x in words[:i]],"from",text[:30])
+            break
+    fade=int(0.01*SR); a[:fade]*=np.linspace(0,1,fade); a[-fade:]*=np.linspace(1,0,fade)
+    return a
+def build_audio(s):
+    parts=[]; scenes=[]; caps=[]; t=0.25
+    for li,(txt,big,ic) in enumerate(s["lines"]):
+        a=clip(txt); d=len(a)/SR
+        scenes.append([t if li else 0,d]); parts.append((t,a))
+        ws=txt.split(); n=len(ws); chunks=[ws[i:i+3] for i in range(0,n,3)]
+        tot=sum(len(" ".join(c)) for c in chunks); u=t
+        for c in chunks:
+            dd=d*len(" ".join(c))/tot; caps.append([u,u+dd," ".join(c)]); u+=dd
+        t+=d+(0.18 if li<len(s["lines"])-2 else 0.35)
+    total=t+0.9
+    for i in range(len(scenes)-1): scenes[i][1]=scenes[i+1][0]-scenes[i][0]
+    scenes[-1][1]=total-scenes[-1][0]
+    v=np.zeros(int(total*SR)+SR)
+    for st,a in parts: i=int(st*SR); v[i:i+len(a)]+=a
+    v=v[:int(total*SR)]; v=v/np.max(np.abs(v))*0.9
+    # music: pluck arpeggio 120 bpm + kick + whoosh at scene starts
+    rng=np.random.default_rng(len(s["id"])); m=np.zeros_like(v); beat=0.5
+    roots={"octopus":57,"wombat":55,"neutron":52,"honey":60,"oxford":53,"banana":62,"cleopatra":50}[s["id"]]
+    prog=[[0,4,7,12],[-3,0,4,9],[-7,-3,0,5],[-5,-1,2,7]]
+    for k in range(int(total/beat*2)):
+        st=k*beat/2; ch=prog[(k//8)%4]; note=roots+ch[k%4]+(12 if k%8>=6 else 0)
+        f=440*2**((note-69)/12); n=int(0.35*SR); tt=np.arange(n)/SR
+        tone=(np.sin(2*np.pi*f*tt)+0.3*np.sin(4*np.pi*f*tt))*np.exp(-tt*9)
+        i=int(st*SR); m[i:i+n]+=0.25*tone[:len(m[i:i+n])]
+        if k%2==0:
+            n2=int(0.2*SR); tt=np.arange(n2)/SR; kick=np.sin(2*np.pi*(50+80*np.exp(-tt*30))*tt)*np.exp(-tt*18)
+            m[i:i+n2]+=0.5*kick[:len(m[i:i+n2])]
+    for st,_ in scenes[1:]:
+        n=int(0.35*SR); nz=rng.normal(0,1,n); env=np.sin(np.linspace(0,np.pi,n))**2
+        nz=np.convolve(nz,np.ones(30)/30,"same")*env; i=max(0,int((st-0.15)*SR)); m[i:i+n]+=0.6*nz[:len(m[i:i+n])]
+    m=m/np.max(np.abs(m))*0.9
+    fo=int(0.8*SR); m[-fo:]*=np.linspace(1,0,fo)
+    sf.write(f"out/{s['id']}_voice.wav",v,SR); sf.write(f"out/{s['id']}_music.wav",m,SR)
+    json.dump(dict(scenes=scenes,caps=caps,total=total),open(f"out/{s['id']}_plan.json","w"))
+# ---------- visuals ----------
+def ease(p): p=min(max(p,0),1); return 1-(1-p)**3
+def pop(p): p=min(max(p,0),1); return 1+0.3*np.sin(p*np.pi)*(1-p) if p<1 else 1
+def heart(ax,x,y,r,c,a=1):
+    t=np.linspace(0,2*np.pi,80); hx=16*np.sin(t)**3; hy=13*np.cos(t)-5*np.cos(2*t)-2*np.cos(3*t)-np.cos(4*t)
+    ax.add_patch(Polygon(np.c_[x+hx*r/16,y+hy*r/16],color=c,alpha=a))
+def cube(ax,x,y,r,c,a=1):
+    ax.add_patch(Polygon([[x-r,y],[x,y-r*.55],[x+r,y],[x,y+r*.55]],color=c,alpha=a))
+    ax.add_patch(Polygon([[x-r,y],[x,y-r*.55],[x,y-r*1.6],[x-r,y-r*1.05]],color=c,alpha=a*.75))
+    ax.add_patch(Polygon([[x+r,y],[x,y-r*.55],[x,y-r*1.6],[x+r,y-r*1.05]],color=c,alpha=a*.5))
+def pyramid(ax,x,y,r,a=1):
+    ax.add_patch(Polygon([[x-r,y],[x+r,y],[x,y+r*.95]],color="#E3B868",alpha=a))
+    ax.add_patch(Polygon([[x,y],[x+r,y],[x,y+r*.95]],color="#B88A3E",alpha=a))
+def jar(ax,x,y,r,a=1):
+    ax.add_patch(FancyBboxPatch((x-r,y-r),2*r,1.7*r,boxstyle=f"round,pad=0,rounding_size={r*.4}",color=AMB,alpha=a))
+    ax.add_patch(Rectangle((x-r*.8,y+.7*r),1.6*r,.35*r,color="#8A5A2B",alpha=a))
+    ax.text(x,y-.1*r,"HONEY",ha="center",va="center",fontsize=30,weight="black",color="#5A3A10",alpha=a)
+def icon(ax,ic,p,col,li,s):
+    q=ease(p*2.5); b=1+0.06*np.sin(p*20)
+    if ic=="heart3":
+        for i,x in enumerate([30,54,78]):
+            c="#5AA9FF" if (s["id"]=="octopus" and li==5) else RED
+            heart(ax,x,72,11*q*(b if i==2 or li!=1 else 1),c)
+        if li==1: ax.text(54,50,"gills   gills    body",ha="center",fontsize=30,color=MUT)
+    elif ic=="flat":
+        xs=np.linspace(10,98,300); stop=ease(p*1.5)
+        ys=72+np.where(xs<54,10*np.sin(xs*1.2)*np.exp(-((xs%12)-6)**2/4),0)*1+np.where(xs<54,0,0)
+        ys=np.where(xs<54,72+14*np.exp(-((xs%14)-7)**2/1.5),72)
+        k=int(300*stop); ax.plot(xs[:k],ys[:k],color=RED,lw=7)
+    elif ic=="drop":
+        t=np.linspace(0,2*np.pi,80); r=14*q
+        ax.add_patch(Polygon(np.c_[54+r*np.sin(t)*np.where(np.cos(t)<0,1,np.abs(np.sin(t/2))**.8*1.0),70+r*np.cos(t)*1.4],color="#3D7BFF"))
+    elif ic=="cube": cube(ax,54,84,18*q*b,col)
+    elif ic=="cubes":
+        n=int(100*ease(p/0.8))
+        for i in range(n): cube(ax,18+(i%10)*8,104-(i//10)*5,3.2,col)
+        ax.text(54,42,f"{n}",ha="center",fontsize=60,weight="black",color=col)
+    elif ic=="star":
+        r=12*q*b
+        for k in range(12):
+            a_=k*np.pi/6+p; ax.plot([54+r*1.3*np.cos(a_),54+r*2*np.cos(a_)],[72+r*1.3*np.sin(a_),72+r*2*np.sin(a_)],color=col,lw=5)
+        ax.add_patch(Circle((54,72),r,color=col)); ax.add_patch(Circle((54,72),r*.6,color=FG))
+    elif ic=="jar": jar(ax,54,72,15*q)
+    elif ic=="pyramid": pyramid(ax,54,52,26*q)
+    elif ic=="uni":
+        x0=30; w=48
+        ax.add_patch(Polygon([[x0-3,92],[x0+w+3,92],[54,106]],color=col,alpha=q))
+        for k in range(5): ax.add_patch(Rectangle((x0+3+k*10,58),4,32*q,color=FG))
+        ax.add_patch(Rectangle((x0-3,54),w+6,4,color=col,alpha=q))
+    elif ic in ("timeline1","timeline2","tl_a","tl_b"):
+        if ic.startswith("timeline"): lo,hi=1000,1400; pts=[(1096,"OXFORD",col),(1325,"AZTECS",RED)]
+        else: lo,hi=-2700,2100; pts=[(-2560,"PYRAMID","#E3B868"),(-51,"CLEOPATRA",col),(2026,"YOU",FG)]
+        X=lambda yr:12+84*(yr-lo)/(hi-lo); ax.plot([10,98],[70,70],color=MUT,lw=4)
+        shown=pts if ic in("timeline2","tl_b") else pts[:2] if ic=="tl_a" else pts[:1]
+        for yr,lab,c in shown:
+            ax.add_patch(Circle((X(yr),70),2.4,color=c)); ax.text(X(yr),76,lab,ha="center",fontsize=24,weight="bold",color=c)
+            ax.text(X(yr),59,str(yr) if yr>0 else f"{-yr} BC",ha="center",fontsize=22,color=MUT)
+        seg={"timeline2":(1096,1325),"tl_a":(-2560,-51),"tl_b":(-51,2026)}.get(ic)
+        if seg: x1,x2=X(seg[0]),X(seg[1]); xe=x1+(x2-x1)*ease(p*1.6); ax.plot([x1,xe],[66,66],color=AMB,lw=9)
+    elif ic=="banana":
+        t=np.linspace(0.2,2.94,60); R=30; cx,cy=54,98
+        outer=np.c_[cx+R*np.cos(t+np.pi),cy+R*np.sin(t+np.pi)*1.0]; inner=np.c_[cx+(R-9*np.sin(t))*np.cos(t+np.pi),cy+(R-9*np.sin(t))*np.sin(t+np.pi)][::-1]
+        sc=q; P=np.r_[outer,inner]; P=(P-[54,80])*sc+[54,80]; ax.add_patch(Polygon(P,color="#FFE14D"))
+    elif ic=="straw":
+        r=16*q*b; t=np.linspace(0,2*np.pi,60); ax.add_patch(Polygon(np.c_[54+r*np.sin(t)*(0.6+0.4*np.cos(t)*-1)**.7*1.1,72+r*1.2*np.cos(t)],color="#E8344E"))
+        ax.add_patch(Polygon([[54-r*.6,72+r*1.1],[54+r*.6,72+r*1.1],[54,72+r*.7]],color="#3FB950"))
+        rng=np.random.default_rng(3)
+        for k in range(14): ax.add_patch(Ellipse((54+rng.uniform(-.5,.5)*r,72+rng.uniform(-.8,.8)*r),1.2,1.8,color="#FFE14D"))
+FIG=plt.figure(figsize=(10.8,19.2),dpi=100)
+def render(sid):
+    s=S[sid]; plan=json.load(open(f"out/{sid}_plan.json")); col=s["color"]
+    scen=plan["scenes"]; caps=plan["caps"]; total=plan["total"]
+    def draw(k):
+        t=k/FPS; FIG.clf(); FIG.patch.set_facecolor(BG); ax=FIG.add_axes([0,0,1,1]); ax.set_xlim(0,108); ax.set_ylim(0,192); ax.axis("off")
+        for j in range(3): ax.add_patch(Circle((20+34*j+8*np.sin(t*.5+j),150-40*j+6*np.cos(t*.4+j)),26,color=col,alpha=.07))
+        ax.text(54,184,"AXIS EXPLAINED",ha="center",fontsize=26,weight="bold",color=AMB)
+        i=max(j for j,(st,d) in enumerate(scen) if st<=t+1e-6); st,d=scen[i]; p=(t-st)/max(d,.01)
+        txt,big,ic=s["lines"][i]; last=i==len(scen)-1
+        if last:
+            sc=pop(p*2.5); ax.text(54,118,"FOLLOW",ha="center",fontsize=120*sc,weight="black",color=AMB)
+            ax.text(54,96,"for facts that sound fake\n(but aren't)",ha="center",va="center",fontsize=46,color=FG)
+            ax.text(54,66,"Source: "+s["source"],ha="center",va="center",fontsize=24,color=MUT,wrap=True)
+        else:
+            sz=(110 if i==0 else 92); L=len(big); sz=min(sz,int(1000/max(L,6)))
+            ax.text(54,132,big,ha="center",va="center",fontsize=sz*pop(p*4),weight="black",color=col if i%2==0 else FG,rotation=-4 if i==0 else 0)
+            icon(ax,ic,p,col,i,s)
+        for a,b,c in caps:
+            if a<=t<b+0.08:
+                ax.text(54,26,c,ha="center",va="center",fontsize=min(54,int(1150/max(len(c),1))),weight="black",color=FG,bbox=dict(boxstyle="round,pad=0.45",fc="#000000",ec="none",alpha=.6)); break
+    if len(sys.argv)>2 and sys.argv[2]=="stills":
+        for i,(st,d) in enumerate(scen):
+            draw(int((st+d*0.6)*FPS)); FIG.savefig(f"out/{sid}_still{i}.png",dpi=40,facecolor=BG)
+        return
+    FuncAnimation(FIG,draw,frames=int(total*FPS)).save(f"out/{sid}_video.mp4",writer=FFMpegWriter(fps=FPS,bitrate=6000,codec="libx264",extra_args=["-pix_fmt","yuv420p","-preset","veryfast"]),savefig_kwargs={"facecolor":BG})
+    subprocess.run(["ffmpeg","-y","-loglevel","error","-i",f"out/{sid}_video.mp4","-i",f"out/{sid}_voice.wav","-i",f"out/{sid}_music.wav","-filter_complex",
+      "[1:a]aresample=48000,apad,loudnorm=I=-14:TP=-1.5[v];[2:a]volume=0.12[m];[v][m]amix=inputs=2:duration=longest:normalize=0[a]",
+      "-map","0:v","-map","[a]","-c:v","copy","-c:a","aac","-b:a","192k","-t",f"{total:.3f}",f"out/axis_short_{sid}.mp4"],check=True)
+if __name__=="__main__":
+    mode=sys.argv[1]
+    if mode=="audio":
+        for sid in S: build_audio(S[sid]); print(sid,json.load(open(f"out/{sid}_plan.json"))["total"],flush=True)
+    else: render(mode)
