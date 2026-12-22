@@ -139,6 +139,63 @@
       "aciklama": "Bir hata mı gördün? 🙌\n\nEksik bir istasyon, yanlış bir fiyat ya da süresi bitmiş bir kampanya gördüysen DM'den yaz. Resmi kaynaktan kontrol edip düzeltelim.\n\nAndroid sürümü çok yakında; teste katılmak için de DM'den Gmail adresini gönderebilirsin.\n\n#elektrikliaraç #şarjistasyonu #elektrikliaraba #togg #cereyan",
       "durum": "business_suite_planlandi",
       "planlama_notu": "17 Ara Perşembe planlandı, 20:30"
+    },
+    {
+      "no": 18,
+      "tur": "foto",
+      "medya": "18.jpg",
+      "tarih": "2026-12-28",
+      "aciklama": "Şarj ağı seçerken 4 soru 🔌\n\n1️⃣ kWh fiyatı ne? Ağların fiyatları birbirinden farklı olabilir.\n2️⃣ AC mi, DC mi? Aynı ağda iki türün fiyatı farklıdır.\n3️⃣ Soketim uygun mu? Aracının soket tipine uyan istasyonu seç.\n4️⃣ Kartıma kampanya var mı? Koşullar bankanın resmi sayfasında yazar.\n\nCereyan bu dördünü tek ekranda gösterir.\n\nAndroid sürümü çok yakında. Teste katılmak için DM'den Gmail adresini gönder.\n\n#elektrikliaraç #şarjistasyonu #elektrikliaraba #togg #cereyan",
+      "durum": "bekliyor"
+    },
+    {
+      "no": 19,
+      "tur": "foto",
+      "medya": "19.jpg",
+      "tarih": "2026-12-29",
+      "aciklama": "Liste fiyatı her zaman ödediğin tutar değil 💳\n\nAğın resmi sitesindeki kWh fiyatı bir yana, kartına ya da hattına uyan bir kampanya varsa ödediğin net tutar değişebilir. Cereyan cüzdanına eklediğin kart ve hatlara göre uygun kampanyaları istasyonun yanında gösterir.\n\nKampanya koşullarını her zaman bankanın resmi sayfasında da kontrol et.\n\n#elektrikliaraç #kampanya #şarjistasyonu #elektrikliaraba #cereyan",
+      "durum": "bekliyor"
+    },
+    {
+      "no": 20,
+      "tur": "reels",
+      "medya": "20.mp4",
+      "kapak": "20_kapak.jpg",
+      "tarih": "2026-12-30",
+      "aciklama": "Şarj istasyonunun önündesin, karşında farklı ağların istasyonları var. Hangisi sana uygun? 📱\n\nCereyan'da fiyatı, soketi ve kartına uyan kampanyayı tek ekranda karşılaştır.\n\nVideo canlandırmadır; istasyonlar temsilidir.\n\nAndroid sürümü çok yakında. Teste katılmak için DM'den Gmail adresini gönder.\n\n#reels #elektrikliaraç #şarjistasyonu #elektrikliaraba #cereyan",
+      "durum": "bekliyor"
+    },
+    {
+      "no": 21,
+      "tur": "foto",
+      "medya": "21.jpg",
+      "tarih": "2026-12-31",
+      "aciklama": "Yılbaşı yolculuğuna hazır mısın? 🚗\n\nTatil trafiğinde istasyonlar yoğun olabilir:\n• Rotanı önceden planla, yol üstündeki istasyonlara bak.\n• Bir yedek istasyon belirle.\n• Kampanyaya katılım gerekiyorsa yola çıkmadan katıl.\n\nCereyan'ın rota planlayıcısı nereden nereye gittiğini yazınca şarj duraklarını önerir.\n\n#elektrikliaraç #yılbaşı #şarjistasyonu #elektrikliaraba #cereyan",
+      "durum": "bekliyor"
+    },
+    {
+      "no": 22,
+      "tur": "foto",
+      "medya": "22.jpg",
+      "tarih": "2027-01-01",
+      "aciklama": "Mutlu yıllar! ⚡\n\n2027'de bol kilometre, bol yeşil yol dileriz. Yeni yılda her şarjdan önce karşılaştırmayı unutma.\n\n#mutluyıllar #elektrikliaraç #elektrikliaraba #cereyan",
+      "durum": "bekliyor"
+    },
+    {
+      "no": 23,
+      "tur": "foto",
+      "medya": "23.jpg",
+      "tarih": "2027-01-02",
+      "aciklama": "Fiyatlar nereden geliyor? 🔎\n\n• Şarj fiyatları: ağların kendi resmi sitelerinden.\n• İstasyon listesi: EPDK'nın resmi verisinden.\n• Kampanyalar: bankaların resmi kampanya sayfalarından.\n\nHer istasyonda bilginin kaynağı ve güncelleme tarihi yazar. Bir hata görürsen DM'den yaz.\n\n#elektrikliaraç #şarjistasyonu #epdk #elektrikliaraba #cereyan",
+      "durum": "bekliyor"
+    },
+    {
+      "no": 24,
+      "tur": "foto",
+      "medya": "24.jpg",
+      "tarih": "2027-01-03",
+      "aciklama": "Soketin uyuyor mu? 🔌\n\nHer istasyon her araca uygun değil. Türkiye'de AC şarjda çoğunlukla Type 2, DC hızlı şarjda çoğunlukla CCS2 kullanılır.\n\nCereyan'da aracını seç, \"Soketime uygun\" filtresiyle yalnızca sana uyan istasyonları gör.\n\nAndroid sürümü çok yakında. Teste katılmak için DM'den Gmail adresini gönder.\n\n#elektrikliaraç #ccs2 #şarjistasyonu #elektrikliaraba #cereyan",
+      "durum": "bekliyor"
     }
   ]
 }
