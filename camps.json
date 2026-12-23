@@ -11,12 +11,13 @@
   "per": "Süresiz · her ay yeniden",
   "ch": "SMS: SARJ yazıp 3404'e gönder",
   "until": "",
-  "checked": "19 Ara 2026 (resmi siteye şu an erişilemiyor)",
+  "checked": "23 Ara 2026",
   "terms": [
    "Sadece Paraf Doğal kredi kartıyla yurt içi şarj harcamalarında geçerli.",
    "Her ay en fazla 300 TL indirim.",
    "Harcamadan önce Halkbank'ta kayıtlı numaradan SARJ yazıp 3404'e ücretsiz SMS gönder.",
    "ParafPara ile yapılan işlemler, iptal ve iadeler kapsam dışı.",
+   "%10 indirim ödülü başka bir indirim ödülü ile birleştirilemez; çakışmada daha büyük ödül yansıtılır.",
    "Halkbank koşulları değiştirme veya kampanyayı durdurma hakkını saklı tutar.",
    "Bu bir şarj ağıyla anlaşma değil, sektör kampanyasıdır: işyeri bankada 'elektrikli araç şarj' sektöründe kayıtlıysa geçerli olur; banka işyeri sektörü uymazsa indirim vermez. Emin olmak için bankaya sor."
   ],
@@ -38,12 +39,13 @@
   "per": "1–31 Aralık 2026",
   "ch": "Paraf Mobil veya Halkbank Mobil › Hemen Katıl (harcamadan önce)",
   "until": "2026-12-31",
-  "checked": "19 Ara 2026 (resmi siteye şu an erişilemiyor)",
+  "checked": "23 Ara 2026",
   "terms": [
    "Yurt içi şarj istasyonlarında tek seferde 350 TL ve üzeri harcamaya 75 TL ParafPara, toplam en fazla 450 TL.",
    "Aynı gün aynı iş yerindeki 350 TL üzeri harcamalardan sadece ilki sayılır.",
    "Harcamadan önce Paraf Mobil veya Halkbank Mobil'de Hemen Katıl'a bas; tüm Paraf kartların dahil olur.",
    "Paraf Genç, Paraf Gençİz, banka kartları, ticari kartlar, Halkcard ve ParafPara ile ödemeler hariç.",
+   "ParafPara, harcamanın bankaya ulaşmasından bir gün sonra karta yansır.",
    "Bu bir şarj ağıyla anlaşma değil, sektör kampanyasıdır: işyeri bankada 'elektrikli araç şarj' sektöründe kayıtlıysa geçerli olur; banka işyeri sektörü uymazsa indirim vermez. Emin olmak için bankaya sor."
   ],
   "url": "https://www.paraf.com.tr/tr/kampanyalar/akaryakit/elektrikli-arac-sarj-istasyonu-harcamalariniza-450-tl-parafpara11.html"
@@ -341,7 +343,7 @@
   "per": "31 Aralık 2026'ya kadar",
   "ch": "Vodafone Happy'den kodu al, Zes uygulamasında Profil › Kampanyalar › Kod Ekle",
   "until": "2026-12-31",
-  "checked": "19 Ara 2026",
+  "checked": "23 Ara 2026",
   "terms": [
    "ZES'in halka açık AC, DC ve HPC istasyonlarında kodla başlatılan her şarja %15 indirim.",
    "Red Premium ayda 2 kez, Red Elite ayda 3 kez yararlanır. Kodlar tek kullanımlık.",
@@ -363,7 +365,7 @@
   "per": "31 Aralık 2026'ya kadar",
   "ch": "Vodafone Pay › Kampanyalar › Vodafone Pay ZES Kampanyası › Kampanyaya Katıl (önce)",
   "until": "2026-12-31",
-  "checked": "19 Ara 2026",
+  "checked": "23 Ara 2026",
   "terms": [
    "Vodafone Pay kartıyla ZES istasyonlarındaki her harcamaya %15 nakit iade, toplam en fazla 500 TL.",
    "Harcamadan önce Vodafone Pay uygulamasında Kampanyaya Katıl'a bas.",

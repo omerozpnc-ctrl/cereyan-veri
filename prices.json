@@ -501,9 +501,9 @@
    "marka": "ZES"
   },
   "Voltrun": {
-   "st": "no",
+   "st": "ok",
    "url": "voltrun.com/tr/tarifeler",
-   "d": "11 Ara 2026"
+   "d": "23 Ara 2026"
   },
   "Eşarj": {
    "st": "ok",
@@ -520,9 +520,9 @@
    "marka": "Shell Recharge"
   },
   "Astor": {
-   "st": "no",
+   "st": "ok",
    "url": "astorsarj.com.tr",
-   "d": "19 Ara 2026",
+   "d": "23 Ara 2026",
    "marka": "Astor Şarj"
   },
   "WAT": {
@@ -1202,9 +1202,9 @@
    "dc": "13,50–13,60"
   },
   "Anttech Bilişim": {
-   "st": "no",
+   "st": "ok",
    "url": "voltup.com.tr",
-   "d": "17 Ara 2026",
+   "d": "23 Ara 2026",
    "marka": "VoltUp"
   },
   "Migen Enerji": {
@@ -1232,9 +1232,9 @@
    "marka": "ŞarjTak"
   },
   "Tüvturk Kuzey": {
-   "st": "no",
+   "st": "ok",
    "url": "tuvturk.com.tr/hizmetlerimiz/muayene-hizmetleri/elektrikli-sarj-uniteleri-tarife-fiyatlari",
-   "d": "17 Ara 2026",
+   "d": "23 Ara 2026",
    "marka": "TÜVTÜRK"
   },
   "Solar Araç": {
