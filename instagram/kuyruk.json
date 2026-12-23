@@ -196,6 +196,29 @@
       "tarih": "2027-01-03",
       "aciklama": "Soketin uyuyor mu? 🔌\n\nHer istasyon her araca uygun değil. Türkiye'de AC şarjda çoğunlukla Type 2, DC hızlı şarjda çoğunlukla CCS2 kullanılır.\n\nCereyan'da aracını seç, \"Soketime uygun\" filtresiyle yalnızca sana uyan istasyonları gör.\n\nAndroid sürümü çok yakında. Teste katılmak için DM'den Gmail adresini gönder.\n\n#elektrikliaraç #ccs2 #şarjistasyonu #elektrikliaraba #cereyan",
       "durum": "bekliyor"
+    },
+    {
+      "no": "R1",
+      "tur": "reels",
+      "medya": "R1.mp4",
+      "kapak": "R1_kapak.jpg",
+      "tarih": "2026-12-25",
+      "saat": "13:00",
+      "aciklama": "Şarj etmeden önce Cereyan'a bak! ⚡\n\nŞarj fiyatlarını karşılaştır, kartına ve hattına uyan kampanyayı kaçırma. Kart indirimi fiyattan düşülmüş hâliyle görünür.\n\niPhone'da App Store'dan ücretsiz indir. Android sürümü çok yakında; teste katılmak için DM'den Gmail adresini gönder.\n\nCanlandırmadır; görüntüler ve seslendirme yapay zekâ ile oluşturulmuştur. Togg ve diğer markalarla iş birliği içermez.\n\n#elektrikliaraç #şarjistasyonu #togg #elektrikliaraba #cereyan",
+      "durum": "bekliyor",
+      "not": "VakıfBank kampanyası 31.12.2026'da bitiyor; en geç 31 Ara yayın"
+    },
+    {
+      "no": "R2",
+      "tur": "reels",
+      "medya": "R2.mp4",
+      "kapak": "R2_kapak.jpg",
+      "tarih": "2026-12-28",
+      "saat": "13:00",
+      "aciklama": "Aynı istasyon, aynı şarj, farklı tutar. 💳\n\nKartında şarj indirimi olabilir, haberin var mı? Cereyan kartına ve hattına uyan kampanyayı istasyonun yanında gösterir.\n\nVideodaki hesap 23.12.2026 tarihli örnektir: kampanya VakıfBank Recycle Card'a özel, katılım gerektirir, aylık üst sınırı vardır ve 31.12.2026'ya kadar geçerlidir. Güncel koşullar için bankanın resmi sayfasına bak. Fiyatlar günlük değişebilir.\n\niPhone'da App Store'dan ücretsiz indir. Android sürümü çok yakında.\n\nCanlandırmadır; görüntüler ve seslendirme yapay zekâ ile oluşturulmuştur. Togg ve diğer markalarla iş birliği içermez.\n\n#elektrikliaraç #şarjistasyonu #kampanya #elektrikliaraba #cereyan",
+      "durum": "bekliyor",
+      "dogrulama_gerekli": true,
+      "not": "Kampanya 31.12.2026'da bitiyor; en geç 31 Ara yayın"
     }
   ]
 }
