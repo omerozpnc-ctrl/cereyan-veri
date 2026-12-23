@@ -520,7 +520,7 @@
    "marka": "Shell Recharge"
   },
   "Astor": {
-   "st": "ok",
+   "st": "no",
    "url": "astorsarj.com.tr",
    "d": "19 Ara 2026",
    "marka": "Astor Şarj"
@@ -534,9 +534,9 @@
    "marka": "WAT Mobilite"
   },
   "Otowatt": {
-   "st": "no",
+   "st": "ok",
    "url": "otowatt.com.tr/tarifelerimiz",
-   "d": "17 Ara 2026",
+   "d": "22 Ara 2026",
    "marka": "Otowatt"
   },
   "Otopriz": {
@@ -793,9 +793,9 @@
    "marka": "Otopriz"
   },
   "Aydem Plus": {
-   "st": "no",
+   "st": "ok",
    "url": "otowatt.com.tr/tarifelerimiz",
-   "d": "17 Ara 2026",
+   "d": "22 Ara 2026",
    "marka": "Otowatt"
   },
   "Bladeco Alüminyum": {
@@ -843,7 +843,7 @@
    "marka": "Epsis"
   },
   "Bölgem Mühendislik": {
-   "st": "ok",
+   "st": "no",
    "url": "bolgem.com.tr/fiyat-tarifesi",
    "d": "19 Ara 2026",
    "marka": "Bölgem Mobilite"
