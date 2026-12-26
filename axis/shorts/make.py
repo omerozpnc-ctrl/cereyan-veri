@@ -44,7 +44,7 @@ def build_audio(s):
     v=v[:int(total*SR)]; v=v/np.max(np.abs(v))*0.9
     # music: pluck arpeggio 120 bpm + kick + whoosh at scene starts
     rng=np.random.default_rng(len(s["id"])); m=np.zeros_like(v); beat=0.5
-    roots={"octopus":57,"wombat":55,"neutron":52,"honey":60,"oxford":53,"banana":62,"cleopatra":50}[s["id"]]
+    roots=50+(sum(map(ord,s["id"]))%12)
     prog=[[0,4,7,12],[-3,0,4,9],[-7,-3,0,5],[-5,-1,2,7]]
     for k in range(int(total/beat*2)):
         st=k*beat/2; ch=prog[(k//8)%4]; note=roots+ch[k%4]+(12 if k%8>=6 else 0)
@@ -120,6 +120,67 @@ def icon(ax,ic,p,col,li,s):
             ax.text(X(yr),59,str(yr) if yr>0 else f"{-yr} BC",ha="center",fontsize=22,color=MUT)
         seg={"timeline2":(1096,1325),"tl_a":(-2560,-51),"tl_b":(-51,2026)}.get(ic)
         if seg: x1,x2=X(seg[0]),X(seg[1]); xe=x1+(x2-x1)*ease(p*1.6); ax.plot([x1,xe],[66,66],color=AMB,lw=9)
+    elif ic in ("planet","tub"):
+        if ic=="tub":
+            ax.add_patch(FancyBboxPatch((18,50),72,22,boxstyle="round,pad=0,rounding_size=8",color=FG))
+            ax.add_patch(Rectangle((20,66),68,4,color="#5AA9FF"))
+            for xx in (26,82): ax.add_patch(Rectangle((xx-2,42),4,8,color=FG))
+            y=74+1.5*np.sin(p*12)
+        else: y=76
+        r=13*q; ax.add_patch(Ellipse((54,y),r*3.4,r*.9,angle=-12,fill=False,ec="#C9A26B",lw=6))
+        ax.add_patch(Circle((54,y),r,color=col))
+        ax.add_patch(Rectangle((54-r*.9,y-1),r*1.8,2,color="#C9A26B",alpha=.7))
+    elif ic in ("tower","towercircle"):
+        h=55*q; b=34; x=54
+        if ic=="towercircle":
+            ax.add_patch(Circle((x,50+h+6),5,fill=False,ec=AMB,lw=3,ls="--")); a_=p*2*np.pi*1.5; x+=0
+            tx,ty=x+5*np.cos(a_),50+h+6+5*np.sin(a_)
+        else: tx,ty=x,50+h
+        ax.add_patch(Polygon([[x-b/2,50],[x-b/6,50],[tx,ty],[x-b/2+2,50]],color=col))
+        ax.add_patch(Polygon([[x+b/2,50],[x+b/6,50],[tx,ty]],color=col))
+        ax.add_patch(Polygon([[x-b/2,50],[x+b/2,50],[x+b/3,62],[x-b/3,62]],color=col,alpha=.8))
+        ax.add_patch(Rectangle((x-b/4,72),b/2,2.5,color=BG))
+    elif ic in ("otter","otters"):
+        n=2 if ic=="otter" else 5
+        for k in range(n):
+            xx=54+(k-(n-1)/2)*(26 if n==2 else 16); yy=72+2*np.sin(p*6+k)
+            ax.add_patch(Ellipse((xx,yy),18*q,8*q,color="#8A6A4F")); ax.add_patch(Circle((xx-7*q,yy+3*q),4.5*q,color="#B89A7F"))
+            ax.add_patch(Circle((xx-8.5*q,yy+4*q),.8,color=BG)); ax.add_patch(Circle((xx-5.5*q,yy+4*q),.8,color=BG))
+        if n==2: ax.add_patch(Circle((54,75),2.5*q,color="#B89A7F"))
+        ax.add_patch(Rectangle((8,64),92,3,color="#2E6F9E",alpha=.6))
+    elif ic in ("bottle","pills"):
+        if ic=="bottle":
+            ax.add_patch(FancyBboxPatch((44,50),20,32*q,boxstyle="round,pad=0,rounding_size=5",color=col))
+            ax.add_patch(Rectangle((50,50+32*q),8,8*q,color=col)); ax.add_patch(Rectangle((49,58+32*q),10,4*q,color=FG))
+            ax.add_patch(Rectangle((44,60),20,10,color=FG,alpha=q)); ax.text(54,65,"KETCHUP",ha="center",va="center",fontsize=18,weight="black",color=col,alpha=q)
+        else:
+            for k in range(5):
+                xx=26+k*14; yy=72+3*np.sin(p*8+k)
+                ax.add_patch(FancyBboxPatch((xx-5,yy-2.5),10,5,boxstyle="round,pad=0,rounding_size=2.5",color=col if k%2 else FG,alpha=q))
+    elif ic=="mammoth":
+        x,y,r=54,70,16*q
+        ax.add_patch(Ellipse((x,y),r*2.6,r*1.7,color="#7A4E2D"))
+        ax.add_patch(Circle((x-r*1.2,y+r*.5),r*.75,color="#7A4E2D"))
+        for dx in (-.8,-.3,.3,.8): ax.add_patch(Rectangle((x+dx*r-2,y-r*1.4),4,r*.7,color="#7A4E2D"))
+        t=np.linspace(0,np.pi*.8,20); ax.plot(x-r*1.6-r*.5*np.sin(t),y+r*.2-r*.9*(1-np.cos(t)),color="#7A4E2D",lw=10)
+        ax.plot(x-r*1.4+r*.6*np.sin(t),y-r*.9*(1-np.cos(t))*.6,color=FG,lw=5)
+    elif ic in ("tl_m1","tl_m2"):
+        lo,hi=(-3000,2100) if ic=="tl_m1" else (-2700,-2150); X=lambda yr:12+84*(yr-lo)/(hi-lo); ax.plot([10,98],[70,70],color=MUT,lw=4)
+        pts=[(-2560,"PYRAMID","#E3B868",-1),(-2300,"MAMMOTH",col,1),(2026,"YOU",FG,1)]
+        for yr,lab,c,s_ in (pts[1:] if ic=="tl_m1" else pts[:2]):
+            ax.add_patch(Circle((X(yr),70),2.4,color=c)); ax.text(X(yr),70+7*s_,lab,ha="center",va="center",fontsize=22,weight="bold",color=c)
+            ax.text(X(yr),70-7*s_ if s_>0 else 63+14,("~" if yr<0 else "")+(f"{-yr} BC" if yr<0 else str(yr)),ha="center",va="center",fontsize=20,color=MUT)
+    elif ic=="butterfly":
+        f_=abs(np.sin(p*14))*.6+.4; x,y=54,74
+        for s_ in (-1,1):
+            ax.add_patch(Ellipse((x+s_*9*f_*q,y+5),17*f_*q,20*q,color=col)); ax.add_patch(Ellipse((x+s_*7*f_*q,y-7),11*f_*q,12*q,color=AMB))
+        ax.add_patch(Ellipse((x,y),3,22*q,color=FG))
+        for s_ in (-1,1): ax.plot([x+s_*1,x+s_*4],[y-10,y-17],color=FG,lw=3)
+    elif ic=="glow":
+        g=.5+.5*np.sin(p*6)
+        for k in range(6,0,-1): ax.add_patch(Circle((54,74),14+k*3.5,color=col,alpha=.05*g*q))
+        ax.add_patch(Circle((54,74),14*q,color="#2A3B55")); ax.add_patch(Circle((49,77),1.6,color=FG)); ax.add_patch(Circle((59,77),1.6,color=FG))
+        t=np.linspace(np.pi*1.15,np.pi*1.85,20); ax.plot(54+7*np.cos(t),72+5*np.sin(t),color=FG,lw=4)
     elif ic=="banana":
         t=np.linspace(0.2,2.94,60); R=30; cx,cy=54,98
         outer=np.c_[cx+R*np.cos(t+np.pi),cy+R*np.sin(t+np.pi)*1.0]; inner=np.c_[cx+(R-9*np.sin(t))*np.cos(t+np.pi),cy+(R-9*np.sin(t))*np.sin(t+np.pi)][::-1]
