@@ -21,14 +21,18 @@ görünüyor), bazı istasyonlar da işletmecinin kendi haritasında henüz hizm
  7. Konumu resmi haritayla (ya da elle) doğrulanan ama EPDK adresi başka ilçeyi gösteren istasyonun
     adresi, konumun bulunduğu ilçe olarak yazılır.
  8. Konum ilçe dışındaysa ve derece-dakika-saniye olarak okununca adresteki ilçeye düşüyorsa çevrilir.
- 9. Adresteki ilçeden 5 km'den uzak olup doğrulanamayan kayıtlar "ELLE BAK" diye yazdırılır.
+ 9. YAYIN KAPISI: listeye yeni giren ya da konumu değişen istasyonun konumu adresteki ilçeden (ilçe
+    yazmıyorsa ilden) 5 km'den uzaksa ya da adresinde il yoksa ve resmi harita / elle kontrol doğrulamıyorsa
+    yayınlanmaz ("gizle", neden "BEKLETİLİYOR"). istasyon_elle.json'a konum_dogru / konum yazılınca ya da
+    EPDK kaydı düzelince kendiliğinden açılır. Önceden yayında olanlar "ELLE BAK" diye yazdırılır.
+    yayinla.py denetlenmemiş EPDK listesini kullanmaz ("epdk" özeti tutmalı).
 10. EPDK'nın halka açık saydığı ama işletmecinin kendi haritasında özel/sınırlı kullanım yazan istasyon
     listede kalır, "ozel" altında işaretlenir; uygulama uyarı gösterir ve rotada durak seçmez. Haritası
     buradan okunmayan ağlar için istasyon_elle.json "ozel" kullanılır.
 Bir istasyonun resmi haritada bulunmaması tek başına gizleme nedeni değildir (yeni lisanslar geç ekleniyor).
 Her düzeltme EPDK'daki eski konumu taşır; EPDK kaydı değişirse eski düzeltme uygulanmaz.
 """
-import datetime, json, math, os, re, subprocess, sys
+import datetime, hashlib, json, math, os, re, subprocess, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 sys.dont_write_bytecode = True
@@ -177,6 +181,10 @@ def main():
             sayi[sade(r[1])] = sayi.get(sade(r[1]), 0) + 1
 
     konum, gizle, adresler, bak = {}, {}, {}, []
+    yayinda = {r[0]: (r[3], r[4]) for r in json.load(open(os.path.join(depo, "data.json"), encoding="utf-8"))["stations"]["rows"]}
+    for no, x in onceki.get("konum", {}).items():  # düzeltilmiş istasyonun denetlenmiş EPDK konumu
+        if no in yayinda and km(yayinda[no], x["yeni"]) < .1:
+            yayinda[no] = tuple(x["eski"])
     dogru = elle.get("konum_dogru", {})
     for r in rows:
         no, ad, net, k, adres = r[0], r[1], r[2], (r[3], r[4]), r[5]
@@ -190,6 +198,13 @@ def main():
         def yaz(yeni, neden):
             konum[no] = {"ad": ad, "eski": list(k), "yeni": [round(yeni[0], 5), round(yeni[1], 5)],
                          "neden": neden, "km": round(km(k, yeni), 1)}
+
+        def beklet(neden):
+            """Yeni ya da konumu değişmiş istasyonu yayınlama; zaten yayındakini yalnızca bildir."""
+            if no in yayinda and km(yayinda[no], k) < .1:
+                bak.append(f"{no} {net} {ad} | {adres[-45:]} | {neden}")
+            else:
+                gizle[no] = {"ad": ad, "eski": list(k), "neden": "BEKLETİLİYOR: " + neden}
 
         e = elle.get("konum", {}).get(no)
         if e and km(k, e["eski"]) < .1:
@@ -220,9 +235,11 @@ def main():
                     and (ilce_uzak(ic, y) < 2 if ic else il and il_uzak(iller, il, *y) < 2):
                 yaz(y, f"{net} resmi haritasındaki konum")
                 continue
-        elif net in resmi_haritalar.KAYNAK and no in onceki.get("konum", {}) and "resmi harita" in onceki["konum"][no]["neden"] \
-                and km(k, onceki["konum"][no]["eski"]) < .1:
-            konum[no] = onceki["konum"][no]
+        # Harita açılmadıysa ya da istasyon haritadan düştüyse, EPDK kaydı aynı kaldıkça önceki düzeltme sürer.
+        e = onceki.get("konum", {}).get(no)
+        if e and no not in dogru and "resmi harita" in e["neden"] and km(k, e["eski"]) < .1 \
+                and not (net in dizin and resmi_yer(ad, dizin[net])) and not (net == "Dicle Kök" and oi.get(govde(ad))):
+            konum[no] = e
             continue
         if uzak > 5:
             y = resmi_yer(ad, dizin[net]) if net in dizin else None
@@ -239,8 +256,14 @@ def main():
             if ic and None not in y and ilce_uzak(ic, y) < .5:
                 yaz(y, "EPDK kaydında derece-dakika-saniye ondalık sayı gibi yazılmış")
                 continue
-            bak.append(f"{no} {net} {ad} | {adres[-45:]} | {uzak:.0f} km")
-        if not il or no in dogru:
+            if il_uzak(iller, il, *k) <= 5:
+                beklet(f"konum adresteki ilçeden {uzak:.0f} km uzakta")
+                continue
+        if no in dogru:
+            continue
+        if not il:
+            if not (net in dizin and (y := resmi_yer(ad, dizin[net])) and km(k, y) < 1):
+                beklet("adreste il yok, konum doğrulanamadı")
             continue
         d = il_uzak(iller, il, *k)
         if d > 5 and il_uzak(iller, il, k[1], k[0]) == 0:
@@ -251,6 +274,8 @@ def main():
                 yaz(es[0], "Trugo resmi haritasındaki konum")
                 continue
             gizle[no] = {"ad": ad, "eski": list(k), "neden": f"EPDK konumu adresteki ilin ({il}) {round(d)} km dışında"}
+        elif d > 5:
+            beklet(f"konum adresteki ilden {d:.0f} km uzakta")
 
     ozel, elle_ozel = {}, elle.get("ozel", {})
     for r in rows:
@@ -300,12 +325,19 @@ def main():
 
     cikti = {"_aciklama": "scripts/istasyon_denetle.py üretir; yayinla.py uygular. Elle değiştirme, istisnaları istasyon_elle.json'a yaz.",
              "tarih": datetime.date.today().isoformat(), "kaynaklar": [TRUGO, OTOPRIZ] + [v[0] for v in resmi_haritalar.KAYNAK.values()],
+             "epdk": hashlib.md5(open(kay("epdk_stations.json"), "rb").read()).hexdigest(),
              "konum": konum, "gizle": gizle, "ekle": ekle, "adres": {**adresler, **elle.get("adres", {})}, "ozel": ozel}
     tmp = kay("istasyon_duzeltme.json.tmp")
     json.dump(cikti, open(tmp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     os.replace(tmp, kay("istasyon_duzeltme.json"))
     print(f"konum {len(konum)}, gizle {len(gizle)}, ekle {len(ekle)}; özel {len(ozel)}; adres {len(cikti['adres'])}; düşen ek: {', '.join(dusen) or 'yok'}")
     print("okunamayan harita:", ", ".join(okunamayan) or "yok")
+    bekleyen = {n: x for n, x in gizle.items() if x["neden"].startswith("BEKLETİLİYOR")}
+    print("bekletilen:", len(bekleyen))
+    for n, x in bekleyen.items():
+        print("ELLE BAK", n, x["ad"], "|", x["neden"])
+    if len(bekleyen) > 100:
+        print("HATA: bekletilen istasyon çok fazla; EPDK adres biçimi değişmiş olabilir, yayınlamadan önce bak")
     for b in bak:
         if b.split()[0] not in gizle and b.split()[0] not in konum:
             print("ELLE BAK", b)

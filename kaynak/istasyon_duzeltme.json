@@ -32,8 +32,19 @@
   "https://voltinet.mapcontentpartners.service.electroop.io/2.2/locations",
   "https://ekaenerji.mapcontentpartners.service.electroop.io/2.2/locations",
   "https://greenwatt.mapcontentpartners.service.electroop.io/2.2/locations",
-  "https://ecojet.mapcontentpartners.service.electroop.io/2.2/locations"
+  "https://ecojet.mapcontentpartners.service.electroop.io/2.2/locations",
+  "https://aostechnology.com.tr/sarj-istasyonlarimiz/",
+  "https://cdn.dbeholding.tr/platform/assets/gioev/files/stations.json",
+  "https://www.petrolofisi.com.tr/istasyon-nerede",
+  "https://cms.esarj.com/api/stations",
+  "https://pgdenergy.com/api/sarj-istasyonlari",
+  "https://cnssolarsarj.com/harita.php?action=istasyonlari_getir",
+  "https://rstchargepoint.com/",
+  "https://getacharge.com.tr/harita/index.php",
+  "https://voltup.com.tr/",
+  "https://solargize.com.tr/istasyonlar/"
  ],
+ "epdk": "c623359a10d4352331bdaf0b9dd67dd9",
  "konum": {
   "ŞRJ/10003": {
    "ad": "Shell Bartın Gecen",
@@ -229,6 +240,19 @@
    ],
    "neden": "White Rose resmi haritasındaki konum",
    "km": 1.1
+  },
+  "ŞRJ/12198": {
+   "ad": "Ted Koleji(TEKİRDAĞ)",
+   "eski": [
+    40.99119,
+    27.59982
+   ],
+   "yeni": [
+    41.04046,
+    27.60907
+   ],
+   "neden": "Magicline resmi haritasındaki konum",
+   "km": 5.5
   },
   "ŞRJ/12460": {
    "ad": "Uçar Royal, Şile",
@@ -646,6 +670,19 @@
    "neden": "Trugo resmi haritasındaki konum",
    "km": 4.7
   },
+  "ŞRJ/14960": {
+   "ad": "Ömür Pastanesi",
+   "eski": [
+    38.6941,
+    35.3917
+   ],
+   "yeni": [
+    38.75585,
+    35.37199
+   ],
+   "neden": "Proşarj Araç resmi haritasındaki konum",
+   "km": 7.1
+  },
   "ŞRJ/15072": {
    "ad": "Sabaş Beko 2",
    "eski": [
@@ -984,19 +1021,6 @@
    "neden": "Ovolt resmi haritasındaki konum",
    "km": 1.2
   },
-  "ŞRJ/17871": {
-   "ad": "Baylan Park",
-   "eski": [
-    40.22667,
-    28.83333
-   ],
-   "yeni": [
-    40.2105,
-    28.9605
-   ],
-   "neden": "Akden Gemi resmi haritasındaki konum",
-   "km": 10.9
-  },
   "ŞRJ/17927": {
    "ad": "Akkuş Neo AVM",
    "eski": [
@@ -1334,6 +1358,19 @@
    ],
    "neden": "EPDK kaydında enlem ve boylam yer değiştirmiş",
    "km": 110.9
+  },
+  "ŞRJ/21968": {
+   "ad": "Hasanbaşoğlu Oto, Trabzon",
+   "eski": [
+    40.99039,
+    37.79931
+   ],
+   "yeni": [
+    40.99031,
+    39.79986
+   ],
+   "neden": "Eşarj resmi haritasındaki konum",
+   "km": 167.9
   },
   "ŞRJ/22140": {
    "ad": "Köfteci Yusuf Çay",
@@ -1816,6 +1853,32 @@
    "neden": "EPDK kaydında enlem ve boylam yer değiştirmiş",
    "km": 312.1
   },
+  "ŞRJ/3660": {
+   "ad": "Otojet - Yılda Petrol",
+   "eski": [
+    37.06804,
+    37.41438
+   ],
+   "yeni": [
+    37.10253,
+    37.39089
+   ],
+   "neden": "Otojet resmi haritasındaki konum",
+   "km": 4.4
+  },
+  "ŞRJ/3686": {
+   "ad": "Otojet Yılda",
+   "eski": [
+    37.06804,
+    37.41438
+   ],
+   "yeni": [
+    37.10253,
+    37.39089
+   ],
+   "neden": "Otojet resmi haritasındaki konum",
+   "km": 4.4
+  },
   "ŞRJ/3698": {
    "ad": "PATIRTI TEKSTİL",
    "eski": [
@@ -1998,6 +2061,19 @@
    "neden": "Cw Enerji resmi haritasındaki konum",
    "km": 21.1
   },
+  "ŞRJ/5383": {
+   "ad": "Otojet - Aksoy Yatırım",
+   "eski": [
+    36.61105,
+    36.21278
+   ],
+   "yeni": [
+    36.60475,
+    36.1996
+   ],
+   "neden": "Otojet resmi haritasındaki konum",
+   "km": 1.4
+  },
   "ŞRJ/5548": {
    "ad": "YAY GRAND OTEL",
    "eski": [
@@ -2166,19 +2242,6 @@
    ],
    "neden": "Full Elektrikli resmi haritasındaki konum",
    "km": 3.1
-  },
-  "ŞRJ/7438": {
-   "ad": "TOTAL PETROL - KAVLAK",
-   "eski": [
-    39.74902,
-    37.01637
-   ],
-   "yeni": [
-    39.5213,
-    36.8724
-   ],
-   "neden": "Full Elektrikli resmi haritasındaki konum",
-   "km": 28.2
   },
   "ŞRJ/7463": {
    "ad": "ASTORŞARJ HASKÖY BORNOVA",
@@ -2361,19 +2424,6 @@
    ],
    "neden": "Astor Şarj resmi haritasındaki konum",
    "km": 2.8
-  },
-  "ŞRJ/9025": {
-   "ad": "BİNGÖL İL ÖZEL İDARESİ",
-   "eski": [
-    38.89485,
-    40.50904
-   ],
-   "yeni": [
-    38.8842,
-    40.4951
-   ],
-   "neden": "Full Elektrikli resmi haritasındaki konum",
-   "km": 1.7
   },
   "ŞRJ/9174": {
    "ad": "Shell Çorum Sungurlu",
@@ -2604,14 +2654,6 @@
     32.12341
    ],
    "neden": "EPDK konumu adresteki ilin (KARAMAN) 244 km dışında"
-  },
-  "ŞRJ/21968": {
-   "ad": "Hasanbaşoğlu Oto, Trabzon",
-   "eski": [
-    40.99039,
-    37.79931
-   ],
-   "neden": "EPDK konumu adresteki ilin (TRABZON) 112 km dışında"
   },
   "ŞRJ/22256": {
    "ad": "Vadi Çarşı",

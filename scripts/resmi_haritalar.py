@@ -12,8 +12,8 @@ import concurrent.futures, html, json, os, re, subprocess, sys
 
 OCPI = "https://%s.mapcontentpartners.service.electroop.io/2.2/locations"
 DOLDUR = "https://cpms-api.doldurapp.com/ChargePoint/GetChargePointLocationsMap?tenantCode="
-AD = ("name", "locationName", "storeName", "LocationName", "title", "StationName", "stationTitle", "LOCATION_NAME", "ad", "n")
-YER = (("latitude", "longitude"), ("lat", "lng"), ("lat", "lon"), ("LATITUDE", "LONGITUDE"))
+AD = ("name", "locationName", "storeName", "LocationName", "title", "StationName", "stationTitle", "LOCATION_NAME", "ad", "n", "isim")
+YER = (("latitude", "longitude"), ("Latitude", "Longitude"), ("lat", "lng"), ("lat", "lon"), ("LATITUDE", "LONGITUDE"))
 
 
 def sayi(v):
@@ -30,6 +30,8 @@ def erisim(o):
             return "acik" if o[a] else "ozel"
     if o.get("USING_TYPE"):
         return "acik" if "halka" in o["USING_TYPE"].lower() else "ozel"
+    if o.get("accessType"):
+        return "acik" if o["accessType"] == "PUBLIC" else "sinirli"
     if o.get("usageType"):
         return "acik" if o["usageType"] == "PublicUse" else "sinirli"
 
@@ -102,6 +104,31 @@ def wat(t):
     return out
 
 
+def derece(v):
+    m = re.match(r"\s*(\d+)°(\d+)'([\d.]+)", v.replace("\\'", "'"))
+    return int(m[1]) + int(m[2]) / 60 + float(m[3]) / 3600 if m else sayi(v)
+
+
+def rst(t):
+    return [{"ad": m[1], "k": (derece(m[2].strip("'")), derece(m[3].strip("'")))}
+            for m in re.finditer(r'isim: "(.*?)", lat: (.*?), lng: (.*?), il:', t)]
+
+
+def prosarj(t):
+    return [{"ad": html.unescape(m[3].split(",")[0]).strip(), "k": (float(m[1]), float(m[2]))} for m in re.finditer(
+        r'data-latitude="([\d.]+)"\s+data-longitude="([\d.]+)" data-charge-type="\d+" data-search="(.*?)"', t)]
+
+
+def voltup(t):
+    return [{"ad": html.unescape(m[3].split(",")[0]).strip(), "k": (float(m[1]), float(m[2]))} for m in re.finditer(
+        r'data-lat="([\d.]+)" data-lng="([\d.]+)" data-mapinfo="(.*?)"', t)]
+
+
+def aos(t):
+    return [{"ad": html.unescape(re.sub("<[^>]+>", " ", m[1])).replace("AOS Şarj İstasyonu", "").strip(), "k": (float(m[2]), float(m[3]))}
+            for m in re.finditer(r'<td class="aos-code">.*?</td>\s*<td>(.*?)</td>.*?query=([\d.]+),\s*([\d.]+)"', t, re.S)]
+
+
 def zes(t):
     return [x for x in js(t) if x["ham"].get("isZesStation")]
 
@@ -157,6 +184,17 @@ KAYNAK = {
     "Eka Enerji": (OCPI % "ekaenerji", js, 1777),
     "Gwesi Elektrikli": (OCPI % "greenwatt", js, 125),
     "Yeni Sürdürülebilir": (OCPI % "ecojet", js, 51),
+    "Ayhan Teknoloji": ("https://aostechnology.com.tr/sarj-istasyonlarimiz/", aos, 51),
+    "Gioev Şarj": ("https://cdn.dbeholding.tr/platform/assets/gioev/files/stations.json", js, 63),
+    "Petrol Ofisi": ("https://www.petrolofisi.com.tr/istasyon-nerede", gomulu(r'\{"Id":\d+,"StationName"'), 7674),  # bütün akaryakıt istasyonları
+    "Eşarj": ("https://cms.esarj.com/api/stations", js, 1197),
+    "Pgd Enerji": ("https://pgdenergy.com/api/sarj-istasyonlari", js, 71),
+    "Cns Solar": ("https://cnssolarsarj.com/harita.php?action=istasyonlari_getir", js, 28),
+    "Rst Teknoloji": ("https://rstchargepoint.com/", rst, 47),
+    "Proşarj Araç": ("https://getacharge.com.tr/harita/index.php", prosarj, 52),
+    "Anttech Bilişim": ("https://voltup.com.tr/", voltup, 39),
+    "Solargize": ("https://solargize.com.tr/istasyonlar/", desen(
+        r'"name":"([^"]*)","id":"\d+","lat":"([\d.]+)",.*?"long":"([\d.]+)"', 1, 2, 3), 55),
 }
 
 

@@ -1,0 +1,980 @@
+{
+ "_aciklama": "scripts/harita_ara.js üretir. \"site\" elle eklenebilir: {\"ağ\": \"https://...\"}; \"not\" korunur.",
+ "tarih": "2026-12-30",
+ "site": {},
+ "ag": {
+  "Astor": {
+   "istasyon": 375,
+   "durum": "konumlu veri var",
+   "bulgu": [
+    {
+     "adet": 368,
+     "tur": "POST",
+     "url": "https://map-api.echargo.com/api/app/list"
+    },
+    {
+     "adet": 258,
+     "tur": "GET",
+     "url": "https://astorsarj.com.tr/assets/stationMap-3D-dP8-7.js"
+    }
+   ],
+   "bilinen": [
+    "https://map-api.echargo.com/api/app/list",
+    "https://astorsarj.com.tr/assets/stationMap-3D-dP8-7.js"
+   ],
+   "not": "Karşılaştırıldı; betikle okunamıyor (sayfa oturumu gerekiyor)"
+  },
+  "Voltrun": {
+   "istasyon": 345,
+   "durum": "engelli",
+   "bulgu": [],
+   "bilinen": [],
+   "not": "Giriş istiyor"
+  },
+  "Ovolt": {
+   "istasyon": 314,
+   "durum": "konumlu veri var",
+   "bulgu": [
+    {
+     "adet": 468,
+     "tur": "POST",
+     "url": "https://mobil-api.ovolt.com.tr/api/App/stations/cards"
+    }
+   ],
+   "bilinen": [
+    "https://mobil-api.ovolt.com.tr/api/App/stations/cards"
+   ],
+   "not": "30 Ara 2026'da karşılaştırıldı"
+  },
+  "Zeplin": {
+   "istasyon": 175,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Shell Recharge": {
+   "istasyon": 160,
+   "durum": "site bilinmiyor",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Hunat": {
+   "istasyon": 143,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Tunçmatik": {
+   "istasyon": 139,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Aydem Plus": {
+   "istasyon": 133,
+   "durum": "açılmadı",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Maksem Elektro": {
+   "istasyon": 112,
+   "durum": "konumlu veri var",
+   "bulgu": [
+    {
+     "adet": 10,
+     "tur": "GET",
+     "url": "https://mkssarj.com/sarj-istasyonlari/viewer/index.php"
+    }
+   ],
+   "bilinen": [
+    "https://mkssarj.com/sarj-istasyonlari/viewer/index.php"
+   ],
+   "not": "Harita 30 Ara 2026'da karşılaştırıldı"
+  },
+  "Migen Enerji": {
+   "istasyon": 92,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Neva İç": {
+   "istasyon": 91,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Asplus Şarj": {
+   "istasyon": 91,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Voltgo Şarj": {
+   "istasyon": 87,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Desa Enerji": {
+   "istasyon": 83,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Zey Enerji": {
+   "istasyon": 80,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Pirim Gida": {
+   "istasyon": 71,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "İspirli Şarj": {
+   "istasyon": 71,
+   "durum": "konumlu veri var",
+   "bulgu": [
+    {
+     "adet": 84,
+     "tur": "POST",
+     "url": "https://map-api.echargo.com/api/app/list"
+    }
+   ],
+   "bilinen": [
+    "https://map-api.echargo.com/api/app/list"
+   ],
+   "not": "30 Ara 2026'da karşılaştırıldı"
+  },
+  "Şarjmatik Enerji": {
+   "istasyon": 67,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Alfamet Enerji": {
+   "istasyon": 63,
+   "durum": "engelli",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Greenleaf Yenilenebilir": {
+   "istasyon": 62,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Artaş Enerji": {
+   "istasyon": 60,
+   "durum": "konumlu veri var",
+   "bulgu": [
+    {
+     "adet": 72,
+     "tur": "GET",
+     "url": "https://www.efish.com.tr/tr/SarjIstasyonlariJson"
+    }
+   ],
+   "bilinen": [
+    "https://www.efish.com.tr/tr/SarjIstasyonlariJson"
+   ],
+   "not": "30 Ara 2026'da karşılaştırıldı"
+  },
+  "Karakuşlar Hali": {
+   "istasyon": 60,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Sepaş Akilli": {
+   "istasyon": 59,
+   "durum": "konumlu veri var",
+   "bulgu": [
+    {
+     "adet": 163,
+     "tur": "GET",
+     "url": "https://sepascharge.com/istasyonlar"
+    }
+   ],
+   "bilinen": [
+    "https://sepascharge.com/istasyonlar"
+   ],
+   "not": "30 Ara 2026'da karşılaştırıldı"
+  },
+  "Solar Araç": {
+   "istasyon": 56,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Enay Enerji": {
+   "istasyon": 54,
+   "durum": "konumlu veri var",
+   "bulgu": [
+    {
+     "adet": 38,
+     "tur": "GET",
+     "url": "https://www.biogreen.com.tr/tr/sarj-agi-haritasi"
+    }
+   ],
+   "bilinen": [
+    "https://www.biogreen.com.tr/tr/sarj-agi-haritasi"
+   ],
+   "not": "30 Ara 2026'da karşılaştırıldı"
+  },
+  "Filoport Araç": {
+   "istasyon": 52,
+   "durum": "site bilinmiyor",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Wattarya Enerji": {
+   "istasyon": 51,
+   "durum": "konumlu veri var",
+   "bulgu": [
+    {
+     "adet": 70,
+     "tur": "GET",
+     "url": "https://api.sarjnerde.com/api/v1/stations/getall"
+    }
+   ],
+   "bilinen": [
+    "https://api.sarjnerde.com/api/v1/stations/getall"
+   ],
+   "not": "30 Ara 2026'da karşılaştırıldı"
+  },
+  "Tüvturk Kuzey": {
+   "istasyon": 51,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Checkpoint Şarj": {
+   "istasyon": 46,
+   "durum": "konumlu veri var",
+   "bulgu": [
+    {
+     "adet": 49,
+     "tur": "GET",
+     "url": "https://checkpoint.com.tr/_nuxt/5A5W7UUp.js"
+    },
+    {
+     "adet": 47,
+     "tur": "GET",
+     "url": "https://checkpoint.com.tr/istasyonlar"
+    },
+    {
+     "adet": 47,
+     "tur": "GET",
+     "url": "https://checkpoint.com.tr/istasyonlar"
+    }
+   ],
+   "bilinen": [
+    "https://checkpoint.com.tr/_nuxt/5A5W7UUp.js",
+    "https://checkpoint.com.tr/istasyonlar"
+   ],
+   "not": "30 Ara 2026'da karşılaştırıldı"
+  },
+  "Şarjzone Enerji": {
+   "istasyon": 45,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Beyttürk Enerji": {
+   "istasyon": 44,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Tedy Enerji": {
+   "istasyon": 42,
+   "durum": "konumlu veri var",
+   "bulgu": [
+    {
+     "adet": 34,
+     "tur": "GET",
+     "url": "https://gotedygo.com/map/stations.js"
+    }
+   ],
+   "bilinen": [
+    "https://gotedygo.com/map/stations.js"
+   ],
+   "not": "Dosya \"ÖRNEK VERİ\" diyor, resmi kaynak sayılmadı"
+  },
+  "Yeni Model": {
+   "istasyon": 40,
+   "durum": "site bilinmiyor",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Tesla": {
+   "istasyon": 40,
+   "durum": "site bilinmiyor",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Tayran Grup": {
+   "istasyon": 38,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Ekos Mobilite": {
+   "istasyon": 37,
+   "durum": "konumlu veri var",
+   "bulgu": [
+    {
+     "adet": 28,
+     "tur": "GET",
+     "url": "https://ekosmobility.com/"
+    },
+    {
+     "adet": 28,
+     "tur": "GET",
+     "url": "https://ekosmobility.com/harita/"
+    }
+   ],
+   "bilinen": [
+    "https://ekosmobility.com/",
+    "https://ekosmobility.com/harita/"
+   ],
+   "not": "30 Ara 2026'da karşılaştırıldı"
+  },
+  "Autovolt Enerji": {
+   "istasyon": 37,
+   "durum": "site bilinmiyor",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Charge Teknoloji": {
+   "istasyon": 36,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Arcona Teknoloji": {
+   "istasyon": 36,
+   "durum": "site bilinmiyor",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Monokon Elektrik": {
+   "istasyon": 34,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Elaris Enerji": {
+   "istasyon": 34,
+   "durum": "konumlu veri var",
+   "bulgu": [
+    {
+     "adet": 60,
+     "tur": "POST",
+     "url": "https://mobileapi.elaris.com.tr/api/ChargePoint/GetStationPinListByParameters"
+    }
+   ],
+   "bilinen": [
+    "https://mobileapi.elaris.com.tr/api/ChargePoint/GetStationPinListByParameters"
+   ],
+   "not": "30 Ara 2026'da karşılaştırıldı"
+  },
+  "Meta Mobilite": {
+   "istasyon": 33,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "CTG": {
+   "istasyon": 33,
+   "durum": "site bilinmiyor",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Charge Mahal": {
+   "istasyon": 33,
+   "durum": "site bilinmiyor",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Tripy Mobility": {
+   "istasyon": 33,
+   "durum": "konumlu veri var",
+   "bulgu": [
+    {
+     "adet": 28,
+     "tur": "POST",
+     "url": "https://map-api.echargo.com/api/app/list"
+    }
+   ],
+   "bilinen": [
+    "https://map-api.echargo.com/api/app/list"
+   ],
+   "not": "30 Ara 2026'da karşılaştırıldı"
+  },
+  "Atay Güç": {
+   "istasyon": 32,
+   "durum": "site bilinmiyor",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Gs Mar": {
+   "istasyon": 32,
+   "durum": "konumlu veri var",
+   "bulgu": [
+    {
+     "adet": 26,
+     "tur": "GET",
+     "url": "https://gsmcharge.com.tr/data/stations.json"
+    }
+   ],
+   "bilinen": [
+    "https://gsmcharge.com.tr/data/stations.json"
+   ],
+   "not": "30 Ara 2026'da karşılaştırıldı"
+  },
+  "Charge Laboratory": {
+   "istasyon": 31,
+   "durum": "site bilinmiyor",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Tt Ventures": {
+   "istasyon": 30,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Sky World": {
+   "istasyon": 30,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Enerjiturk Enerji": {
+   "istasyon": 30,
+   "durum": "açılmadı",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Fctr Elektrikli": {
+   "istasyon": 29,
+   "durum": "site bilinmiyor",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Klr Enerji": {
+   "istasyon": 29,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Akmercan Elektrik": {
+   "istasyon": 29,
+   "durum": "site bilinmiyor",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Erc Sistem": {
+   "istasyon": 29,
+   "durum": "konumlu veri var",
+   "bulgu": [
+    {
+     "adet": 27,
+     "tur": "POST",
+     "url": "https://map-api.echargo.com/api/app/list"
+    }
+   ],
+   "bilinen": [
+    "https://map-api.echargo.com/api/app/list"
+   ],
+   "not": "30 Ara 2026'da karşılaştırıldı"
+  },
+  "Federal Elektrik": {
+   "istasyon": 28,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Mithra Pod": {
+   "istasyon": 28,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Vizyoneks Bilgi": {
+   "istasyon": 28,
+   "durum": "site bilinmiyor",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Evbee Elektrikli": {
+   "istasyon": 27,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Şarjplus Elektrikli": {
+   "istasyon": 27,
+   "durum": "site bilinmiyor",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Power Elektronik": {
+   "istasyon": 26,
+   "durum": "site bilinmiyor",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Metropol Şarj": {
+   "istasyon": 26,
+   "durum": "site bilinmiyor",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Mehmetçik Enerji": {
+   "istasyon": 26,
+   "durum": "site bilinmiyor",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Akköprülü Otomotiv": {
+   "istasyon": 25,
+   "durum": "site bilinmiyor",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Minus Energy": {
+   "istasyon": 24,
+   "durum": "site bilinmiyor",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Bölgem Mühendislik": {
+   "istasyon": 24,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Turuncu Mühendislik": {
+   "istasyon": 24,
+   "durum": "site bilinmiyor",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Teknus Mühendislik": {
+   "istasyon": 23,
+   "durum": "site bilinmiyor",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Otp Oğultürk": {
+   "istasyon": 23,
+   "durum": "site bilinmiyor",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Tekno Metal": {
+   "istasyon": 22,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Evcil Yatirim": {
+   "istasyon": 22,
+   "durum": "konumlu veri var",
+   "bulgu": [
+    {
+     "adet": 72,
+     "tur": "GET",
+     "url": "https://evccharge.com/assets/index-DZCNnd8R.js"
+    }
+   ],
+   "bilinen": [
+    "https://evccharge.com/assets/index-DZCNnd8R.js"
+   ],
+   "not": "30 Ara 2026'da karşılaştırıldı"
+  },
+  "İnteren Enerji": {
+   "istasyon": 21,
+   "durum": "site bilinmiyor",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Energy Şarj": {
+   "istasyon": 21,
+   "durum": "site bilinmiyor",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Özka Enerji": {
+   "istasyon": 21,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Ultrametrik Enerji": {
+   "istasyon": 20,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Orbit Enerji": {
+   "istasyon": 20,
+   "durum": "site bilinmiyor",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Tcdd Teknik": {
+   "istasyon": 20,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Enh Şarj": {
+   "istasyon": 20,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Pluginn Elektrikli": {
+   "istasyon": 20,
+   "durum": "site bilinmiyor",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Magicline Enerji": {
+   "istasyon": 20,
+   "durum": "konumlu veri var",
+   "bulgu": [
+    {
+     "adet": 164,
+     "tur": "GET",
+     "url": "https://www.magiclinesarj.com/_next/static/chunks/404-4b8b36bae8f5222d.js"
+    }
+   ],
+   "bilinen": [
+    "https://www.magiclinesarj.com/_next/static/chunks/404-4b8b36bae8f5222d.js"
+   ],
+   "not": "30 Ara 2026'da 20 istasyon karşılaştırıldı, 1 konum düzeltildi"
+  },
+  "Çelikler Global": {
+   "istasyon": 20,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Şarjlan Teknoloji": {
+   "istasyon": 20,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Kks Karbon": {
+   "istasyon": 19,
+   "durum": "site bilinmiyor",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Avel Enerji": {
+   "istasyon": 19,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Bladeco Alüminyum": {
+   "istasyon": 19,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Verdepunto Enerji": {
+   "istasyon": 18,
+   "durum": "site bilinmiyor",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Gerilim Yenilenebilir": {
+   "istasyon": 18,
+   "durum": "site bilinmiyor",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Şarjli Enerji": {
+   "istasyon": 18,
+   "durum": "konumlu veri var",
+   "bulgu": [
+    {
+     "adet": 48,
+     "tur": "GET",
+     "url": "https://sarjli.com/istasyon-haritasi.html"
+    }
+   ],
+   "bilinen": [
+    "https://sarjli.com/istasyon-haritasi.html"
+   ],
+   "not": "30 Ara 2026'da karşılaştırıldı"
+  },
+  "Arsima Yenilenebilir": {
+   "istasyon": 17,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Dumanoğlu Enerji": {
+   "istasyon": 17,
+   "durum": "site bilinmiyor",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Spur Enerji": {
+   "istasyon": 17,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Meis Charge": {
+   "istasyon": 16,
+   "durum": "site bilinmiyor",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "3 Sm": {
+   "istasyon": 16,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Koçaslanlar Akaryakit": {
+   "istasyon": 16,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Hes Group": {
+   "istasyon": 15,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Gezcar Turizm": {
+   "istasyon": 15,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Sena Güneş": {
+   "istasyon": 15,
+   "durum": "site bilinmiyor",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Bsx Enerji": {
+   "istasyon": 15,
+   "durum": "site bilinmiyor",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Gersan Şarj": {
+   "istasyon": 14,
+   "durum": "site bilinmiyor",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Promaster Elektronik": {
+   "istasyon": 14,
+   "durum": "site bilinmiyor",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Santa Solar": {
+   "istasyon": 13,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Şarjed Elektrikli": {
+   "istasyon": 13,
+   "durum": "site bilinmiyor",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "İncharge Elektrikli": {
+   "istasyon": 13,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Obişarj Elektrikli": {
+   "istasyon": 12,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Myz Enerji": {
+   "istasyon": 12,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": [],
+   "not": "30 Ara 2026'da karşılaştırıldı"
+  },
+  "Mercury": {
+   "istasyon": 12,
+   "durum": "site bilinmiyor",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Global İnovatif": {
+   "istasyon": 12,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Quick Enerji": {
+   "istasyon": 12,
+   "durum": "site bilinmiyor",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Köfteci Yusuf": {
+   "istasyon": 12,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Rönesans Şarj": {
+   "istasyon": 12,
+   "durum": "site bilinmiyor",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Mywest İnşaat": {
+   "istasyon": 11,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Green Watt": {
+   "istasyon": 11,
+   "durum": "site bilinmiyor",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Karkin Enerji": {
+   "istasyon": 10,
+   "durum": "site bilinmiyor",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Vitalen Enerji": {
+   "istasyon": 10,
+   "durum": "site bilinmiyor",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Rds Gayrimenkul": {
+   "istasyon": 10,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Mas Sinai": {
+   "istasyon": 8,
+   "durum": "site bilinmiyor",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Spectrum Girişimcilik": {
+   "istasyon": 8,
+   "durum": "site bilinmiyor",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Stl Solar": {
+   "istasyon": 8,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Green Şarj": {
+   "istasyon": 7,
+   "durum": "site bilinmiyor",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Başari Global": {
+   "istasyon": 7,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Fzy Enerji": {
+   "istasyon": 7,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Arti Kurumsal": {
+   "istasyon": 6,
+   "durum": "site bilinmiyor",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Mod Malkarlar": {
+   "istasyon": 6,
+   "durum": "kaynak yok",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Foks Enerji": {
+   "istasyon": 6,
+   "durum": "site bilinmiyor",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Mil Dijital": {
+   "istasyon": 6,
+   "durum": "site bilinmiyor",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Porty Smart": {
+   "istasyon": 5,
+   "durum": "site bilinmiyor",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Başer Otomotiv": {
+   "istasyon": 5,
+   "durum": "site bilinmiyor",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Fortis Enerji": {
+   "istasyon": 5,
+   "durum": "site bilinmiyor",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Bepet Petrol": {
+   "istasyon": 5,
+   "durum": "site bilinmiyor",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "İstanbul Enerji": {
+   "istasyon": 4,
+   "durum": "site bilinmiyor",
+   "bulgu": [],
+   "bilinen": []
+  },
+  "Euroline Enerji": {
+   "istasyon": 1,
+   "durum": "site bilinmiyor",
+   "bulgu": [],
+   "bilinen": []
+  }
+ }
+}

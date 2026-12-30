@@ -11,7 +11,7 @@ Kullanım: python3 -I scripts/yayinla.py <bulut_klasoru> <depo_klasoru>
 - Hangi ağ olursa olsun, fiyat doğrulama tarihi ('d') 3 günden eskiyse
   st="ok" kaldırılır, st="no" yapılır (uygulama "son bilinen fiyat" gösterir).
 """
-import json, shutil, sys, os, datetime
+import hashlib, json, shutil, sys, os, datetime
 
 AY = ["Oca","Şub","Mar","Nis","May","Haz","Tem","Ağu","Eyl","Eki","Kas","Ara"]
 GECERLILIK_GUN = 3
@@ -71,6 +71,10 @@ def epdk_listesi(depo, eski):
     yas = (datetime.date.today() - t).days
     if yas > GECERLILIK_GUN or len(rows) < 10000:
         return f"EPDK listesi kullanılmadı ({k['fetched']}, {len(rows)} istasyon), eldeki liste korundu"
+    # Denetlenmemiş liste yayınlanmaz: istasyon_duzeltme.json bu dosyadan üretilmiş olmalı.
+    d = json.load(open(os.path.join(depo, "kaynak", "istasyon_duzeltme.json"), encoding="utf-8"))
+    if d.get("epdk") != hashlib.md5(open(yol, "rb").read()).hexdigest():
+        return "HATA: EPDK listesi denetlenmemiş (önce istasyon_denetle.py çalışmalı). Eldeki liste korundu"
     # EPDK'da işletmeci unvanı değişince ağ adı kayabilir (30 Ara 2026: ZES -> "Electrip Enerji", 1.800 istasyon fiyatsız kaldı).
     fiyatli = lambda s: sum(r[2] in eski.get("price", {}) for r in s)
     once, sonra = fiyatli(eski["stations"]["rows"]), fiyatli(rows)

@@ -49,7 +49,15 @@
   "ŞRJ/7438": "Total Petrol Kavlak: EPDK konumu adresteki mahallede, resmi harita 28 km uzakta",
   "ŞRJ/8832": "Konum istasyon adı ve mahallesiyle uyumlu; EPDK adresindeki ilçe hatalı",
   "ŞRJ/5795": "Konum istasyon adı ve mahallesiyle uyumlu; EPDK adresindeki ilçe hatalı",
-  "ŞRJ/6949": "Konum istasyon adı ve mahallesiyle uyumlu; EPDK adresindeki ilçe hatalı"
+  "ŞRJ/6949": "Konum istasyon adı ve mahallesiyle uyumlu; EPDK adresindeki ilçe hatalı",
+  "ŞRJ/3374": "Adreste il yazmıyor; Otojet resmi haritasındaki aynı istasyona 300 m içinde (30 Ara 2026)",
+  "ŞRJ/3635": "Adreste il yazmıyor; Otojet resmi haritasındaki aynı istasyona 300 m içinde (30 Ara 2026)",
+  "ŞRJ/3637": "Adreste il yazmıyor; Otojet resmi haritasındaki aynı istasyona 300 m içinde (30 Ara 2026)",
+  "ŞRJ/3652": "Adreste il yazmıyor; Otojet resmi haritasındaki aynı istasyona 300 m içinde (30 Ara 2026)",
+  "ŞRJ/3872": "Adreste il yazmıyor; Otojet resmi haritasındaki aynı istasyona 300 m içinde (30 Ara 2026)",
+  "ŞRJ/4044": "Adreste il yazmıyor; Otojet resmi haritasındaki aynı istasyona 300 m içinde (30 Ara 2026)",
+  "ŞRJ/5647": "Adreste il yazmıyor; Otojet resmi haritasındaki aynı istasyona 300 m içinde (30 Ara 2026)",
+  "ŞRJ/5706": "Adreste il yazmıyor; Otojet resmi haritasındaki aynı istasyona 300 m içinde (30 Ara 2026)"
  },
  "ekle": [
   {
@@ -723,6 +731,50 @@
     35.34228
    ],
    "neden": "En Yakıt resmi haritasındaki konum"
+  },
+  "ŞRJ/3660": {
+   "eski": [
+    37.06804,
+    37.41438
+   ],
+   "yeni": [
+    37.10253,
+    37.39089
+   ],
+   "neden": "Otojet resmi haritasındaki konum"
+  },
+  "ŞRJ/3686": {
+   "eski": [
+    37.06804,
+    37.41438
+   ],
+   "yeni": [
+    37.10253,
+    37.39089
+   ],
+   "neden": "Otojet resmi haritasındaki konum"
+  },
+  "ŞRJ/5383": {
+   "eski": [
+    36.61105,
+    36.21278
+   ],
+   "yeni": [
+    36.60475,
+    36.1996
+   ],
+   "neden": "Otojet resmi haritasındaki konum"
+  },
+  "ŞRJ/12198": {
+   "eski": [
+    40.99119,
+    27.59982
+   ],
+   "yeni": [
+    41.04046,
+    27.60907
+   ],
+   "neden": "Magicline resmi haritasındaki konum"
   }
  },
  "gizle": {
