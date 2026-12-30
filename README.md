@@ -10,3 +10,5 @@ Kaynaklar:
 İstasyon konumları `scripts/istasyon_denetle.py` ile Trugo ve Otopriz'in resmi haritalarına ve adresteki ile göre denetlenir; düzeltmeler `kaynak/istasyon_duzeltme.json` içindedir ve `yayinla.py` her yayında uygular.
 
 Kampanya ve fiyatlar her sabah 07:12'de (İstanbul) resmi sayfalardan kontrol edilip `data.json`, `camps.json` ve `prices.json`'a yazılır. İstasyon listesi EPDK güncellemesiyle yenilenir. Resmi kaynaktan okunamayan bilgi uydurulmaz; son doğrulanan değer, doğrulama tarihiyle birlikte gösterilir.
+
+`tesis/` klasörü istasyonların yürüme mesafesindeki yerleri (restoran, kafe, cami, tuvalet, akaryakıt…) içerir; `scripts/tesis_uret.py` ile OpenStreetMap'ten üretilir. © [OpenStreetMap katkıcıları](https://www.openstreetmap.org/copyright), [ODbL](https://opendatacommons.org/licenses/odbl/) lisansıyla.
