@@ -11,7 +11,7 @@
   "per": "Süresiz · her ay yeniden",
   "ch": "SMS: SARJ yazıp 3404'e gönder",
   "until": "",
-  "checked": "26 Ara 2026 (resmi siteye şu an erişilemiyor)",
+  "checked": "30 Ara 2026",
   "terms": [
    "Sadece Paraf Doğal kredi kartıyla yurt içi şarj harcamalarında geçerli.",
    "Her ay en fazla 300 TL indirim.",
@@ -39,7 +39,7 @@
   "per": "1–31 Aralık 2026",
   "ch": "Paraf Mobil veya Halkbank Mobil › Hemen Katıl (harcamadan önce)",
   "until": "2026-12-31",
-  "checked": "26 Ara 2026 (resmi siteye şu an erişilemiyor)",
+  "checked": "30 Ara 2026",
   "terms": [
    "Yurt içi şarj istasyonlarında tek seferde 350 TL ve üzeri harcamaya 75 TL ParafPara, toplam en fazla 450 TL.",
    "Aynı gün aynı iş yerindeki 350 TL üzeri harcamalardan sadece ilki sayılır.",
@@ -54,7 +54,7 @@
   "id": "c_isbank",
   "prov": "İş Bankası",
   "label": "İş Bankası Maximum",
-  "card": "TROY logolu aidatlı bireysel İş Bankası kredi kartları",
+  "card": "TROY logolu aidatlı bireysel İş Bankası kredi kartları ve TROY logolu Bankamatik kartları",
   "net": [
    "360 Enerji",
    "5 Şarj",
@@ -96,9 +96,10 @@
   "terms": [
    "Kampanyalı şarj ağlarında her 400 TL ve üzeri ödemeye %20 MaxiPuan; işlem başı en fazla 100 TL, toplam en fazla 500 TL.",
    "400 TL altı ve 3.000 TL ve üzeri işlemler sayılmaz.",
-   "Sadece TROY logolu aidatlı bireysel İş Bankası kredi kartları. Ticari, aidatsız, Bankamatik, Nays ve MaxiPara kartlar hariç.",
+   "Sadece TROY logolu aidatlı bireysel İş Bankası kredi kartları ve TROY logolu Bankamatik kartları (ek kartlar dahil). Ticari kartlar, aidatsız kartlar, TROY logosu olmayan Bankamatik kartlar, Nays ve MaxiPara kartlar hariç.",
    "Kampanyalı ağlar: 360 Enerji, 5 Şarj, Astor, Beefull, En Yakıt, EPSIS, Eşarj, G-charge, Oncharge, RHG Enertürk, Tesla, Trugo, Uşarj, Vec, Voltla, Voltrun, WAT Mobilite, ZES, Wattreise, Ovolt, Zeplin.",
-   "MaxiPuanlar kampanya bitiminden sonraki 10 iş günü içinde yüklenir, son kullanım 28 Şubat 2027."
+   "MaxiPuanlar kampanya bitiminden sonraki 10 iş günü içinde yüklenir, son kullanım 28 Şubat 2027.",
+   "Kampanya süresince başka bir şarj kampanyasında ödül alan işlemler bu kampanyada sayılmaz."
   ],
   "url": "https://www.maximum.com.tr/kampanyalar/elektrikli-sarj-istasyonlari-harcamalariniza-maxipuan-kampanyasi"
  },
@@ -273,10 +274,10 @@
   "until": "2026-12-31",
   "checked": "30 Ara 2026",
   "terms": [
-   "WAT Mobilite istasyonlarında tek seferde 400 TL ve üzeri şarja 100 TL Worldpuan; 4. harcamada 135 TL. Toplam en fazla 435 TL.",
-   "Aynı işyerinde günde sadece ilk harcama sayılır.",
+   "WAT Mobilite istasyonlarında, WAT Mobilite mobil uygulamasından tek seferde 400 TL ve üzeri şarja 100 TL Worldpuan; farklı günlerde 4. harcamada 135 TL. Toplam en fazla 435 TL.",
+   "Ödeme Yapı Kredi POS'undan geçmeli. Aynı gün aynı işyerindeki 400 TL üzeri harcamalardan sadece ilki sayılır.",
    "İlk harcamadan önce World Mobil uygulamasından Hemen Katıl'a bas.",
-   "Worldpuanlar 7 Ocak 2027'de yüklenir. VakıfBank, Albaraka, Anadolubank Worldcard'ları ve Business kartlar hariç."
+   "Worldpuanlar 7 Ocak 2027'de yüklenir. VakıfBank, Albaraka, Anadolubank Worldcard'ları, Business Worldcard ve TLcard'lar, World Eko ve Business Eko kartlar hariç."
   ],
   "url": "https://www.worldcard.com.tr/kampanyalar/worldun-35-yilina-ozel-wat-mobilitede-400-tl-ve-uzeri-harcamaya-435-tlye-varan-worldpuan-aralik"
  },
@@ -299,7 +300,7 @@
    "Shell Recharge uygulamasından tek seferde 500 TL ve üzeri şarja %50 bonus.",
    "Takvim gününde en fazla 1 kez bonus; kampanya boyunca toplam en fazla 750 TL bonus.",
    "İlk harcamadan önce BonusFlaş'ta Hemen Katıl'a bas ve Shell Recharge Türkiye uygulamasına kayıt ol.",
-   "Bonus Paracard ve Bonus Flexi hariç. Bonuslar 5 Ocak – 5 Şubat 2027 arasında kullanılabilir."
+   "Altın Bonus, Bonus Paracard ve Bonus Flexi hariç. Ödeme Garanti BBVA POS'undan geçmeli. Kullanılmayan bonuslar 6 Şubat 2027'de geri alınır."
   ],
   "url": "https://www.bonus.com.tr/kampanyalar/shell-recharge-bonus-kampanyasi"
  },
@@ -447,6 +448,10 @@
    [
     38.46126,
     33.91705
+   ],
+   [
+    38.38579,
+    33.99671
    ],
    [
     40.87443,
@@ -898,7 +903,7 @@
    "31 Aralık 2026 23:59'da biter; Otopriz kampanyayı değiştirme hakkını saklı tutar."
   ],
   "url": "https://otopriz.com.tr/kampanyalar/indirimli-istasyonlar/kampanya-detaylari",
-  "not": "pts: Otopriz'in listelediği istasyonların konumları (Otopriz harita verisi, 16 Ara). Eski uygulama sürümleri sel:true olduğu için bu kampanyayı göstermez."
+  "not": "pts: Otopriz'in resmi indirimli istasyon listesindeki istasyonların konumları (Otopriz harita verisi, 30 Ara). Listede olmayan Otopriz istasyonları (ör. Isparta İyaş Bulvar AVM) bu kampanyaya dahil değildir. Eski uygulama sürümleri sel:true olduğu için bu kampanyayı göstermez."
  },
  {
   "id": "c_wat_ind",
@@ -1177,6 +1182,14 @@
     27.42598
    ],
    [
+    40.81029,
+    27.03557
+   ],
+   [
+    40.81177,
+    27.03867
+   ],
+   [
     40.27213,
     28.60042
    ],
@@ -1207,6 +1220,10 @@
    [
     40.52667,
     29.3411
+   ],
+   [
+    38.48714,
+    27.57492
    ],
    [
     38.488,
@@ -1373,6 +1390,10 @@
     38.85153
    ],
    [
+    40.99519,
+    39.6664
+   ],
+   [
     40.96802,
     29.25299
    ],
@@ -1461,5 +1482,29 @@
   ],
   "url": "https://www.watmobilite.com/cozumler/kamusal-alanlar#guncel-fiyat-ve-tarifeler",
   "not": "pts: WAT indirimli tarife listesindeki lokasyonların EPDK kayıtlı konumları (isim eşleşmesi, 140/144). Yüzde, 14,49→11,99 farkıdır."
+ },
+ {
+  "id": "c_otowatt_yy",
+  "prov": "Otowatt",
+  "label": "Otowatt yeni yıl DC tek fiyat",
+  "card": "Tüm Otowatt kullanıcıları",
+  "all": true,
+  "dcOnly": true,
+  "net": [
+   "Otowatt",
+   "Aydem Plus"
+  ],
+  "pct": 21.44,
+  "cap": 1000000000,
+  "per": "26 Aralık 2026 – 3 Ocak 2027",
+  "ch": "Otomatik · indirimli fiyat ekranda görünür",
+  "until": "2027-01-03",
+  "checked": "30 Ara 2026",
+  "terms": [
+   "26 Aralık 2026 00:00 – 3 Ocak 2027 23:59 arasında tüm Otowatt DC şarj istasyonlarında fiyat 10,99 TL/kWh (normal DC tarifesi 13,99 TL/kWh).",
+   "Kod veya kayıt gerekmez; güncel tarife şarjdan önce Otowatt sitesinde ve uygulamasında görünür.",
+   "AC tarifesi değişmedi (10,99 TL/kWh)."
+  ],
+  "url": "https://www.otowatt.com.tr/haber/yeni-yila-ozel-tum-dcler-tek-fiyat"
  }
 ]

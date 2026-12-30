@@ -496,7 +496,7 @@
   "ZES": {
    "st": "ok",
    "url": "zes.net/tr/fiyatlandirma",
-   "d": "26 Ara 2026",
+   "d": "30 Ara 2026",
    "dc": "12,99–16,49",
    "marka": "ZES"
   },
@@ -522,7 +522,7 @@
   "Astor": {
    "st": "ok",
    "url": "astorsarj.com.tr",
-   "d": "26 Ara 2026",
+   "d": "30 Ara 2026",
    "marka": "Astor Şarj"
   },
   "WAT": {
@@ -534,9 +534,9 @@
    "marka": "WAT Mobilite"
   },
   "Otowatt": {
-   "st": "no",
+   "st": "ok",
    "url": "otowatt.com.tr/tarifelerimiz",
-   "d": "25 Ara 2026",
+   "d": "30 Ara 2026",
    "marka": "Otowatt"
   },
   "Otopriz": {
@@ -596,7 +596,7 @@
   "Mionti Enerji": {
    "st": "ok",
    "url": "toger.co/pricing",
-   "d": "26 Ara 2026",
+   "d": "30 Ara 2026",
    "marka": "Toger"
   },
   "Şarjon Yenilenebilir": {
@@ -609,7 +609,7 @@
   "Lumhouse Enerji": {
    "st": "ok",
    "url": "lumicle.com.tr/tarifelerimiz",
-   "d": "26 Ara 2026",
+   "d": "30 Ara 2026",
    "marka": "Lumicle"
   },
   "Tora Teknik": {
@@ -639,7 +639,7 @@
   "Elaris Enerji": {
    "st": "ok",
    "url": "elaris.com.tr/elaris-tarife",
-   "d": "26 Ara 2026",
+   "d": "30 Ara 2026",
    "marka": "Elaris",
    "ac": "8,49–9,49"
   },
@@ -653,7 +653,7 @@
   "White Rose": {
    "st": "ok",
    "url": "powersarj.com/fiyatlandirma",
-   "d": "26 Ara 2026",
+   "d": "30 Ara 2026",
    "marka": "Powerşarj"
   },
   "Ayhan Teknoloji": {
@@ -677,13 +677,13 @@
   "Neva İç": {
    "st": "ok",
    "url": "nevasarj.com/sayfalar/istasyonlarimiz/arac-sarj-ac-dc-kwh-fiyat-tarifeleri.html",
-   "d": "26 Ara 2026",
+   "d": "30 Ara 2026",
    "marka": "Neva Şarj"
   },
   "Voltgo Şarj": {
    "st": "ok",
    "url": "voltgo.com.tr/tarife",
-   "d": "26 Ara 2026",
+   "d": "30 Ara 2026",
    "marka": "Voltgo"
   },
   "Asplus Şarj": {
@@ -701,7 +701,7 @@
   "Alfamet Enerji": {
    "st": "ok",
    "url": "adze.com/en/fiyat-tarifesi",
-   "d": "26 Ara 2026",
+   "d": "30 Ara 2026",
    "marka": "ADZE Charge"
   },
   "Manas İplik": {
@@ -725,13 +725,13 @@
   "Enay Enerji": {
    "st": "ok",
    "url": "biogreen.com.tr/tr/ucretlendirme",
-   "d": "26 Ara 2026",
+   "d": "30 Ara 2026",
    "marka": "BioGreen"
   },
   "Sepaş Akilli": {
    "st": "ok",
    "url": "sepascharge.com/sarj-ucretleri",
-   "d": "26 Ara 2026",
+   "d": "30 Ara 2026",
    "marka": "Sepaş Charge"
   },
   "Wattarya Enerji": {
@@ -749,7 +749,7 @@
   "360 Enerji": {
    "st": "ok",
    "url": "sarj.360enerji.com.tr/tarifeler",
-   "d": "26 Ara 2026",
+   "d": "30 Ara 2026",
    "marka": "360 Enerji",
    "ac": "8,99–9,49"
   },
@@ -793,15 +793,15 @@
    "marka": "Otopriz"
   },
   "Aydem Plus": {
-   "st": "no",
+   "st": "ok",
    "url": "otowatt.com.tr/tarifelerimiz",
-   "d": "25 Ara 2026",
+   "d": "30 Ara 2026",
    "marka": "Otowatt"
   },
   "Bladeco Alüminyum": {
    "st": "ok",
    "url": "bladeco.com.tr/tarifeler",
-   "d": "26 Ara 2026",
+   "d": "30 Ara 2026",
    "marka": "Bladeco Charge"
   },
   "Solargize": {
@@ -813,7 +813,7 @@
   "Mithra Pod": {
    "st": "ok",
    "url": "mithrapod.com/tarife-ve-fiyatlar",
-   "d": "26 Ara 2026",
+   "d": "30 Ara 2026",
    "marka": "Mithra Pod"
   },
   "Gioev Şarj": {
@@ -864,13 +864,13 @@
   "Ekos Mobilite": {
    "st": "ok",
    "url": "ekosmobility.com/fiyatlandirma",
-   "d": "26 Ara 2026",
+   "d": "30 Ara 2026",
    "marka": "Ekos Mobility"
   },
   "Federal Elektrik": {
-   "st": "no",
+   "st": "ok",
    "url": "royalchargers.com/price",
-   "d": "25 Ara 2026",
+   "d": "30 Ara 2026",
    "marka": "Royal Chargers"
   },
   "Checkpoint Şarj": {
@@ -952,7 +952,7 @@
   "Santa Solar": {
    "st": "ok",
    "url": "wattreise.com/tr/fiyatlar",
-   "d": "26 Ara 2026",
+   "d": "30 Ara 2026",
    "marka": "Wattreise",
    "ac": "8,98–10,49",
    "dc": "11,64–13,64"
@@ -960,13 +960,13 @@
   "Enerjiturk Enerji": {
    "st": "ok",
    "url": "turksarj.com.tr/ucretlendirme",
-   "d": "26 Ara 2026",
+   "d": "30 Ara 2026",
    "marka": "Türkşarj"
   },
   "Şarjzone Enerji": {
    "st": "ok",
    "url": "evroad.com.tr",
-   "d": "26 Ara 2026",
+   "d": "30 Ara 2026",
    "marka": "evroad"
   },
   "Artaş Enerji": {
@@ -1016,7 +1016,7 @@
   "Tcdd Teknik": {
    "st": "ok",
    "url": "usarj.com.tr/fiyat-tarifesi",
-   "d": "26 Ara 2026",
+   "d": "30 Ara 2026",
    "marka": "U-Şarj",
    "ac": "9,90–9,95"
   },
@@ -1041,7 +1041,7 @@
   "Global İnovatif": {
    "st": "ok",
    "url": "econ.net.tr/fiyat-tarifeleri",
-   "d": "26 Ara 2026",
+   "d": "30 Ara 2026",
    "marka": "Econ"
   },
   "Şarjli Enerji": {
@@ -1053,7 +1053,7 @@
   "Solinved Güneş": {
    "st": "ok",
    "url": "solinvedcharge.com/price",
-   "d": "26 Ara 2026",
+   "d": "30 Ara 2026",
    "marka": "Solinved Charge"
   },
   "Erc Sistem": {
@@ -1167,7 +1167,7 @@
   "Obişarj Elektrikli": {
    "st": "ok",
    "url": "obisarj.com/tarifeler",
-   "d": "26 Ara 2026",
+   "d": "30 Ara 2026",
    "marka": "Obişarj"
   },
   "3 Sm": {
@@ -1197,14 +1197,14 @@
   "Akden Gemi": {
    "st": "ok",
    "url": "mypower.net.tr",
-   "d": "26 Ara 2026",
+   "d": "30 Ara 2026",
    "marka": "MyPower",
    "dc": "13,50–13,60"
   },
   "Anttech Bilişim": {
    "st": "ok",
    "url": "voltup.com.tr",
-   "d": "26 Ara 2026",
+   "d": "30 Ara 2026",
    "marka": "VoltUp"
   },
   "Migen Enerji": {
@@ -1232,9 +1232,9 @@
    "marka": "ŞarjTak"
   },
   "Tüvturk Kuzey": {
-   "st": "no",
+   "st": "ok",
    "url": "tuvturk.com.tr/hizmetlerimiz/muayene-hizmetleri/elektrikli-sarj-uniteleri-tarife-fiyatlari",
-   "d": "25 Ara 2026",
+   "d": "30 Ara 2026",
    "marka": "TÜVTÜRK"
   },
   "Solar Araç": {
@@ -1248,7 +1248,7 @@
   "Hunat": {
    "st": "ok",
    "url": "ksarj.com/fiyatlandirma",
-   "d": "26 Ara 2026",
+   "d": "30 Ara 2026",
    "marka": "K-Şarj"
   }
  }
