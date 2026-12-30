@@ -3,7 +3,36 @@
  "tarih": "2026-12-30",
  "kaynaklar": [
   "https://trugo.com.tr/individual/network",
-  "https://otopriz.mapcontentpartners.service.electroop.io/2.2/locations"
+  "https://otopriz.mapcontentpartners.service.electroop.io/2.2/locations",
+  "https://zes.net/Station/MarkerSet",
+  "https://www.watmobilite.com/istasyon-haritasi",
+  "https://m.enyakit.com.tr/ea_Locations.aspx",
+  "https://mapsv2.hoops.com.tr/media/dudlbi2y/istasyon_listesi_kw.json",
+  "https://www.oncharge.com.tr/Home/GetStations",
+  "https://www.aksasarj.com.tr/raquun/harita.asp?istasyon=0",
+  "https://dcharge.com.tr/istasyonlar/stations?",
+  "https://mobileapi.5smartportal.com.tr/api/v1/mobile/sites",
+  "https://powersarj.com/wp-json/wpgmza/v1/features/base64eJyrVkrLzClJLVKyUqqOUcpNLIjPTIlRsopRMoxR0gEJFGeUFni6FAPFomOBAsmlxSX5uW6ZqTkpELFapVoABU0Wug",
+  "https://app.toger.co/api/v2/public/stations?",
+  "https://cv-charging.com/views/api/get_istasyon_api.php",
+  "https://info.sarjon.com.tr/api/public/stations",
+  "https://multiforce.com.tr/assets/json/getAllAndFilteredStations.json",
+  "https://hizzlan.com/hizzlan-harita",
+  "https://onizsarj.com/api/stations",
+  "https://torasarj.com/istasyonlar/",
+  "https://beefull.com/",
+  "https://mycharge.com.tr/wp-json/mycharge/v1/istasyonlar",
+  "https://panel.mypower.net.tr/api/public/site",
+  "https://cpms-api.doldurapp.com/ChargePoint/GetChargePointLocationsMap?tenantCode=SOL",
+  "https://cpms-api.doldurapp.com/ChargePoint/GetChargePointLocationsMap?tenantCode=RHG",
+  "https://www.epsis.net/api/public/locations?lang=tr",
+  "https://360enerji.mapcontentpartners.service.electroop.io/2.2/locations",
+  "https://lumicle.mapcontentpartners.service.electroop.io/2.2/locations",
+  "https://geldol.mapcontentpartners.service.electroop.io/2.2/locations",
+  "https://voltinet.mapcontentpartners.service.electroop.io/2.2/locations",
+  "https://ekaenerji.mapcontentpartners.service.electroop.io/2.2/locations",
+  "https://greenwatt.mapcontentpartners.service.electroop.io/2.2/locations",
+  "https://ecojet.mapcontentpartners.service.electroop.io/2.2/locations"
  ],
  "konum": {
   "ŞRJ/10003": {
@@ -32,6 +61,32 @@
    "neden": "Trugo resmi haritasındaki konum",
    "km": 27.7
   },
+  "ŞRJ/10370": {
+   "ad": "Aldo Mersin - Audi",
+   "eski": [
+    36.73139,
+    34.51183
+   ],
+   "yeni": [
+    36.71981,
+    34.48833
+   ],
+   "neden": "D-Charge resmi haritasındaki konum",
+   "km": 2.5
+  },
+  "ŞRJ/10622": {
+   "ad": "Kadoil, Elvan Çakır, Kırıkkale",
+   "eski": [
+    39.83268,
+    33.4847
+   ],
+   "yeni": [
+    39.84936,
+    33.48247
+   ],
+   "neden": "Eşarj resmi haritasındaki konum",
+   "km": 1.9
+  },
   "ŞRJ/10701": {
    "ad": "Shell Bucak",
    "eski": [
@@ -58,6 +113,84 @@
    "neden": "Trugo resmi haritasındaki konum",
    "km": 3.5
   },
+  "ŞRJ/10852": {
+   "ad": "Mızraklı Oto, Hatay",
+   "eski": [
+    36.20258,
+    36.1604
+   ],
+   "yeni": [
+    36.53204,
+    36.15064
+   ],
+   "neden": "Eşarj resmi haritasındaki konum",
+   "km": 36.6
+  },
+  "ŞRJ/11071": {
+   "ad": "ASTORŞARJ PERLAVİSTA AVM",
+   "eski": [
+    41.02635,
+    28.62548
+   ],
+   "yeni": [
+    41.01587,
+    28.62732
+   ],
+   "neden": "Astor Şarj resmi haritasındaki konum",
+   "km": 1.2
+  },
+  "ŞRJ/11163": {
+   "ad": "Özgörkey Otomotiv",
+   "eski": [
+    38.31705,
+    27.14088
+   ],
+   "yeni": [
+    38.45394,
+    27.19804
+   ],
+   "neden": "5 Şarj resmi haritasındaki konum",
+   "km": 16.0
+  },
+  "ŞRJ/11509": {
+   "ad": "CESUR ARENA",
+   "eski": [
+    38.4313,
+    35.2827
+   ],
+   "yeni": [
+    38.76981,
+    35.46223
+   ],
+   "neden": "Volti resmi haritasındaki konum",
+   "km": 40.7
+  },
+  "ŞRJ/11830": {
+   "ad": "Otojet - TotalEnergies Keleşler Petrol",
+   "eski": [
+    41.44597,
+    31.79731
+   ],
+   "yeni": [
+    41.43806,
+    31.74667
+   ],
+   "neden": "Otojet resmi haritasındaki konum",
+   "km": 4.3
+  },
+  "ŞRJ/11909": {
+   "ad": "MURADİYE OSB 2",
+   "eski": [
+    38.63648,
+    27.33546
+   ],
+   "yeni": [
+    38.64235,
+    27.35164
+   ],
+   "neden": "Jetco Elektrik resmi haritasındaki konum",
+   "km": 1.5
+  },
   "ŞRJ/11970": {
    "ad": "Adana Ticaret Borsası",
    "eski": [
@@ -71,6 +204,214 @@
    "neden": "Trugo resmi haritasındaki konum",
    "km": 2.7
   },
+  "ŞRJ/11986": {
+   "ad": "Ankapet Petrol",
+   "eski": [
+    39.95349,
+    32.83917
+   ],
+   "yeni": [
+    39.95778,
+    32.885
+   ],
+   "neden": "Ovolt resmi haritasındaki konum",
+   "km": 3.9
+  },
+  "ŞRJ/12086": {
+   "ad": "The Beaver Coffee Sarısu",
+   "eski": [
+    36.84391,
+    30.58248
+   ],
+   "yeni": [
+    36.83439,
+    30.58228
+   ],
+   "neden": "White Rose resmi haritasındaki konum",
+   "km": 1.1
+  },
+  "ŞRJ/12460": {
+   "ad": "Uçar Royal, Şile",
+   "eski": [
+    41.15742,
+    29.56615
+   ],
+   "yeni": [
+    41.167,
+    29.56478
+   ],
+   "neden": "Eşarj resmi haritasındaki konum",
+   "km": 1.1
+  },
+  "ŞRJ/12617": {
+   "ad": "Hattuşa Vacation Thermal Club Ankara",
+   "eski": [
+    40.16822,
+    31.92044
+   ],
+   "yeni": [
+    40.06607,
+    32.1439
+   ],
+   "neden": "ZES resmi haritasındaki konum",
+   "km": 22.1
+  },
+  "ŞRJ/12620": {
+   "ad": "Ekol Pastanesi",
+   "eski": [
+    41.21919,
+    31.95567
+   ],
+   "yeni": [
+    41.27866,
+    32.06449
+   ],
+   "neden": "ZES resmi haritasındaki konum",
+   "km": 11.2
+  },
+  "ŞRJ/12657": {
+   "ad": "Sunpet Sazbeyi",
+   "eski": [
+    39.79322,
+    39.38931
+   ],
+   "yeni": [
+    39.78211,
+    39.39694
+   ],
+   "neden": "WAT resmi haritasındaki konum",
+   "km": 1.4
+  },
+  "ŞRJ/12711": {
+   "ad": "AKTUR LUNAPARK OTOPARKI - 2",
+   "eski": [
+    36.53067,
+    30.39341
+   ],
+   "yeni": [
+    36.88528,
+    30.65944
+   ],
+   "neden": "EPDK kaydında derece-dakika-saniye ondalık sayı gibi yazılmış",
+   "km": 46.0
+  },
+  "ŞRJ/12717": {
+   "ad": "KMO BiMola ÖMERLİ",
+   "eski": [
+    41.07792,
+    29.28009
+   ],
+   "yeni": [
+    41.08924,
+    29.28667
+   ],
+   "neden": "Ovolt resmi haritasındaki konum",
+   "km": 1.4
+  },
+  "ŞRJ/12740": {
+   "ad": "Otojet - TotalEnergies Kaynak Petrol",
+   "eski": [
+    37.87091,
+    29.25261
+   ],
+   "yeni": [
+    37.81079,
+    29.25279
+   ],
+   "neden": "Otojet resmi haritasındaki konum",
+   "km": 6.7
+  },
+  "ŞRJ/12765": {
+   "ad": "PO Maltepe (Süreyyapaşa)",
+   "eski": [
+    40.94384,
+    29.1536
+   ],
+   "yeni": [
+    40.95056,
+    29.16308
+   ],
+   "neden": "Borenco resmi haritasındaki konum",
+   "km": 1.1
+  },
+  "ŞRJ/12800": {
+   "ad": "ASTORŞARJ ŞANLIURFA PARK HAYAT KUZEY",
+   "eski": [
+    37.1991,
+    38.5268
+   ],
+   "yeni": [
+    37.19901,
+    38.56289
+   ],
+   "neden": "Astor Şarj resmi haritasındaki konum",
+   "km": 3.2
+  },
+  "ŞRJ/12937": {
+   "ad": "SETA ELEKTRİK",
+   "eski": [
+    37.25066,
+    33.21421
+   ],
+   "yeni": [
+    37.18384,
+    33.22248
+   ],
+   "neden": "Form Elektrik resmi haritasındaki konum",
+   "km": 7.5
+  },
+  "ŞRJ/12942": {
+   "ad": "Bi Mola Ömerli",
+   "eski": [
+    41.07815,
+    29.33162
+   ],
+   "yeni": [
+    41.08908,
+    29.28664
+   ],
+   "neden": "Trugo resmi haritasındaki konum",
+   "km": 4.0
+  },
+  "ŞRJ/13038": {
+   "ad": "ÇANAKKALE OTOYOLU GELİBOLU ÇANAKKALE YÖNÜ",
+   "eski": [
+    40.39802,
+    26.61507
+   ],
+   "yeni": [
+    40.56247,
+    26.82964
+   ],
+   "neden": "WAT resmi haritasındaki konum",
+   "km": 25.8
+  },
+  "ŞRJ/13050": {
+   "ad": "MURAT DAĞI TERMAL OTEL",
+   "eski": [
+    38.95542,
+    29.62109
+   ],
+   "yeni": [
+    38.94395,
+    29.63079
+   ],
+   "neden": "WAT resmi haritasındaki konum",
+   "km": 1.5
+  },
+  "ŞRJ/13078": {
+   "ad": "OPET YÜZBAŞIOĞLU 3",
+   "eski": [
+    40.39084,
+    36.0842
+   ],
+   "yeni": [
+    40.39069,
+    36.06821
+   ],
+   "neden": "WAT resmi haritasındaki konum",
+   "km": 1.4
+  },
   "ŞRJ/13130": {
    "ad": "Seyhanlar Çamlıca Gross 16, Nilüfer - DC",
    "eski": [
@@ -83,6 +424,162 @@
    ],
    "neden": "Otopriz resmi haritasındaki konum",
    "km": 5.7
+  },
+  "ŞRJ/13532": {
+   "ad": "KMO BiMola REŞADİYE",
+   "eski": [
+    41.07335,
+    29.27749
+   ],
+   "yeni": [
+    41.10334,
+    29.29123
+   ],
+   "neden": "Ovolt resmi haritasındaki konum",
+   "km": 3.5
+  },
+  "ŞRJ/13547": {
+   "ad": "KOCAELİ DİLOVASI OSB",
+   "eski": [
+    40.778,
+    29.5399
+   ],
+   "yeni": [
+    40.8025,
+    29.50074
+   ],
+   "neden": "Aksa resmi haritasındaki konum",
+   "km": 4.3
+  },
+  "ŞRJ/13733": {
+   "ad": "Köse Belediyesi",
+   "eski": [
+    40.21144,
+    39.65209
+   ],
+   "yeni": [
+    40.24042,
+    39.60182
+   ],
+   "neden": "WAT resmi haritasındaki konum",
+   "km": 5.3
+  },
+  "ŞRJ/13765": {
+   "ad": "Çizgi Ötesi AVM",
+   "eski": [
+    39.73861,
+    30.52634
+   ],
+   "yeni": [
+    39.74383,
+    30.53946
+   ],
+   "neden": "ZES resmi haritasındaki konum",
+   "km": 1.3
+  },
+  "ŞRJ/13956": {
+   "ad": "PO Çanakkale (Temiz Nakliyat 2)",
+   "eski": [
+    40.0139,
+    26.328
+   ],
+   "yeni": [
+    40.10602,
+    26.40231
+   ],
+   "neden": "Borenco resmi haritasındaki konum",
+   "km": 12.0
+  },
+  "ŞRJ/13999": {
+   "ad": "ASTORŞARJ ÇEKMEKÖY ALKANLAR",
+   "eski": [
+    41.10424,
+    29.31773
+   ],
+   "yeni": [
+    41.02476,
+    29.22561
+   ],
+   "neden": "Astor Şarj resmi haritasındaki konum",
+   "km": 11.7
+  },
+  "ŞRJ/14000": {
+   "ad": "ASTORŞARJ ÇERKEŞ HENDEK DİNLENME TESİSLERİ",
+   "eski": [
+    40.81581,
+    32.86595
+   ],
+   "yeni": [
+    40.82366,
+    32.84399
+   ],
+   "neden": "Astor Şarj resmi haritasındaki konum",
+   "km": 2.0
+  },
+  "ŞRJ/14117": {
+   "ad": "RİZE OSB",
+   "eski": [
+    41.02446,
+    40.52439
+   ],
+   "yeni": [
+    40.91458,
+    40.41878
+   ],
+   "neden": "Aksa Şarj resmi haritasındaki konum",
+   "km": 15.1
+  },
+  "ŞRJ/14281": {
+   "ad": "RAMADA OTEL",
+   "eski": [
+    40.42275,
+    29.15555
+   ],
+   "yeni": [
+    40.18637,
+    28.35496
+   ],
+   "neden": "Volti resmi haritasındaki konum",
+   "km": 72.8
+  },
+  "ŞRJ/14361": {
+   "ad": "Bi'Mola Poyraz Güney",
+   "eski": [
+    41.21644,
+    29.15398
+   ],
+   "yeni": [
+    41.19745,
+    29.14732
+   ],
+   "neden": "Borenco resmi haritasındaki konum",
+   "km": 2.2
+  },
+  "ŞRJ/14405": {
+   "ad": "Özel Tınaztepe Torbalı Hastanesi",
+   "eski": [
+    38.39503,
+    27.04866
+   ],
+   "yeni": [
+    38.14287,
+    27.36697
+   ],
+   "neden": "WAT resmi haritasındaki konum",
+   "km": 39.5
+  },
+  "ŞRJ/14515": {
+   "ad": "2M Migros Bodrum",
+   "eski": [
+    37.07795,
+    27.35061
+   ],
+   "yeni": [
+    37.05162,
+    27.34837
+   ],
+   "neden": "WAT resmi haritasındaki konum",
+   "km": 2.9
   },
   "ŞRJ/14676": {
    "ad": "Besni Belediyesi",
@@ -110,6 +607,32 @@
    "neden": "Trugo resmi haritasındaki konum",
    "km": 128.0
   },
+  "ŞRJ/14749": {
+   "ad": "GİMATHAN PLAZA DC",
+   "eski": [
+    39.96406,
+    32.7353
+   ],
+   "yeni": [
+    39.95997,
+    32.77078
+   ],
+   "neden": "Form Elektrik resmi haritasındaki konum",
+   "km": 3.1
+  },
+  "ŞRJ/14837": {
+   "ad": "Bi' Mola Çekmeköy",
+   "eski": [
+    41.0636,
+    29.17031
+   ],
+   "yeni": [
+    41.05595,
+    29.18757
+   ],
+   "neden": "Borenco resmi haritasındaki konum",
+   "km": 1.7
+  },
   "ŞRJ/14894": {
    "ad": "Shell Başpınar",
    "eski": [
@@ -123,6 +646,97 @@
    "neden": "Trugo resmi haritasındaki konum",
    "km": 4.7
   },
+  "ŞRJ/15072": {
+   "ad": "Sabaş Beko 2",
+   "eski": [
+    36.46313,
+    32.26334
+   ],
+   "yeni": [
+    36.28542,
+    32.29688
+   ],
+   "neden": "WAT resmi haritasındaki konum",
+   "km": 20.0
+  },
+  "ŞRJ/15522": {
+   "ad": "Ford Ovalı İskenderun",
+   "eski": [
+    36.56954,
+    36.15781
+   ],
+   "yeni": [
+    36.55669,
+    36.15545
+   ],
+   "neden": "WAT resmi haritasındaki konum",
+   "km": 1.4
+  },
+  "ŞRJ/15671": {
+   "ad": "Taşpınar Tesisleri Pozantı",
+   "eski": [
+    37.29545,
+    34.7464
+   ],
+   "yeni": [
+    37.43298,
+    34.87622
+   ],
+   "neden": "ZES resmi haritasındaki konum",
+   "km": 19.1
+  },
+  "ŞRJ/15793": {
+   "ad": "PO Döşemealtı (Kepez)",
+   "eski": [
+    36.98506,
+    30.62578
+   ],
+   "yeni": [
+    36.95677,
+    30.62398
+   ],
+   "neden": "Borenco resmi haritasındaki konum",
+   "km": 3.2
+  },
+  "ŞRJ/15882": {
+   "ad": "Livadi Düzce",
+   "eski": [
+    41.09099,
+    31.14705
+   ],
+   "yeni": [
+    41.08654,
+    31.10375
+   ],
+   "neden": "Eşarj resmi haritasındaki konum",
+   "km": 3.7
+  },
+  "ŞRJ/15980": {
+   "ad": "PO, Sinan Ateş, Elazığ",
+   "eski": [
+    38.63274,
+    39.11291
+   ],
+   "yeni": [
+    38.83678,
+    39.97883
+   ],
+   "neden": "Eşarj resmi haritasındaki konum",
+   "km": 78.5
+  },
+  "ŞRJ/16155": {
+   "ad": "Kaysan Batıkent",
+   "eski": [
+    37.96889,
+    32.51003
+   ],
+   "yeni": [
+    37.8746,
+    32.4932
+   ],
+   "neden": "Akden Gemi resmi haritasındaki konum",
+   "km": 10.6
+  },
   "ŞRJ/16396": {
    "ad": "Kartal Dr. Lütfi Kırdar Şehir Hastanesi",
    "eski": [
@@ -135,6 +749,110 @@
    ],
    "neden": "Trugo resmi haritasındaki konum",
    "km": 324.8
+  },
+  "ŞRJ/16454": {
+   "ad": "PO Çatalca - Pınarcılar",
+   "eski": [
+    41.13385,
+    28.2929
+   ],
+   "yeni": [
+    41.22753,
+    28.49165
+   ],
+   "neden": "Borenco resmi haritasındaki konum",
+   "km": 19.6
+  },
+  "ŞRJ/16551": {
+   "ad": "Mirkelam Güney",
+   "eski": [
+    40.96865,
+    29.19941
+   ],
+   "yeni": [
+    40.98829,
+    29.19221
+   ],
+   "neden": "Borenco resmi haritasındaki konum",
+   "km": 2.3
+  },
+  "ŞRJ/16554": {
+   "ad": "Mirkelam Kuzey",
+   "eski": [
+    40.96865,
+    29.19941
+   ],
+   "yeni": [
+    40.98899,
+    29.19421
+   ],
+   "neden": "Borenco resmi haritasındaki konum",
+   "km": 2.3
+  },
+  "ŞRJ/16800": {
+   "ad": "BOZKURT TARIM",
+   "eski": [
+    38.2732,
+    27.3432
+   ],
+   "yeni": [
+    38.45889,
+    27.57556
+   ],
+   "neden": "EPDK kaydında derece-dakika-saniye ondalık sayı gibi yazılmış",
+   "km": 28.9
+  },
+  "ŞRJ/16868": {
+   "ad": "İyaşpark Isparta",
+   "eski": [
+    37.79805,
+    30.53937
+   ],
+   "yeni": [
+    37.78208,
+    30.54439
+   ],
+   "neden": "WAT resmi haritasındaki konum",
+   "km": 1.8
+  },
+  "ŞRJ/16881": {
+   "ad": "TOGER - HİLAL HİLL 1 ETAP KONUTLARI",
+   "eski": [
+    41.0954,
+    28.80335
+   ],
+   "yeni": [
+    41.01322,
+    28.60697
+   ],
+   "neden": "Toger resmi haritasındaki konum",
+   "km": 18.8
+  },
+  "ŞRJ/16885": {
+   "ad": "TOGER - S-LİFE EKSPRES",
+   "eski": [
+    41.0954,
+    28.80335
+   ],
+   "yeni": [
+    41.01761,
+    28.81108
+   ],
+   "neden": "Toger resmi haritasındaki konum",
+   "km": 8.7
+  },
+  "ŞRJ/16909": {
+   "ad": "PO Çukurova Ödül",
+   "eski": [
+    37.05201,
+    35.25292
+   ],
+   "yeni": [
+    37.04163,
+    35.25574
+   ],
+   "neden": "Borenco resmi haritasındaki konum",
+   "km": 1.2
   },
   "ŞRJ/17081": {
    "ad": "Atatürk Üniversitesi Havuz",
@@ -175,6 +893,71 @@
    "neden": "Trugo resmi haritasındaki konum",
    "km": 51.2
   },
+  "ŞRJ/17314": {
+   "ad": "Opet Natürel Petrol",
+   "eski": [
+    40.91336,
+    35.25289
+   ],
+   "yeni": [
+    40.87456,
+    35.23727
+   ],
+   "neden": "WAT resmi haritasındaki konum",
+   "km": 4.5
+  },
+  "ŞRJ/17381": {
+   "ad": "SARILAR OPET",
+   "eski": [
+    36.74516,
+    34.51822
+   ],
+   "yeni": [
+    36.6896,
+    34.43106
+   ],
+   "neden": "Ovolt resmi haritasındaki konum",
+   "km": 9.9
+  },
+  "ŞRJ/17621": {
+   "ad": "HMS AKARYAKIT",
+   "eski": [
+    38.2743,
+    27.2017
+   ],
+   "yeni": [
+    38.46194,
+    27.33806
+   ],
+   "neden": "EPDK kaydında derece-dakika-saniye ondalık sayı gibi yazılmış",
+   "km": 24.0
+  },
+  "ŞRJ/17629": {
+   "ad": "AFYON HATİPOĞLU PETROL",
+   "eski": [
+    38.7868,
+    30.6051
+   ],
+   "yeni": [
+    38.80445,
+    30.66119
+   ],
+   "neden": "Ovolt resmi haritasındaki konum",
+   "km": 5.2
+  },
+  "ŞRJ/1765": {
+   "ad": "Balçova Kipa",
+   "eski": [
+    38.45854,
+    27.23769
+   ],
+   "yeni": [
+    38.39475,
+    27.04193
+   ],
+   "neden": "ZES resmi haritasındaki konum",
+   "km": 18.5
+  },
   "ŞRJ/17774": {
    "ad": "Narven Sağlık Termal, Merkez - AC 4, AC 5, AC 6",
    "eski": [
@@ -188,6 +971,45 @@
    "neden": "Otopriz resmi haritasındaki konum",
    "km": 0.4
   },
+  "ŞRJ/17777": {
+   "ad": "BADEMCİ OPET",
+   "eski": [
+    37.83069,
+    27.50004
+   ],
+   "yeni": [
+    37.82433,
+    27.48948
+   ],
+   "neden": "Ovolt resmi haritasındaki konum",
+   "km": 1.2
+  },
+  "ŞRJ/17871": {
+   "ad": "Baylan Park",
+   "eski": [
+    40.22667,
+    28.83333
+   ],
+   "yeni": [
+    40.2105,
+    28.9605
+   ],
+   "neden": "Akden Gemi resmi haritasındaki konum",
+   "km": 10.9
+  },
+  "ŞRJ/17927": {
+   "ad": "Akkuş Neo AVM",
+   "eski": [
+    37.85422,
+    27.2641
+   ],
+   "yeni": [
+    37.81521,
+    27.27683
+   ],
+   "neden": "WAT resmi haritasındaki konum",
+   "km": 4.5
+  },
   "ŞRJ/18092": {
    "ad": "Narven Sağlık Termal, Merkez - AC 7, AC 8, AC 9",
    "eski": [
@@ -200,6 +1022,123 @@
    ],
    "neden": "Otopriz resmi haritasındaki konum",
    "km": 0.4
+  },
+  "ŞRJ/18198": {
+   "ad": "Otopratik (Ilıcaklar), Malatya",
+   "eski": [
+    38.24798,
+    38.33834
+   ],
+   "yeni": [
+    38.33834,
+    38.24798
+   ],
+   "neden": "Eşarj resmi haritasındaki konum",
+   "km": 12.8
+  },
+  "ŞRJ/18199": {
+   "ad": "Sarnıç Gıda, Mersin",
+   "eski": [
+    37.01342,
+    34.56347
+   ],
+   "yeni": [
+    36.96114,
+    34.57599
+   ],
+   "neden": "Eşarj resmi haritasındaki konum",
+   "km": 5.9
+  },
+  "ŞRJ/18545": {
+   "ad": "ALAADDİN ÇATALTAŞ PETROL",
+   "eski": [
+    37.16281,
+    38.82877
+   ],
+   "yeni": [
+    37.16139,
+    38.85847
+   ],
+   "neden": "Ovolt resmi haritasındaki konum",
+   "km": 2.6
+  },
+  "ŞRJ/18701": {
+   "ad": "PO Manisa OSB-2",
+   "eski": [
+    38.6138,
+    27.38027
+   ],
+   "yeni": [
+    38.62824,
+    27.33017
+   ],
+   "neden": "Borenco resmi haritasındaki konum",
+   "km": 4.6
+  },
+  "ŞRJ/18801": {
+   "ad": "PO Samsun-FKM Lojistik",
+   "eski": [
+    41.2237,
+    36.559
+   ],
+   "yeni": [
+    41.22358,
+    36.59977
+   ],
+   "neden": "Borenco resmi haritasındaki konum",
+   "km": 3.4
+  },
+  "ŞRJ/18821": {
+   "ad": "Forya Cadde 34",
+   "eski": [
+    36.79344,
+    34.55561
+   ],
+   "yeni": [
+    36.7854,
+    34.54525
+   ],
+   "neden": "White Rose resmi haritasındaki konum",
+   "km": 1.3
+  },
+  "ŞRJ/18836": {
+   "ad": "Defacto-Küçükçekmece",
+   "eski": [
+    41.02187,
+    28.58406
+   ],
+   "yeni": [
+    41.04832,
+    28.8076
+   ],
+   "neden": "5 Şarj resmi haritasındaki konum",
+   "km": 19.0
+  },
+  "ŞRJ/19015": {
+   "ad": "CENNET SİTESİ",
+   "eski": [
+    40.38307,
+    29.07375
+   ],
+   "yeni": [
+    40.64194,
+    29.12722
+   ],
+   "neden": "EPDK kaydında derece-dakika-saniye ondalık sayı gibi yazılmış",
+   "km": 29.1
+  },
+  "ŞRJ/19126": {
+   "ad": "PO Aksaray-Abaylar",
+   "eski": [
+    38.32028,
+    33.97849
+   ],
+   "yeni": [
+    38.35455,
+    33.97072
+   ],
+   "neden": "Borenco resmi haritasındaki konum",
+   "km": 3.9
   },
   "ŞRJ/19311": {
    "ad": "Marka AVM Kapalı Otopark",
@@ -292,6 +1231,32 @@
    "neden": "Trugo resmi haritasındaki konum",
    "km": 88.8
   },
+  "ŞRJ/20472": {
+   "ad": "TOGER - HAYAT PARK KAYAŞEHİR",
+   "eski": [
+    41.12655,
+    28.76397
+   ],
+   "yeni": [
+    41.10415,
+    28.7859
+   ],
+   "neden": "Mionti Enerji resmi haritasındaki konum",
+   "km": 3.1
+  },
+  "ŞRJ/20762": {
+   "ad": "İST.ÜNİVS.GARAJ DESTEK OTOPARK",
+   "eski": [
+    41.00468,
+    28.57566
+   ],
+   "yeni": [
+    41.01306,
+    28.96583
+   ],
+   "neden": "EPDK kaydında derece-dakika-saniye ondalık sayı gibi yazılmış",
+   "km": 32.8
+  },
   "ŞRJ/20830": {
    "ad": "JET10 Oto Yıkama",
    "eski": [
@@ -351,11 +1316,11 @@
     37.9258
    ],
    "yeni": [
-    37.9258,
-    38.8131
+    38.02902,
+    39.03509
    ],
-   "neden": "EPDK kaydında enlem ve boylam yer değiştirmiş",
-   "km": 125.4
+   "neden": "Mionti Enerji resmi haritasındaki konum",
+   "km": 130.2
   },
   "ŞRJ/21666": {
    "ad": "HG Hospital",
@@ -382,6 +1347,84 @@
    ],
    "neden": "Trugo resmi haritasındaki konum",
    "km": 270.4
+  },
+  "ŞRJ/22334": {
+   "ad": "MEMDUH ŞEVKET ESENDAL PARKI",
+   "eski": [
+    41.0913,
+    27.49534
+   ],
+   "yeni": [
+    41.15361,
+    27.83139
+   ],
+   "neden": "EPDK kaydında derece-dakika-saniye ondalık sayı gibi yazılmış",
+   "km": 29.0
+  },
+  "ŞRJ/22379": {
+   "ad": "ÇORLU KÜLTÜR MERKEZİ OTOPARK",
+   "eski": [
+    41.09173,
+    27.464
+   ],
+   "yeni": [
+    41.15472,
+    27.77778
+   ],
+   "neden": "EPDK kaydında derece-dakika-saniye ondalık sayı gibi yazılmış",
+   "km": 27.2
+  },
+  "ŞRJ/22399": {
+   "ad": "ÇORLU PİR SULTAN PARKI",
+   "eski": [
+    41.09292,
+    27.51127
+   ],
+   "yeni": [
+    41.15806,
+    27.85361
+   ],
+   "neden": "EPDK kaydında derece-dakika-saniye ondalık sayı gibi yazılmış",
+   "km": 29.6
+  },
+  "ŞRJ/22463": {
+   "ad": "ÇORLU MASAL PARK",
+   "eski": [
+    41.081,
+    27.52496
+   ],
+   "yeni": [
+    41.13611,
+    27.88056
+   ],
+   "neden": "EPDK kaydında derece-dakika-saniye ondalık sayı gibi yazılmış",
+   "km": 30.4
+  },
+  "ŞRJ/22801": {
+   "ad": "ASTORŞARJ MURATLI SEVİNÇLER AKARYAKIT 2",
+   "eski": [
+    41.10827,
+    26.67991
+   ],
+   "yeni": [
+    41.10827,
+    27.49224
+   ],
+   "neden": "Astor Şarj resmi haritasındaki konum",
+   "km": 68.1
+  },
+  "ŞRJ/22891": {
+   "ad": "AKSA DOĞALGAZ MALATYA",
+   "eski": [
+    38.3666,
+    38.2264
+   ],
+   "yeni": [
+    38.34107,
+    38.24753
+   ],
+   "neden": "Aksa resmi haritasındaki konum",
+   "km": 3.4
   },
   "ŞRJ/23198": {
    "ad": "AZD Konutları",
@@ -513,6 +1556,19 @@
    "neden": "Trugo resmi haritasındaki konum",
    "km": 315.6
   },
+  "ŞRJ/2365": {
+   "ad": "ASTORŞARJ ACİTY AVM",
+   "eski": [
+    39.9905,
+    32.69554
+   ],
+   "yeni": [
+    39.94558,
+    32.76143
+   ],
+   "neden": "Astor Şarj resmi haritasındaki konum",
+   "km": 7.5
+  },
   "ŞRJ/23673": {
    "ad": "Özsad Akaryakıt İstasyonu",
    "eski": [
@@ -546,10 +1602,10 @@
     37.21299
    ],
    "yeni": [
-    37.21299,
-    38.79877
+    37.21298,
+    38.79879
    ],
-   "neden": "EPDK kaydında enlem ve boylam yer değiştirmiş",
+   "neden": "Aksa resmi haritasındaki konum",
    "km": 224.5
   },
   "ŞRJ/24074": {
@@ -630,6 +1686,19 @@
    "neden": "Trugo resmi haritasındaki konum",
    "km": 3.3
   },
+  "ŞRJ/24337": {
+   "ad": "ASTORŞARJ GÖLBAŞI MHY AKARYAKIT",
+   "eski": [
+    37.6067,
+    37.7704
+   ],
+   "yeni": [
+    37.77065,
+    37.60691
+   ],
+   "neden": "Astor Şarj resmi haritasındaki konum",
+   "km": 23.2
+  },
   "ŞRJ/24392": {
    "ad": "LC Waikiki Tekerek",
    "eski": [
@@ -655,6 +1724,19 @@
    ],
    "neden": "Trugo resmi haritasındaki konum",
    "km": 12.9
+  },
+  "ŞRJ/24584": {
+   "ad": "SARIOĞLAN KUMAŞ PETROL",
+   "eski": [
+    39.04389,
+    35.57489
+   ],
+   "yeni": [
+    39.0775,
+    35.96361
+   ],
+   "neden": "EPDK kaydında derece-dakika-saniye ondalık sayı gibi yazılmış",
+   "km": 33.8
   },
   "ŞRJ/24603": {
    "ad": "Zeplin Mepa Bmw",
@@ -734,6 +1816,97 @@
    "neden": "EPDK kaydında enlem ve boylam yer değiştirmiş",
    "km": 312.1
   },
+  "ŞRJ/3698": {
+   "ad": "PATIRTI TEKSTİL",
+   "eski": [
+    37.21252,
+    28.28342
+   ],
+   "yeni": [
+    37.21255,
+    28.35346
+   ],
+   "neden": "Ovolt resmi haritasındaki konum",
+   "km": 6.2
+  },
+  "ŞRJ/3765": {
+   "ad": "DLP No:1",
+   "eski": [
+    41.0225,
+    28.5838
+   ],
+   "yeni": [
+    41.04028,
+    28.97722
+   ],
+   "neden": "EPDK kaydında derece-dakika-saniye ondalık sayı gibi yazılmış",
+   "km": 33.1
+  },
+  "ŞRJ/3841": {
+   "ad": "Teymur Otomotiv, Gaziantep",
+   "eski": [
+    37.08028,
+    37.43418
+   ],
+   "yeni": [
+    37.08396,
+    37.41937
+   ],
+   "neden": "Eşarj resmi haritasındaki konum",
+   "km": 1.4
+  },
+  "ŞRJ/3881": {
+   "ad": "ASTORŞARJ SULTANGAZİ VEGA AVM",
+   "eski": [
+    41.09371,
+    29.90331
+   ],
+   "yeni": [
+    41.09318,
+    28.90199
+   ],
+   "neden": "Astor Şarj resmi haritasındaki konum",
+   "km": 83.9
+  },
+  "ŞRJ/3882": {
+   "ad": "ASTORŞARJ SİVAS İVAPARK AVM",
+   "eski": [
+    39.75055,
+    37.01502
+   ],
+   "yeni": [
+    39.72974,
+    36.99187
+   ],
+   "neden": "Astor Şarj resmi haritasındaki konum",
+   "km": 3.0
+  },
+  "ŞRJ/4270": {
+   "ad": "Maidan AVM",
+   "eski": [
+    39.5431,
+    32.4554
+   ],
+   "yeni": [
+    39.90861,
+    32.765
+   ],
+   "neden": "EPDK kaydında derece-dakika-saniye ondalık sayı gibi yazılmış",
+   "km": 48.5
+  },
+  "ŞRJ/4273": {
+   "ad": "Kaya Otel İzmir",
+   "eski": [
+    38.2314,
+    27.0152
+   ],
+   "yeni": [
+    38.38722,
+    27.03111
+   ],
+   "neden": "EPDK kaydında derece-dakika-saniye ondalık sayı gibi yazılmış",
+   "km": 17.4
+  },
   "ŞRJ/4465": {
    "ad": "Kocalar Kazan Opet Akaryakıt İstasyonu",
    "eski": [
@@ -746,6 +1919,110 @@
    ],
    "neden": "Trugo resmi haritasındaki konum",
    "km": 16.7
+  },
+  "ŞRJ/4539": {
+   "ad": "Otojet - Önka Park AVM",
+   "eski": [
+    38.75698,
+    30.53869
+   ],
+   "yeni": [
+    38.79763,
+    30.45192
+   ],
+   "neden": "Otojet resmi haritasındaki konum",
+   "km": 8.8
+  },
+  "ŞRJ/4582": {
+   "ad": "USKUMRU RESTAURANT",
+   "eski": [
+    41.01055,
+    29.06643
+   ],
+   "yeni": [
+    41.09106,
+    29.06644
+   ],
+   "neden": "Aksa resmi haritasındaki konum",
+   "km": 9.0
+  },
+  "ŞRJ/4603": {
+   "ad": "Otojet - Westpark AVM",
+   "eski": [
+    38.285,
+    27.1044
+   ],
+   "yeni": [
+    38.48056,
+    27.17889
+   ],
+   "neden": "EPDK kaydında derece-dakika-saniye ondalık sayı gibi yazılmış",
+   "km": 22.7
+  },
+  "ŞRJ/498": {
+   "ad": "Küşleme Kebaphan, Gaziantep",
+   "eski": [
+    37.16316,
+    37.25976
+   ],
+   "yeni": [
+    37.13219,
+    37.30411
+   ],
+   "neden": "Eşarj resmi haritasındaki konum",
+   "km": 5.2
+  },
+  "ŞRJ/5211": {
+   "ad": "İNCİROĞLU OTOKOÇ",
+   "eski": [
+    38.47537,
+    35.3424
+   ],
+   "yeni": [
+    38.75375,
+    35.34228
+   ],
+   "neden": "En Yakıt resmi haritasındaki konum",
+   "km": 31.0
+  },
+  "ŞRJ/5232": {
+   "ad": "CV Charging- Sultan of Dreams",
+   "eski": [
+    36.71238,
+    31.56421
+   ],
+   "yeni": [
+    36.80105,
+    31.35499
+   ],
+   "neden": "Cw Enerji resmi haritasındaki konum",
+   "km": 21.1
+  },
+  "ŞRJ/5548": {
+   "ad": "YAY GRAND OTEL",
+   "eski": [
+    37.20129,
+    40.41459
+   ],
+   "yeni": [
+    37.33694,
+    40.69611
+   ],
+   "neden": "EPDK kaydında derece-dakika-saniye ondalık sayı gibi yazılmış",
+   "km": 29.1
+  },
+  "ŞRJ/5715": {
+   "ad": "DÜZCE TİCARET BORSASI",
+   "eski": [
+    40.78056,
+    31.28569
+   ],
+   "yeni": [
+    40.84915,
+    31.08206
+   ],
+   "neden": "Form Elektrik resmi haritasındaki konum",
+   "km": 18.8
   },
   "ŞRJ/5784": {
    "ad": "İnönü Caddesi",
@@ -786,6 +2063,71 @@
    "neden": "Trugo resmi haritasındaki konum",
    "km": 24.9
   },
+  "ŞRJ/5969": {
+   "ad": "ASTORŞARJ KIRIKKALE ÇİTLEKÇİ",
+   "eski": [
+    39.83978,
+    33.50888
+   ],
+   "yeni": [
+    39.91711,
+    33.43254
+   ],
+   "neden": "Astor Şarj resmi haritasındaki konum",
+   "km": 10.8
+  },
+  "ŞRJ/6956": {
+   "ad": "ASTORŞARJ BOZÜYÜK SARAR OUTLET ESKİŞEHİR YÖNÜ",
+   "eski": [
+    39.90262,
+    30.02848
+   ],
+   "yeni": [
+    39.91833,
+    30.01305
+   ],
+   "neden": "Astor Şarj resmi haritasındaki konum",
+   "km": 2.2
+  },
+  "ŞRJ/7038": {
+   "ad": "SAYAR PETROL",
+   "eski": [
+    37.4234,
+    40.25398
+   ],
+   "yeni": [
+    37.70944,
+    40.42778
+   ],
+   "neden": "EPDK kaydında derece-dakika-saniye ondalık sayı gibi yazılmış",
+   "km": 35.3
+  },
+  "ŞRJ/7283": {
+   "ad": "Kastilya Otel",
+   "eski": [
+    41.37662,
+    33.7765
+   ],
+   "yeni": [
+    41.29353,
+    33.80742
+   ],
+   "neden": "White Rose resmi haritasındaki konum",
+   "km": 9.6
+  },
+  "ŞRJ/7339": {
+   "ad": "Akadia Modern",
+   "eski": [
+    39.5323,
+    32.5557
+   ],
+   "yeni": [
+    39.88972,
+    32.9325
+   ],
+   "neden": "EPDK kaydında derece-dakika-saniye ondalık sayı gibi yazılmış",
+   "km": 51.2
+  },
   "ŞRJ/7403": {
    "ad": "GÜLEÇ OTOMOTİV",
    "eski": [
@@ -798,6 +2140,136 @@
    ],
    "neden": "EPDK kaydında enlem ve boylam yer değiştirmiş",
    "km": 90.3
+  },
+  "ŞRJ/7436": {
+   "ad": "BAŞERLER TARIM - KANGAL",
+   "eski": [
+    39.17465,
+    37.34086
+   ],
+   "yeni": [
+    39.2255,
+    37.3803
+   ],
+   "neden": "Full Elektrikli resmi haritasındaki konum",
+   "km": 6.6
+  },
+  "ŞRJ/7437": {
+   "ad": "ÖZYILMAZLAR-KAYSERİ BLV",
+   "eski": [
+    39.75055,
+    37.01502
+   ],
+   "yeni": [
+    39.7228,
+    37.0139
+   ],
+   "neden": "Full Elektrikli resmi haritasındaki konum",
+   "km": 3.1
+  },
+  "ŞRJ/7438": {
+   "ad": "TOTAL PETROL - KAVLAK",
+   "eski": [
+    39.74902,
+    37.01637
+   ],
+   "yeni": [
+    39.5213,
+    36.8724
+   ],
+   "neden": "Full Elektrikli resmi haritasındaki konum",
+   "km": 28.2
+  },
+  "ŞRJ/7463": {
+   "ad": "ASTORŞARJ HASKÖY BORNOVA",
+   "eski": [
+    38.47098,
+    27.21769
+   ],
+   "yeni": [
+    38.50953,
+    27.31396
+   ],
+   "neden": "Astor Şarj resmi haritasındaki konum",
+   "km": 9.4
+  },
+  "ŞRJ/7580": {
+   "ad": "Asmalı Bahçe AC (1)",
+   "eski": [
+    41.0554,
+    28.4032
+   ],
+   "yeni": [
+    41.09833,
+    28.67556
+   ],
+   "neden": "EPDK kaydında derece-dakika-saniye ondalık sayı gibi yazılmış",
+   "km": 23.3
+  },
+  "ŞRJ/7643": {
+   "ad": "Asmalı Bahçe AC (5,6,7,8,9,10)",
+   "eski": [
+    41.0554,
+    28.4032
+   ],
+   "yeni": [
+    41.09833,
+    28.67556
+   ],
+   "neden": "EPDK kaydında derece-dakika-saniye ondalık sayı gibi yazılmış",
+   "km": 23.3
+  },
+  "ŞRJ/7656": {
+   "ad": "ASTORŞARJ BOLVADİN HEYBELİ TERMAL TESİSLERİ",
+   "eski": [
+    38.71259,
+    31.0484
+   ],
+   "yeni": [
+    38.64419,
+    30.83249
+   ],
+   "neden": "Astor Şarj resmi haritasındaki konum",
+   "km": 20.2
+  },
+  "ŞRJ/7902": {
+   "ad": "Asmalı Bahçe AC (2,3,4)",
+   "eski": [
+    41.0554,
+    28.4032
+   ],
+   "yeni": [
+    41.09833,
+    28.67556
+   ],
+   "neden": "EPDK kaydında derece-dakika-saniye ondalık sayı gibi yazılmış",
+   "km": 23.3
+  },
+  "ŞRJ/7909": {
+   "ad": "LEZZETÇİ ÇAMLIK",
+   "eski": [
+    39.93336,
+    32.85974
+   ],
+   "yeni": [
+    39.7239,
+    36.9129
+   ],
+   "neden": "Full Elektrikli resmi haritasındaki konum",
+   "km": 346.9
+  },
+  "ŞRJ/8046": {
+   "ad": "Helis Gold Plaza",
+   "eski": [
+    40.89446,
+    29.27748
+   ],
+   "yeni": [
+    40.89455,
+    29.22758
+   ],
+   "neden": "White Rose resmi haritasındaki konum",
+   "km": 4.2
   },
   "ŞRJ/8076": {
    "ad": "Shell Temelli",
@@ -819,11 +2291,89 @@
     38.64644
    ],
    "yeni": [
-    38.64644,
-    39.13245
+    38.6462,
+    39.13233
    ],
-   "neden": "EPDK kaydında enlem ve boylam yer değiştirmiş",
+   "neden": "RHG Enertürk resmi haritasındaki konum",
    "km": 68.5
+  },
+  "ŞRJ/8226": {
+   "ad": "Folkart Incity",
+   "eski": [
+    38.26466,
+    27.11091
+   ],
+   "yeni": [
+    38.44639,
+    27.18583
+   ],
+   "neden": "EPDK kaydında derece-dakika-saniye ondalık sayı gibi yazılmış",
+   "km": 21.2
+  },
+  "ŞRJ/8240": {
+   "ad": "IYAŞPARK AVM",
+   "eski": [
+    37.18118,
+    30.54498
+   ],
+   "yeni": [
+    37.7818,
+    30.5444
+   ],
+   "neden": "Full Elektrikli resmi haritasındaki konum",
+   "km": 66.8
+  },
+  "ŞRJ/8312": {
+   "ad": "Metropol İstanbul AVM P2 Otoparkı - Kırmızı Otopark G20",
+   "eski": [
+    40.99775,
+    29.13488
+   ],
+   "yeni": [
+    40.99417,
+    29.12233
+   ],
+   "neden": "ZES resmi haritasındaki konum",
+   "km": 1.1
+  },
+  "ŞRJ/8460": {
+   "ad": "SİVAS TED KOLEJİ",
+   "eski": [
+    40.49008,
+    29.3088
+   ],
+   "yeni": [
+    39.7734,
+    37.035
+   ],
+   "neden": "Full Elektrikli resmi haritasındaki konum",
+   "km": 661.4
+  },
+  "ŞRJ/8983": {
+   "ad": "ASTORŞARJ SİLİFKE BREAK MOLA YOL TESİSLERİ",
+   "eski": [
+    36.21569,
+    33.6222
+   ],
+   "yeni": [
+    36.1919,
+    33.61242
+   ],
+   "neden": "Astor Şarj resmi haritasındaki konum",
+   "km": 2.8
+  },
+  "ŞRJ/9025": {
+   "ad": "BİNGÖL İL ÖZEL İDARESİ",
+   "eski": [
+    38.89485,
+    40.50904
+   ],
+   "yeni": [
+    38.8842,
+    40.4951
+   ],
+   "neden": "Full Elektrikli resmi haritasındaki konum",
+   "km": 1.7
   },
   "ŞRJ/9174": {
    "ad": "Shell Çorum Sungurlu",
@@ -927,6 +2477,14 @@
    ],
    "neden": "Trugo resmi haritasında henüz hizmette değil (yakında)"
   },
+  "ŞRJ/12978": {
+   "ad": "AKTAŞ AKARYAKIT",
+   "eski": [
+    37.4338,
+    40.3294
+   ],
+   "neden": "Doğru yeri bulunamadı: EPDK'da konum Mazıdağı, adres Midyat"
+  },
   "ŞRJ/13195": {
    "ad": "DERYA MOBİLYA",
    "eski": [
@@ -950,6 +2508,30 @@
     28.66706
    ],
    "neden": "Trugo resmi haritasında henüz hizmette değil (yakında)"
+  },
+  "ŞRJ/16742": {
+   "ad": "DOVA OTELCİLİK TURİZM LTD. ŞTİ",
+   "eski": [
+    40.92456,
+    29.15485
+   ],
+   "neden": "Doğru yeri bulunamadı: EPDK'da konum Maltepe, adres Esenyurt"
+  },
+  "ŞRJ/16972": {
+   "ad": "SERDİBAN BLD.ZAMAN PARK",
+   "eski": [
+    40.68169,
+    30.44813
+   ],
+   "neden": "Doğru yeri bulunamadı: EPDK'da konum Erenler, adres Serdivan"
+  },
+  "ŞRJ/17496": {
+   "ad": "ONON KAFE PAŞAALANI",
+   "eski": [
+    39.66054,
+    27.07336
+   ],
+   "neden": "Doğru yeri bulunamadı: EPDK'da konum Edremit, adres Karesi"
   },
   "ŞRJ/17986": {
    "ad": "KARS KALE MOBİLYA",
@@ -999,6 +2581,22 @@
    ],
    "neden": "Trugo resmi haritasında henüz hizmette değil (yakında)"
   },
+  "ŞRJ/20756": {
+   "ad": "Dodurga Smart Tower Sitesi",
+   "eski": [
+    39.99437,
+    32.55725
+   ],
+   "neden": "Doğru yeri bulunamadı: EPDK'da konum Sincan, adres Çankaya"
+  },
+  "ŞRJ/21313": {
+   "ad": "DOVA RESİDANCE",
+   "eski": [
+    40.92456,
+    29.15485
+   ],
+   "neden": "Doğru yeri bulunamadı: EPDK'da konum Maltepe, adres Esenyurt"
+  },
   "ŞRJ/21672": {
    "ad": "ASTORŞARJ KARAMAN KAZIM KARABEKİR AKARYAKIT",
    "eski": [
@@ -1031,6 +2629,22 @@
    ],
    "neden": "EPDK konumu adresteki ilin (SAMSUN) 348 km dışında"
   },
+  "ŞRJ/23796": {
+   "ad": "CEMAL BOYACI PARKI ORTAKÖY",
+   "eski": [
+    40.88048,
+    35.21851
+   ],
+   "neden": "Doğru yeri bulunamadı: EPDK'da konum Amasya, adres Çorum Ortaköy"
+  },
+  "ŞRJ/2444": {
+   "ad": "VZX / İZELMAN AHMET ADNAN SAYGUN KATLI OTOPARKI",
+   "eski": [
+    38.47154,
+    27.07805
+   ],
+   "neden": "Doğru yeri bulunamadı: EPDK'da konum Karşıyaka, adres Konak"
+  },
   "ŞRJ/24720": {
    "ad": "Panorama Mermer",
    "eski": [
@@ -1046,6 +2660,14 @@
     28.3785
    ],
    "neden": "EPDK konumu adresteki ilin (İZMİR) 103 km dışında"
+  },
+  "ŞRJ/4274": {
+   "ad": "Ataşehir Flora Residence",
+   "eski": [
+    40.98863,
+    28.79839
+   ],
+   "neden": "Doğru yeri bulunamadı: EPDK'da konum Bakırköy, adres Ataşehir"
   },
   "ŞRJ/4325": {
    "ad": "KALE PAZARLAMA İSTİKBAL",
@@ -1103,30 +2725,6 @@
    ],
    "neden": "EPDK konumu adresteki ilin (İSTANBUL) 98 km dışında"
   },
-  "ŞRJ/7909": {
-   "ad": "LEZZETÇİ ÇAMLIK",
-   "eski": [
-    39.93336,
-    32.85974
-   ],
-   "neden": "EPDK konumu adresteki ilin (SİVAS) 261 km dışında"
-  },
-  "ŞRJ/8240": {
-   "ad": "IYAŞPARK AVM",
-   "eski": [
-    37.18118,
-    30.54498
-   ],
-   "neden": "EPDK konumu adresteki ilin (ISPARTA) 38 km dışında"
-  },
-  "ŞRJ/8460": {
-   "ad": "SİVAS TED KOLEJİ",
-   "eski": [
-    40.49008,
-    29.3088
-   ],
-   "neden": "EPDK konumu adresteki ilin (SİVAS) 569 km dışında"
-  },
   "ŞRJ/8990": {
    "ad": "DİVADİNLENMETESİSİ_AVANOS_ŞARJMATİK",
    "eski": [
@@ -1162,10 +2760,211 @@
    4,
    0,
    0
+  ],
+  [
+   "EK/ASTOR1",
+   "Foça Phokaia Beach Resort",
+   "Astor",
+   38.68814,
+   26.73887,
+   "Kaynak: Astor Şarj resmi haritası · İsmetpaşa, Mersinaki Cd. 196 Foça / İZMİR",
+   300,
+   0,
+   2,
+   0,
+   0
+  ],
+  [
+   "EK/ASTOR2",
+   "Gerede Kebap Bank",
+   "Astor",
+   40.79397,
+   32.21588,
+   "Kaynak: Astor Şarj resmi haritası · Yeni Mahalle Gerede / BOLU",
+   180,
+   0,
+   2,
+   0,
+   0
+  ],
+  [
+   "EK/ASTOR3",
+   "Kahramanmaraş Etiket Restoran",
+   "Astor",
+   38.02121,
+   36.48323,
+   "Kaynak: Astor Şarj resmi haritası · Yeni, Nevzat Pakdil Bulvarı Göksun / KAHRAMANMARAŞ",
+   60,
+   0,
+   2,
+   0,
+   0
+  ],
+  [
+   "EK/ASTOR4",
+   "Uzunköprü Gümüş Tarım",
+   "Astor",
+   41.15511,
+   26.66507,
+   "Kaynak: Astor Şarj resmi haritası · Cumhuriyet Cd. Uzunköprü / EDİRNE",
+   120,
+   0,
+   2,
+   0,
+   0
+  ],
+  [
+   "EK/ASTOR5",
+   "Eryaman Hosta",
+   "Astor",
+   39.9682,
+   32.62305,
+   "Kaynak: Astor Şarj resmi haritası · Yeşilova, Ayaş Ankara Yolu Blv. No:97 D:H Etimesgut / ANKARA",
+   295,
+   0,
+   4,
+   0,
+   0
+  ],
+  [
+   "EK/ASTOR6",
+   "Erzurum MNG AVM",
+   "Astor",
+   39.91157,
+   41.24998,
+   "Kaynak: Astor Şarj resmi haritası · Lalapaşa, Somunoğlu Cd. No83 Yakutiye / ERZURUM",
+   180,
+   0,
+   2,
+   0,
+   0
+  ],
+  [
+   "EK/ASTOR7",
+   "Sancaktepe Tryp By Wyndham Otel",
+   "Astor",
+   40.98431,
+   29.22691,
+   "Kaynak: Astor Şarj resmi haritası · Eyüp Sultan, Kızılay Cd. No:25 Sancaktepe / İSTANBUL",
+   120,
+   0,
+   2,
+   0,
+   0
+  ],
+  [
+   "EK/TORA1",
+   "Esen Petrol Hypco",
+   "Tora Teknik",
+   37.94811,
+   31.59358,
+   "Kaynak: Tora Şarj resmi haritası · Bahçelievler Mahallesi Mevlana Caddesi No:46/1 Hüyük / KONYA",
+   0,
+   7,
+   0,
+   1,
+   0
+  ],
+  [
+   "EK/TORA2",
+   "Troy Park AVM",
+   "Tora Teknik",
+   40.1278,
+   26.41158,
+   "Kaynak: Tora Şarj resmi haritası · Barbaros Mahallesi Troya Caddesi No:2 Merkez / ÇANAKKALE",
+   0,
+   22,
+   0,
+   2,
+   0
+  ],
+  [
+   "EK/TORA3",
+   "BEK Garage",
+   "Tora Teknik",
+   40.76458,
+   30.39533,
+   "Kaynak: Tora Şarj resmi haritası · Güllük Mahallesi Akşemsettin Caddesi No:2 Adapazarı / SAKARYA",
+   60,
+   22,
+   1,
+   1,
+   1
   ]
  ],
  "adres": {
+  "ŞRJ/10296": "Bor / NİĞDE",
+  "ŞRJ/10968": "Merkez / YOZGAT",
+  "ŞRJ/12393": "Kayapınar / DİYARBAKIR",
+  "ŞRJ/12406": "Bulancak / GİRESUN",
+  "ŞRJ/12774": "Altınova / YALOVA",
+  "ŞRJ/12832": "Merkez / IĞDIR",
+  "ŞRJ/13146": "İzmit / KOCAELİ",
+  "ŞRJ/13184": "Köse / GÜMÜŞHANE",
+  "ŞRJ/13234": "Eyüpsultan / İSTANBUL",
+  "ŞRJ/13523": "Seydikemer / MUĞLA",
+  "ŞRJ/13602": "Merkez / EDİRNE",
+  "ŞRJ/13935": "Gölbaşı / ANKARA",
+  "ŞRJ/13936": "Gölbaşı / ANKARA",
+  "ŞRJ/14325": "Tekkeköy / SAMSUN",
+  "ŞRJ/14827": "Tarsus / MERSİN",
+  "ŞRJ/15512": "Osmangazi / BURSA",
+  "ŞRJ/16149": "Eyüpsultan / İSTANBUL",
+  "ŞRJ/16491": "Ortahisar / TRABZON",
+  "ŞRJ/16631": "Kemalpaşa / ARTVİN",
+  "ŞRJ/16680": "Karapınar / KONYA",
+  "ŞRJ/16745": "Esenyurt / İSTANBUL",
+  "ŞRJ/16877": "Gülağaç / AKSARAY",
+  "ŞRJ/1696": "Akhisar / MANİSA",
+  "ŞRJ/16966": "Büyükçekmece / İSTANBUL",
+  "ŞRJ/1868": "Kocasinan / KAYSERİ",
+  "ŞRJ/18992": "Merkez / KIRKLARELİ",
+  "ŞRJ/19622": "Defne / HATAY",
+  "ŞRJ/19861": "Bala / ANKARA",
+  "ŞRJ/20019": "Mimar Sinan Mahallesi Halep Sokağı No:562/0 Merkez Oğuzeli / GAZİANTEP",
+  "ŞRJ/20192": "Osmangazi / BURSA",
+  "ŞRJ/20793": "Şiran / GÜMÜŞHANE",
+  "ŞRJ/20965": "Etimesgut / ANKARA",
+  "ŞRJ/21441": "İnegöl / BURSA",
+  "ŞRJ/21752": "Seydikemer / MUĞLA",
+  "ŞRJ/21753": "Köyceğiz / MUĞLA",
+  "ŞRJ/21808": "Imbros / ÇANAKKALE",
+  "ŞRJ/22197": "Menemen / İZMİR",
+  "ŞRJ/22198": "Menemen / İZMİR",
+  "ŞRJ/22625": "Pınarbaşı / KAYSERİ",
+  "ŞRJ/2273": "Sancaktepe / İSTANBUL",
+  "ŞRJ/23184": "Seydikemer / MUĞLA",
+  "ŞRJ/23479": "Çankaya / ANKARA",
   "ŞRJ/23629": "Küre / KASTAMONU",
-  "ŞRJ/24518": "Daday / KASTAMONU"
+  "ŞRJ/23851": "Sancaktepe / İSTANBUL",
+  "ŞRJ/23898": "Başiskele / KOCAELİ",
+  "ŞRJ/23923": "Keçiören / ANKARA",
+  "ŞRJ/23997": "Sultanbeyli / İSTANBUL",
+  "ŞRJ/24119": "Muratpaşa / ANTALYA",
+  "ŞRJ/24224": "Konyaaltı / ANTALYA",
+  "ŞRJ/24465": "Onikişubat / KAHRAMANMARAŞ",
+  "ŞRJ/24518": "Daday / KASTAMONU",
+  "ŞRJ/2454": "Karacabey / BURSA",
+  "ŞRJ/24643": "Güngören / İSTANBUL",
+  "ŞRJ/24644": "Büyükçekmece / İSTANBUL",
+  "ŞRJ/24646": "Çatalca / İSTANBUL",
+  "ŞRJ/24647": "Şile / İSTANBUL",
+  "ŞRJ/24738": "Osmangazi / BURSA",
+  "ŞRJ/2701": "Mucur / KIRŞEHİR",
+  "ŞRJ/3441": "Büyükçekmece / İSTANBUL",
+  "ŞRJ/4277": "Etimesgut / ANKARA",
+  "ŞRJ/575": "Kadıköy / İSTANBUL",
+  "ŞRJ/5777": "Altıeylül / BALIKESİR",
+  "ŞRJ/5795": "Seyhan / ADANA",
+  "ŞRJ/6144": "Bakırköy / İSTANBUL",
+  "ŞRJ/6184": "Atakum / SAMSUN",
+  "ŞRJ/6949": "Kahramankazan / ANKARA",
+  "ŞRJ/7399": "Milas / MUĞLA",
+  "ŞRJ/7553": "Osmangazi / BURSA",
+  "ŞRJ/7682": "Üsküdar / İSTANBUL",
+  "ŞRJ/8050": "Arsuz / HATAY",
+  "ŞRJ/8389": "Kepez / ANTALYA",
+  "ŞRJ/8832": "Kavak / SAMSUN",
+  "ŞRJ/9124": "Karesi / BALIKESİR"
  }
 }

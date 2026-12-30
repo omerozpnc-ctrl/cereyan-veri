@@ -12,11 +12,24 @@ görünüyor), bazı istasyonlar da işletmecinin kendi haritasında henüz hizm
  3. Konum adresteki ilin dışındaysa ve enlem/boylam yer değiştirince ile düşüyorsa takas edilir.
  4. Bunlarla çözülmeyen, ilinden 15 km'den uzak kayıt gizlenir (yanlış iğne göstermeyiz).
     kaynak/istasyon_elle.json "konum_dogru" listesi (elle bakılmış istisnalar) dokunulmaz.
+    Aynı dosyadaki "konum" elle doğrulanmış düzeltmedir, "gizle" elle gizlenen istasyondur.
  5. istasyon_elle.json "ekle": EPDK listesinde olmayan ama işletmecinin resmi haritasında çalışan
     istasyon. Haritadan kalkarsa ya da EPDK'ya girerse kendiliğinden düşer.
+ 6. Diğer ağlar (resmi_haritalar.py): istasyon adı işletmecinin resmi haritasında tek yerdeyse, EPDK
+    konumu oradan 1 km'den uzaksa ve resmi konum adresteki ilçedeyse resmi konum kullanılır.
+    Haritası o gün açılmayan ağın önceki düzeltmeleri korunur.
+ 7. Konumu resmi haritayla (ya da elle) doğrulanan ama EPDK adresi başka ilçeyi gösteren istasyonun
+    adresi, konumun bulunduğu ilçe olarak yazılır.
+ 8. Konum ilçe dışındaysa ve derece-dakika-saniye olarak okununca adresteki ilçeye düşüyorsa çevrilir.
+ 9. Adresteki ilçeden 5 km'den uzak olup doğrulanamayan kayıtlar "ELLE BAK" diye yazdırılır.
+Bir istasyonun resmi haritada bulunmaması tek başına gizleme nedeni değildir (yeni lisanslar geç ekleniyor).
 Her düzeltme EPDK'daki eski konumu taşır; EPDK kaydı değişirse eski düzeltme uygulanmaz.
 """
 import datetime, json, math, os, re, subprocess, sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.dont_write_bytecode = True
+import resmi_haritalar
 
 UP = str.maketrans("iı", "İI")
 TRUGO = "https://trugo.com.tr/individual/network"
@@ -77,6 +90,33 @@ def trugo_oku(h):
     return out
 
 
+BOS = set("ac dc kw sarj istasyonu istasyon sarji elektrikli arac lokasyon ve no hizli unitesi noktasi "
+          "astorsarj otojet toger onizsarj lumicle epsis zes wat ecojet esarj charging cv".split())
+
+
+def anahtar(ad):
+    """Ad -> (kelimeler, numara): 'PO Manisa OSB-2' -> ({po, manisa, osb}, '2')"""
+    t = [x for x in re.sub(r"\b\d+ ?(kw|kva)\b", "", sade(ad)).split() if x not in BOS]
+    return frozenset(x for x in t if not re.fullmatch(r"\d{1,2}", x)), " ".join(x for x in t if re.fullmatch(r"\d{1,2}", x))
+
+
+def resmi_yer(ad, dizin):
+    """Adı resmi haritada tek bir yerde bulunan istasyonun konumu, yoksa None."""
+    k, no = anahtar(ad)
+    es = dizin.get(k, []) if k else []
+    ayni = [x for n, x in es if n == no]
+    # Numarası tutan yoksa ve iki tarafta da numara varsa (Petrol 2 / Petrol 1) eşleşme sayılmaz.
+    es = ayni or [x for n, x in es if not n or not no]
+    return es[0] if es and max(km(es[0], x) for x in es) < .5 else None
+
+
+def dms(v):
+    """Ondalık sanılan derece-dakika-saniye: 41.0547 (41°05'47") -> 41.0964; olamıyorsa None."""
+    d, f = divmod(round(v * 10000), 10000)
+    dk, sn = divmod(f, 100)
+    return d + dk / 60 + sn / 3600 if dk < 60 and sn < 60 else None
+
+
 def main():
     depo = sys.argv[1]
     arg = lambda n: open(sys.argv[sys.argv.index(n)+1], encoding="utf-8").read() if n in sys.argv else None
@@ -84,10 +124,33 @@ def main():
     rows = json.load(open(kay("epdk_stations.json"), encoding="utf-8"))["rows"]
     iller = json.load(open(kay("iller.json"), encoding="utf-8"))["iller"]
     elle = json.load(open(kay("istasyon_elle.json"), encoding="utf-8"))
+    ilceler = json.load(open(kay("ilceler.json"), encoding="utf-8"))["ilceler"]
+    ilce_adi = {(i.split("/")[0], sade(i.split("/")[1])): i for i in ilceler}
+    onceki = json.load(open(kay("istasyon_duzeltme.json"), encoding="utf-8")) if os.path.exists(kay("istasyon_duzeltme.json")) else {}
     T = trugo_oku(arg("--trugo") or indir(TRUGO))
     O = [o for o in json.loads(arg("--otopriz") or indir(OTOPRIZ))["data"] if o.get("publish")]
     if len(T) < 1000 or len(O) < 800:
         sys.exit(f"HATA: resmi haritalar eksik (Trugo {len(T)}, Otopriz {len(O)}); eski düzeltme korunuyor")
+    H, okunamayan = resmi_haritalar.oku()
+    H["Trugo"] = [t for t in T if t["st"] == "1"]
+    dizin = {}
+    for ag, o in H.items():
+        d = dizin[ag] = {}
+        for x in o:
+            k, n = anahtar(x["ad"])
+            d.setdefault(k, []).append((n, x["k"]))
+
+    def ilce(adres, il):
+        m = re.search(r"(\S+(?: \S+)?)\s*/\s*[^/]+$", adres)
+        if not m or not il:
+            return None
+        for a in (sade(m[1]), sade(m[1].split()[-1])):
+            if (il, a) in ilce_adi or a == sade(il):
+                return ilce_adi.get((il, a)) or ilce_adi.get((il, "merkez"))
+
+    def ilce_uzak(i, k):
+        return il_uzak(ilceler, i, *k) if i else 0
+
     ti, oi = {}, {}
     for t in T:
         ti.setdefault(sade(t["ad"]), []).append(t)
@@ -99,7 +162,7 @@ def main():
         if r[2] == "Trugo":
             sayi[sade(r[1])] = sayi.get(sade(r[1]), 0) + 1
 
-    konum, gizle = {}, {}
+    konum, gizle, adresler, bak = {}, {}, {}, []
     dogru = elle.get("konum_dogru", {})
     for r in rows:
         no, ad, net, k, adres = r[0], r[1], r[2], (r[3], r[4]), r[5]
@@ -107,10 +170,21 @@ def main():
         il = m.group(1).strip().translate(UP).upper() if m else None
         il = il if il in iller else None
 
+        ic = ilce(adres, il)
+        uzak = ilce_uzak(ic, k)
+
         def yaz(yeni, neden):
             konum[no] = {"ad": ad, "eski": list(k), "yeni": [round(yeni[0], 5), round(yeni[1], 5)],
                          "neden": neden, "km": round(km(k, yeni), 1)}
 
+        e = elle.get("konum", {}).get(no)
+        if e and km(k, e["eski"]) < .1:
+            yaz(e["yeni"], e["neden"])
+            continue
+        e = elle.get("gizle", {}).get(no)
+        if e and km(k, e["eski"]) < .1:
+            gizle[no] = {"ad": ad, "eski": list(k), "neden": e["neden"]}
+            continue
         if net == "Trugo":
             es = ti.get(sade(ad), [])
             if es and all(t["st"] == "2" for t in es):
@@ -126,6 +200,32 @@ def main():
                     and (not il or il_uzak(iller, il, *es[0][0]) < 5):
                 yaz(es[0][0], "Otopriz resmi haritasındaki konum")
                 continue
+        if net in dizin and no not in dogru:
+            y = resmi_yer(ad, dizin[net])
+            if y and km(k, y) > 1 and min(km(k, x["k"]) for x in H[net]) > .25 \
+                    and (ilce_uzak(ic, y) < 2 if ic else il and il_uzak(iller, il, *y) < 2):
+                yaz(y, f"{net} resmi haritasındaki konum")
+                continue
+        elif net in resmi_haritalar.KAYNAK and no in onceki.get("konum", {}) and "resmi harita" in onceki["konum"][no]["neden"] \
+                and km(k, onceki["konum"][no]["eski"]) < .1:
+            konum[no] = onceki["konum"][no]
+            continue
+        if uzak > 5:
+            y = resmi_yer(ad, dizin[net]) if net in dizin else None
+            if no in dogru or (y and km(k, y) < .5):
+                for i in ilceler:
+                    if icinde(ilceler[i], *k):
+                        adresler[no] = i.split("/")[1] + " / " + i.split("/")[0]
+                        break
+                continue
+            if net in resmi_haritalar.KAYNAK and net not in H and no in onceki.get("adres", {}):
+                adresler[no] = onceki["adres"][no]
+                continue
+            y = (dms(k[0]), dms(k[1]))
+            if ic and None not in y and ilce_uzak(ic, y) < .5:
+                yaz(y, "EPDK kaydında derece-dakika-saniye ondalık sayı gibi yazılmış")
+                continue
+            bak.append(f"{no} {net} {ad} | {adres[-45:]} | {uzak:.0f} km")
         if not il or no in dogru:
             continue
         d = il_uzak(iller, il, *k)
@@ -140,6 +240,18 @@ def main():
 
     ekle, dusen = [], []
     for e in elle.get("ekle", []):
+        if "satir" in e:  # haritası buradan da okunmayan ağlar için elle hazırlanmış satır
+            r0 = e["satir"]
+            if any(r[2] == r0[2] and km((r[3], r[4]), (r0[3], r0[4])) < .25 for r in rows):
+                dusen.append(e["no"] + " (EPDK'ya girmiş)")
+                continue
+            if r0[2] in H and not resmi_yer(r0[1], dizin[r0[2]]):
+                dusen.append(e["no"] + " (resmi haritada yok)")
+                continue
+            if r0[2] not in H and (datetime.date.today() - datetime.date.fromisoformat(e["kontrol"])).days > 30:
+                bak.append(f"{e['no']} {r0[2]} {r0[1]} | resmi haritada hâlâ var mı, 'kontrol' tarihini yenile |")
+            ekle.append(r0)
+            continue
         es = [x for x in oi.get(govde(e["ad"]), []) if any(v["status"] not in ("UNKNOWN", "REMOVED") for v in x[1]["evses"])]
         epdk = any(r[2] == e["net"] and km((r[3], r[4]), es[0][0]) < .25 for r in rows) if es else False
         if not es or epdk:
@@ -157,12 +269,17 @@ def main():
                      round(dc), round(ac), ccs, t2, 0])
 
     cikti = {"_aciklama": "scripts/istasyon_denetle.py üretir; yayinla.py uygular. Elle değiştirme, istisnaları istasyon_elle.json'a yaz.",
-             "tarih": datetime.date.today().isoformat(), "kaynaklar": [TRUGO, OTOPRIZ],
-             "konum": konum, "gizle": gizle, "ekle": ekle, "adres": elle.get("adres", {})}
+             "tarih": datetime.date.today().isoformat(), "kaynaklar": [TRUGO, OTOPRIZ] + [v[0] for v in resmi_haritalar.KAYNAK.values()],
+             "konum": konum, "gizle": gizle, "ekle": ekle, "adres": {**adresler, **elle.get("adres", {})}}
     tmp = kay("istasyon_duzeltme.json.tmp")
     json.dump(cikti, open(tmp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     os.replace(tmp, kay("istasyon_duzeltme.json"))
-    print(f"konum {len(konum)}, gizle {len(gizle)}, ekle {len(ekle)}; düşen ek: {', '.join(dusen) or 'yok'}")
+    print(f"konum {len(konum)}, gizle {len(gizle)}, ekle {len(ekle)}; adres {len(cikti['adres'])}; düşen ek: {', '.join(dusen) or 'yok'}")
+    print("okunamayan harita:", ", ".join(okunamayan) or "yok")
+    for b in bak:
+        if b.split()[0] not in gizle and b.split()[0] not in konum:
+            print("ELLE BAK", b)
 
 
-main()
+if __name__ == "__main__":
+    main()

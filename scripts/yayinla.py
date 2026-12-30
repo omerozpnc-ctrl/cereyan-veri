@@ -97,7 +97,7 @@ def duzelt(depo, veri):
     ekle = {r[0]: r for r in d["ekle"]}
     rows, nk, ng = [], 0, 0
     for r in veri["stations"]["rows"]:
-        if r[0] in ekle or r[0].startswith("OTO/"):
+        if r[0] in ekle or r[0].startswith(("OTO/", "EK/")):
             continue
         g, k = d["gizle"].get(r[0]), d["konum"].get(r[0])
         if g and ayni(r, g["eski"]):
