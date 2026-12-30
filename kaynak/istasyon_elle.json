@@ -1,0 +1,25 @@
+{
+ "_aciklama": "İstasyon denetiminde elle doğrulanan istisnalar.",
+ "konum_dogru": {
+  "ŞRJ/23629": "Küre Petrol Ofisi: konum Kastamonu/Küre, istasyon adıyla uyumlu; EPDK'daki Diyarbakır adresi hatalı",
+  "ŞRJ/24518": "Daday Sunpet: konum Kastamonu/Daday, istasyon adıyla uyumlu; EPDK'daki Diyarbakır adresi hatalı"
+ },
+ "ekle": [
+  {
+   "no": "OTO/1052000301",
+   "ad": "Akademikent Sitesi, Altınordu - DC",
+   "net": "Dicle Kök",
+   "adres": "Kaynak: Otopriz resmi haritası · Cumhuriyet Mahallesi 1442. Sokak Altınordu / ORDU"
+  },
+  {
+   "no": "OTO/ATLASFOOD",
+   "ad": "Atlas Food, Elazığ Merkez - DC",
+   "net": "Dicle Kök",
+   "adres": "Kaynak: Otopriz resmi haritası · Sürsürü Mahallesi Şht. Ast. Mustafa Uygur Bulvarı Merkez / ELAZIĞ"
+  }
+ ],
+ "adres": {
+  "ŞRJ/23629": "Küre / KASTAMONU",
+  "ŞRJ/24518": "Daday / KASTAMONU"
+ }
+}

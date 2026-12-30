@@ -1,0 +1,1171 @@
+{
+ "_aciklama": "scripts/istasyon_denetle.py üretir; yayinla.py uygular. Elle değiştirme, istisnaları istasyon_elle.json'a yaz.",
+ "tarih": "2026-12-30",
+ "kaynaklar": [
+  "https://trugo.com.tr/individual/network",
+  "https://otopriz.mapcontentpartners.service.electroop.io/2.2/locations"
+ ],
+ "konum": {
+  "ŞRJ/10003": {
+   "ad": "Shell Bartın Gecen",
+   "eski": [
+    41.6376,
+    32.33381
+   ],
+   "yeni": [
+    41.59613,
+    32.3227
+   ],
+   "neden": "Trugo resmi haritasındaki konum",
+   "km": 4.7
+  },
+  "ŞRJ/10004": {
+   "ad": "Kocalar Çeltikçi Dinlenme Tesisi Ankara Yönü",
+   "eski": [
+    40.46652,
+    32.36189
+   ],
+   "yeni": [
+    40.24112,
+    32.50171
+   ],
+   "neden": "Trugo resmi haritasındaki konum",
+   "km": 27.7
+  },
+  "ŞRJ/10701": {
+   "ad": "Shell Bucak",
+   "eski": [
+    37.4579,
+    30.5659
+   ],
+   "yeni": [
+    37.43053,
+    30.5531
+   ],
+   "neden": "Trugo resmi haritasındaki konum",
+   "km": 3.2
+  },
+  "ŞRJ/10730": {
+   "ad": "Hampton By Hilton Çerkezköy",
+   "eski": [
+    41.289,
+    27.9909
+   ],
+   "yeni": [
+    41.26877,
+    28.02277
+   ],
+   "neden": "Trugo resmi haritasındaki konum",
+   "km": 3.5
+  },
+  "ŞRJ/11970": {
+   "ad": "Adana Ticaret Borsası",
+   "eski": [
+    36.97535,
+    35.41717
+   ],
+   "yeni": [
+    36.97997,
+    35.44689
+   ],
+   "neden": "Trugo resmi haritasındaki konum",
+   "km": 2.7
+  },
+  "ŞRJ/13130": {
+   "ad": "Seyhanlar Çamlıca Gross 16, Nilüfer - DC",
+   "eski": [
+    40.24284,
+    28.93673
+   ],
+   "yeni": [
+    40.19806,
+    28.96875
+   ],
+   "neden": "Otopriz resmi haritasındaki konum",
+   "km": 5.7
+  },
+  "ŞRJ/14676": {
+   "ad": "Besni Belediyesi",
+   "eski": [
+    37.69333,
+    37.86118
+   ],
+   "yeni": [
+    37.68509,
+    37.8258
+   ],
+   "neden": "Trugo resmi haritasındaki konum",
+   "km": 3.2
+  },
+  "ŞRJ/14702": {
+   "ad": "Shell Şereflikoçhisar Çıkışı",
+   "eski": [
+    39.93336,
+    32.85974
+   ],
+   "yeni": [
+    38.91729,
+    33.56128
+   ],
+   "neden": "Trugo resmi haritasındaki konum",
+   "km": 128.0
+  },
+  "ŞRJ/14894": {
+   "ad": "Shell Başpınar",
+   "eski": [
+    37.1631,
+    37.2597
+   ],
+   "yeni": [
+    37.13783,
+    37.30211
+   ],
+   "neden": "Trugo resmi haritasındaki konum",
+   "km": 4.7
+  },
+  "ŞRJ/16396": {
+   "ad": "Kartal Dr. Lütfi Kırdar Şehir Hastanesi",
+   "eski": [
+    39.91258,
+    32.77806
+   ],
+   "yeni": [
+    40.91385,
+    29.17413
+   ],
+   "neden": "Trugo resmi haritasındaki konum",
+   "km": 324.8
+  },
+  "ŞRJ/17081": {
+   "ad": "Atatürk Üniversitesi Havuz",
+   "eski": [
+    39.90096,
+    41.25685
+   ],
+   "yeni": [
+    39.91398,
+    41.22727
+   ],
+   "neden": "Trugo resmi haritasındaki konum",
+   "km": 2.9
+  },
+  "ŞRJ/17172": {
+   "ad": "27 Haziran Öğretmenler Otoparkı",
+   "eski": [
+    39.76816,
+    36.99489
+   ],
+   "yeni": [
+    39.75408,
+    37.01128
+   ],
+   "neden": "Trugo resmi haritasındaki konum",
+   "km": 2.1
+  },
+  "ŞRJ/17290": {
+   "ad": "İğneada Resort Otel",
+   "eski": [
+    41.5235,
+    27.5911
+   ],
+   "yeni": [
+    41.87663,
+    27.9872
+   ],
+   "neden": "Trugo resmi haritasındaki konum",
+   "km": 51.2
+  },
+  "ŞRJ/17774": {
+   "ad": "Narven Sağlık Termal, Merkez - AC 4, AC 5, AC 6",
+   "eski": [
+    40.69458,
+    31.67154
+   ],
+   "yeni": [
+    40.69144,
+    31.67069
+   ],
+   "neden": "Otopriz resmi haritasındaki konum",
+   "km": 0.4
+  },
+  "ŞRJ/18092": {
+   "ad": "Narven Sağlık Termal, Merkez - AC 7, AC 8, AC 9",
+   "eski": [
+    40.69458,
+    31.67154
+   ],
+   "yeni": [
+    40.69144,
+    31.67069
+   ],
+   "neden": "Otopriz resmi haritasındaki konum",
+   "km": 0.4
+  },
+  "ŞRJ/19311": {
+   "ad": "Marka AVM Kapalı Otopark",
+   "eski": [
+    40.22184,
+    28.99437
+   ],
+   "yeni": [
+    40.20799,
+    28.99695
+   ],
+   "neden": "Trugo resmi haritasındaki konum",
+   "km": 1.6
+  },
+  "ŞRJ/19327": {
+   "ad": "Atlaspark Sultanbeyli AVM",
+   "eski": [
+    40.96713,
+    29.26739
+   ],
+   "yeni": [
+    40.97024,
+    29.25594
+   ],
+   "neden": "Trugo resmi haritasındaki konum",
+   "km": 1.0
+  },
+  "ŞRJ/19543": {
+   "ad": "O107 Oksijen Bursa Batı İstanbul Yönü",
+   "eski": [
+    40.67217,
+    35.83022
+   ],
+   "yeni": [
+    40.23231,
+    28.78149
+   ],
+   "neden": "Trugo resmi haritasındaki konum",
+   "km": 598.3
+  },
+  "ŞRJ/19697": {
+   "ad": "Petrolcity AVM",
+   "eski": [
+    37.9199,
+    40.1369
+   ],
+   "yeni": [
+    37.9202,
+    41.1357
+   ],
+   "neden": "Trugo resmi haritasındaki konum",
+   "km": 87.6
+  },
+  "ŞRJ/19885": {
+   "ad": "Akdeniz Elmalı Akaryakıt İstasyonu",
+   "eski": [
+    36.3624,
+    29.4526
+   ],
+   "yeni": [
+    36.60697,
+    29.75771
+   ],
+   "neden": "Trugo resmi haritasındaki konum",
+   "km": 38.5
+  },
+  "ŞRJ/20065": {
+   "ad": "Nuh Öztürk Akaryakıt İstasyonu",
+   "eski": [
+    39.42877,
+    32.89122
+   ],
+   "yeni": [
+    39.42933,
+    32.8697
+   ],
+   "neden": "Trugo resmi haritasındaki konum",
+   "km": 1.8
+  },
+  "ŞRJ/20235": {
+   "ad": "Kahramanmaraş Ticaret ve Sanayi Odası",
+   "eski": [
+    36.9378,
+    37.5626
+   ],
+   "yeni": [
+    37.5626,
+    36.93796
+   ],
+   "neden": "Trugo resmi haritasındaki konum",
+   "km": 88.8
+  },
+  "ŞRJ/20830": {
+   "ad": "JET10 Oto Yıkama",
+   "eski": [
+    36.8354,
+    37.5923
+   ],
+   "yeni": [
+    37.59231,
+    36.83549
+   ],
+   "neden": "Trugo resmi haritasındaki konum",
+   "km": 107.6
+  },
+  "ŞRJ/20838": {
+   "ad": "Karbey Dinlenme Tesisi Güney",
+   "eski": [
+    41.12262,
+    28.24391
+   ],
+   "yeni": [
+    41.12195,
+    28.22899
+   ],
+   "neden": "Trugo resmi haritasındaki konum",
+   "km": 1.3
+  },
+  "ŞRJ/21387": {
+   "ad": "Niğde Ömer Halisdemir Üniversitesi Teknopark",
+   "eski": [
+    37.94112,
+    34.625
+   ],
+   "yeni": [
+    37.93694,
+    34.613
+   ],
+   "neden": "Trugo resmi haritasındaki konum",
+   "km": 1.2
+  },
+  "ŞRJ/21447": {
+   "ad": "Kubilay Hyundai Oto",
+   "eski": [
+    38.3169,
+    39.1002
+   ],
+   "yeni": [
+    38.61695,
+    39.10028
+   ],
+   "neden": "Trugo resmi haritasındaki konum",
+   "km": 33.4
+  },
+  "ŞRJ/21609": {
+   "ad": "TOGER - HAZRETİ ÜZEYR PEYGAMBER TÜRBESİ",
+   "eski": [
+    38.8131,
+    37.9258
+   ],
+   "yeni": [
+    37.9258,
+    38.8131
+   ],
+   "neden": "EPDK kaydında enlem ve boylam yer değiştirmiş",
+   "km": 125.4
+  },
+  "ŞRJ/21666": {
+   "ad": "HG Hospital",
+   "eski": [
+    36.8187,
+    37.5991
+   ],
+   "yeni": [
+    37.5991,
+    36.8187
+   ],
+   "neden": "EPDK kaydında enlem ve boylam yer değiştirmiş",
+   "km": 110.9
+  },
+  "ŞRJ/22140": {
+   "ad": "Köfteci Yusuf Çay",
+   "eski": [
+    40.77389,
+    29.58531
+   ],
+   "yeni": [
+    38.59716,
+    30.99323
+   ],
+   "neden": "Trugo resmi haritasındaki konum",
+   "km": 270.4
+  },
+  "ŞRJ/23198": {
+   "ad": "AZD Konutları",
+   "eski": [
+    40.16316,
+    37.95156
+   ],
+   "yeni": [
+    37.95156,
+    40.16316
+   ],
+   "neden": "EPDK kaydında enlem ve boylam yer değiştirmiş",
+   "km": 311.3
+  },
+  "ŞRJ/23199": {
+   "ad": "Çeysa Park",
+   "eski": [
+    40.14321,
+    37.96297
+   ],
+   "yeni": [
+    37.96297,
+    40.14321
+   ],
+   "neden": "EPDK kaydında enlem ve boylam yer değiştirmiş",
+   "km": 306.9
+  },
+  "ŞRJ/23200": {
+   "ad": "Ed-Yıl Paris Villaları",
+   "eski": [
+    40.26957,
+    37.9674
+   ],
+   "yeni": [
+    37.9674,
+    40.26957
+   ],
+   "neden": "EPDK kaydında enlem ve boylam yer değiştirmiş",
+   "km": 324.0
+  },
+  "ŞRJ/23205": {
+   "ad": "Ronay Park",
+   "eski": [
+    40.16694,
+    37.94574
+   ],
+   "yeni": [
+    37.94574,
+    40.16694
+   ],
+   "neden": "EPDK kaydında enlem ve boylam yer değiştirmiş",
+   "km": 312.7
+  },
+  "ŞRJ/23214": {
+   "ad": "İpek Şehir Konutları",
+   "eski": [
+    40.16251,
+    37.95166
+   ],
+   "yeni": [
+    37.95166,
+    40.16251
+   ],
+   "neden": "EPDK kaydında enlem ve boylam yer değiştirmiş",
+   "km": 311.2
+  },
+  "ŞRJ/23222": {
+   "ad": "ODTÜ Teknokent Silikon",
+   "eski": [
+    39.8626,
+    32.76558
+   ],
+   "yeni": [
+    39.89952,
+    32.77336
+   ],
+   "neden": "Trugo resmi haritasındaki konum",
+   "km": 4.2
+  },
+  "ŞRJ/23223": {
+   "ad": "ODTÜ Teknokent Milsoft",
+   "eski": [
+    39.8626,
+    32.76558
+   ],
+   "yeni": [
+    39.89671,
+    32.7743
+   ],
+   "neden": "Trugo resmi haritasındaki konum",
+   "km": 3.9
+  },
+  "ŞRJ/23224": {
+   "ad": "ODTÜ Teknokent Galyum",
+   "eski": [
+    39.8626,
+    32.76558
+   ],
+   "yeni": [
+    39.89816,
+    32.77428
+   ],
+   "neden": "Trugo resmi haritasındaki konum",
+   "km": 4.0
+  },
+  "ŞRJ/23517": {
+   "ad": "Şanlıurfa Arkeoloji Müzesi",
+   "eski": [
+    38.78131,
+    37.15298
+   ],
+   "yeni": [
+    37.15298,
+    38.7813
+   ],
+   "neden": "Trugo resmi haritasındaki konum",
+   "km": 230.6
+  },
+  "ŞRJ/23518": {
+   "ad": "Ceylan Karavil Park AVM Kapalı Otopark",
+   "eski": [
+    40.17051,
+    37.92876
+   ],
+   "yeni": [
+    37.92867,
+    40.16993
+   ],
+   "neden": "Trugo resmi haritasındaki konum",
+   "km": 315.6
+  },
+  "ŞRJ/23673": {
+   "ad": "Özsad Akaryakıt İstasyonu",
+   "eski": [
+    36.14187,
+    29.50405
+   ],
+   "yeni": [
+    36.23852,
+    29.99458
+   ],
+   "neden": "Trugo resmi haritasındaki konum",
+   "km": 45.3
+  },
+  "ŞRJ/23675": {
+   "ad": "Shell Eskiyol Mahallesi Nusaybin",
+   "eski": [
+    41.11721,
+    37.10243
+   ],
+   "yeni": [
+    37.10243,
+    41.11721
+   ],
+   "neden": "EPDK kaydında enlem ve boylam yer değiştirmiş",
+   "km": 564.9
+  },
+  "ŞRJ/23889": {
+   "ad": "KARAKÖPRÜ BELEDİYESİ",
+   "eski": [
+    38.79877,
+    37.21299
+   ],
+   "yeni": [
+    37.21299,
+    38.79877
+   ],
+   "neden": "EPDK kaydında enlem ve boylam yer değiştirmiş",
+   "km": 224.5
+  },
+  "ŞRJ/24074": {
+   "ad": "Naz Konutları",
+   "eski": [
+    36.8775,
+    37.5886
+   ],
+   "yeni": [
+    37.5886,
+    36.8775
+   ],
+   "neden": "Trugo resmi haritasındaki konum",
+   "km": 101.1
+  },
+  "ŞRJ/24176": {
+   "ad": "Göbeklitepe Ören Yeri",
+   "eski": [
+    38.93698,
+    37.20414
+   ],
+   "yeni": [
+    37.20411,
+    38.93709
+   ],
+   "neden": "Trugo resmi haritasındaki konum",
+   "km": 245.2
+  },
+  "ŞRJ/24187": {
+   "ad": "Naz Konutları",
+   "eski": [
+    36.87767,
+    37.58866
+   ],
+   "yeni": [
+    37.58866,
+    36.87767
+   ],
+   "neden": "EPDK kaydında enlem ve boylam yer değiştirmiş",
+   "km": 101.1
+  },
+  "ŞRJ/24308": {
+   "ad": "KMBB Enerji Çınaraltı",
+   "eski": [
+    37.3559,
+    36.563
+   ],
+   "yeni": [
+    37.59993,
+    36.93418
+   ],
+   "neden": "Trugo resmi haritasındaki konum",
+   "km": 42.5
+  },
+  "ŞRJ/24309": {
+   "ad": "Petrol Ofisi Tavşantepe",
+   "eski": [
+    40.89882,
+    29.22188
+   ],
+   "yeni": [
+    40.88096,
+    29.24966
+   ],
+   "neden": "Trugo resmi haritasındaki konum",
+   "km": 3.1
+  },
+  "ŞRJ/24320": {
+   "ad": "City Park AVM",
+   "eski": [
+    39.7845,
+    30.5868
+   ],
+   "yeni": [
+    39.75458,
+    30.5869
+   ],
+   "neden": "Trugo resmi haritasındaki konum",
+   "km": 3.3
+  },
+  "ŞRJ/24392": {
+   "ad": "LC Waikiki Tekerek",
+   "eski": [
+    36.8712,
+    37.5826
+   ],
+   "yeni": [
+    37.58267,
+    36.87129
+   ],
+   "neden": "Trugo resmi haritasındaki konum",
+   "km": 101.1
+  },
+  "ŞRJ/24549": {
+   "ad": "Shell Kayseri OSB",
+   "eski": [
+    38.73033,
+    35.48075
+   ],
+   "yeni": [
+    38.75168,
+    35.33397
+   ],
+   "neden": "Trugo resmi haritasındaki konum",
+   "km": 12.9
+  },
+  "ŞRJ/24603": {
+   "ad": "Zeplin Mepa Bmw",
+   "eski": [
+    40.11339,
+    37.91301
+   ],
+   "yeni": [
+    37.91301,
+    40.11339
+   ],
+   "neden": "EPDK kaydında enlem ve boylam yer değiştirmiş",
+   "km": 309.8
+  },
+  "ŞRJ/24619": {
+   "ad": "İzbel Cafe&Restaurant",
+   "eski": [
+    40.43727,
+    40.43727
+   ],
+   "yeni": [
+    40.43712,
+    29.71669
+   ],
+   "neden": "Trugo resmi haritasındaki konum",
+   "km": 906.8
+  },
+  "ŞRJ/24731": {
+   "ad": "Koop Market Oğlaklı Toki",
+   "eski": [
+    40.0181,
+    37.8712
+   ],
+   "yeni": [
+    37.87125,
+    40.01183
+   ],
+   "neden": "Trugo resmi haritasındaki konum",
+   "km": 302.1
+  },
+  "ŞRJ/24740": {
+   "ad": "ASPLUS PARK VİEV SİTESİ",
+   "eski": [
+    40.14108,
+    37.93724
+   ],
+   "yeni": [
+    37.93724,
+    40.14108
+   ],
+   "neden": "EPDK kaydında enlem ve boylam yer değiştirmiş",
+   "km": 310.3
+  },
+  "ŞRJ/24741": {
+   "ad": "ASPLUS SİPAN ZİLAN SİENA SİTESİ",
+   "eski": [
+    40.15334,
+    37.976
+   ],
+   "yeni": [
+    37.976,
+    40.15334
+   ],
+   "neden": "EPDK kaydında enlem ve boylam yer değiştirmiş",
+   "km": 306.5
+  },
+  "ŞRJ/24743": {
+   "ad": "CW Plus Diyarbakır",
+   "eski": [
+    40.15533,
+    37.93859
+   ],
+   "yeni": [
+    37.93859,
+    40.15533
+   ],
+   "neden": "EPDK kaydında enlem ve boylam yer değiştirmiş",
+   "km": 312.1
+  },
+  "ŞRJ/4465": {
+   "ad": "Kocalar Kazan Opet Akaryakıt İstasyonu",
+   "eski": [
+    40.05709,
+    32.62231
+   ],
+   "yeni": [
+    40.1984,
+    32.68925
+   ],
+   "neden": "Trugo resmi haritasındaki konum",
+   "km": 16.7
+  },
+  "ŞRJ/5784": {
+   "ad": "İnönü Caddesi",
+   "eski": [
+    38.29419,
+    38.34863
+   ],
+   "yeni": [
+    38.34863,
+    38.29419
+   ],
+   "neden": "Trugo resmi haritasındaki konum",
+   "km": 7.7
+  },
+  "ŞRJ/5802": {
+   "ad": "Zübeyde Hanım Caddesi",
+   "eski": [
+    38.62689,
+    34.72142
+   ],
+   "yeni": [
+    38.6682,
+    34.73904
+   ],
+   "neden": "Trugo resmi haritasındaki konum",
+   "km": 4.8
+  },
+  "ŞRJ/5850": {
+   "ad": "Togg Deneyim Merkezi Malatya",
+   "eski": [
+    38.1854,
+    38.3605
+   ],
+   "yeni": [
+    38.3619,
+    38.1842
+   ],
+   "neden": "Trugo resmi haritasındaki konum",
+   "km": 24.9
+  },
+  "ŞRJ/7403": {
+   "ad": "GÜLEÇ OTOMOTİV",
+   "eski": [
+    39.2552,
+    38.6141
+   ],
+   "yeni": [
+    38.6141,
+    39.2552
+   ],
+   "neden": "EPDK kaydında enlem ve boylam yer değiştirmiş",
+   "km": 90.3
+  },
+  "ŞRJ/8076": {
+   "ad": "Shell Temelli",
+   "eski": [
+    39.72142,
+    32.337
+   ],
+   "yeni": [
+    39.73099,
+    32.37603
+   ],
+   "neden": "Trugo resmi haritasındaki konum",
+   "km": 3.5
+  },
+  "ŞRJ/8162": {
+   "ad": "UYGURLAR ELAZIĞ",
+   "eski": [
+    39.13245,
+    38.64644
+   ],
+   "yeni": [
+    38.64644,
+    39.13245
+   ],
+   "neden": "EPDK kaydında enlem ve boylam yer değiştirmiş",
+   "km": 68.5
+  },
+  "ŞRJ/9174": {
+   "ad": "Shell Çorum Sungurlu",
+   "eski": [
+    40.2591,
+    34.6218
+   ],
+   "yeni": [
+    40.15589,
+    34.34202
+   ],
+   "neden": "Trugo resmi haritasındaki konum",
+   "km": 26.4
+  },
+  "ŞRJ/9175": {
+   "ad": "Trabzon Yeni Otogar",
+   "eski": [
+    40.99061,
+    27.81032
+   ],
+   "yeni": [
+    40.99061,
+    39.74949
+   ],
+   "neden": "Trugo resmi haritasındaki konum",
+   "km": 1001.3
+  },
+  "ŞRJ/9351": {
+   "ad": "Bıyıkoğlu Park",
+   "eski": [
+    40.56437,
+    34.94623
+   ],
+   "yeni": [
+    40.54435,
+    34.9273
+   ],
+   "neden": "Trugo resmi haritasındaki konum",
+   "km": 2.7
+  },
+  "ŞRJ/9644": {
+   "ad": "Hacılar Meydanı",
+   "eski": [
+    40.6532,
+    35.83329
+   ],
+   "yeni": [
+    40.64627,
+    35.8063
+   ],
+   "neden": "Trugo resmi haritasındaki konum",
+   "km": 2.4
+  }
+ },
+ "gizle": {
+  "ŞRJ/10925": {
+   "ad": "Shell Kırıkkale Yahşihan",
+   "eski": [
+    39.86342,
+    33.46951
+   ],
+   "neden": "Trugo resmi haritasında henüz hizmette değil (yakında)"
+  },
+  "ŞRJ/10984": {
+   "ad": "KANYON AVM",
+   "eski": [
+    41.0778,
+    29.01075
+   ],
+   "neden": "Trugo resmi haritasında henüz hizmette değil (yakında)"
+  },
+  "ŞRJ/11161": {
+   "ad": "Aydemirler Akaryakıt İstasyonu",
+   "eski": [
+    41.10334,
+    42.68363
+   ],
+   "neden": "Trugo resmi haritasında henüz hizmette değil (yakında)"
+  },
+  "ŞRJ/11478": {
+   "ad": "OLİVİUM AVM",
+   "eski": [
+    40.99542,
+    28.90977
+   ],
+   "neden": "Trugo resmi haritasında henüz hizmette değil (yakında)"
+  },
+  "ŞRJ/11952": {
+   "ad": "NİL SINAİ",
+   "eski": [
+    40.7349,
+    29.97368
+   ],
+   "neden": "EPDK konumu adresteki ilin (İSTANBUL) 33 km dışında"
+  },
+  "ŞRJ/12559": {
+   "ad": "SÜHA MOBİLYA - İSTİKBAL",
+   "eski": [
+    36.61283,
+    34.32104
+   ],
+   "neden": "Trugo resmi haritasında henüz hizmette değil (yakında)"
+  },
+  "ŞRJ/13195": {
+   "ad": "DERYA MOBİLYA",
+   "eski": [
+    40.97558,
+    37.93195
+   ],
+   "neden": "Trugo resmi haritasında henüz hizmette değil (yakında)"
+  },
+  "ŞRJ/14627": {
+   "ad": "Ramada By Wyndham Erzurum",
+   "eski": [
+    39.88538,
+    41.23751
+   ],
+   "neden": "Trugo resmi haritasında henüz hizmette değil (yakında)"
+  },
+  "ŞRJ/15946": {
+   "ad": "Vadi Çarşı",
+   "eski": [
+    41.08465,
+    28.66706
+   ],
+   "neden": "Trugo resmi haritasında henüz hizmette değil (yakında)"
+  },
+  "ŞRJ/17986": {
+   "ad": "KARS KALE MOBİLYA",
+   "eski": [
+    40.5759,
+    43.1041
+   ],
+   "neden": "Trugo resmi haritasında henüz hizmette değil (yakında)"
+  },
+  "ŞRJ/1818": {
+   "ad": "KAYI MOBİLYA",
+   "eski": [
+    40.2327,
+    29.0623
+   ],
+   "neden": "Trugo resmi haritasında henüz hizmette değil (yakında)"
+  },
+  "ŞRJ/1831": {
+   "ad": "OPTIMALL KAYSERİ",
+   "eski": [
+    38.7398,
+    35.54011
+   ],
+   "neden": "Trugo resmi haritasında henüz hizmette değil (yakında)"
+  },
+  "ŞRJ/1832": {
+   "ad": "RHG ENERTÜRK STADYUM",
+   "eski": [
+    38.73514,
+    35.42381
+   ],
+   "neden": "Trugo resmi haritasında henüz hizmette değil (yakında)"
+  },
+  "ŞRJ/1871": {
+   "ad": "SKYLAND İSTANBUL",
+   "eski": [
+    41.103,
+    28.98585
+   ],
+   "neden": "Trugo resmi haritasında henüz hizmette değil (yakında)"
+  },
+  "ŞRJ/20443": {
+   "ad": "Ümraniye Erdem Hastanesi",
+   "eski": [
+    41.02158,
+    29.11976
+   ],
+   "neden": "Trugo resmi haritasında henüz hizmette değil (yakında)"
+  },
+  "ŞRJ/21672": {
+   "ad": "ASTORŞARJ KARAMAN KAZIM KARABEKİR AKARYAKIT",
+   "eski": [
+    39.57371,
+    32.12341
+   ],
+   "neden": "EPDK konumu adresteki ilin (KARAMAN) 244 km dışında"
+  },
+  "ŞRJ/21968": {
+   "ad": "Hasanbaşoğlu Oto, Trabzon",
+   "eski": [
+    40.99039,
+    37.79931
+   ],
+   "neden": "EPDK konumu adresteki ilin (TRABZON) 112 km dışında"
+  },
+  "ŞRJ/22256": {
+   "ad": "Vadi Çarşı",
+   "eski": [
+    41.08455,
+    28.66707
+   ],
+   "neden": "Trugo resmi haritasında henüz hizmette değil (yakında)"
+  },
+  "ŞRJ/22681": {
+   "ad": "Opet AHL Petrol",
+   "eski": [
+    41.09917,
+    30.72049
+   ],
+   "neden": "EPDK konumu adresteki ilin (SAMSUN) 348 km dışında"
+  },
+  "ŞRJ/24720": {
+   "ad": "Panorama Mermer",
+   "eski": [
+    37.39388,
+    29.83209
+   ],
+   "neden": "Trugo resmi haritasında henüz hizmette değil (yakında)"
+  },
+  "ŞRJ/4015": {
+   "ad": "Petrol Ofisi - Kızılağaç",
+   "eski": [
+    37.0986,
+    28.3785
+   ],
+   "neden": "EPDK konumu adresteki ilin (İZMİR) 103 km dışında"
+  },
+  "ŞRJ/4325": {
+   "ad": "KALE PAZARLAMA İSTİKBAL",
+   "eski": [
+    37.94752,
+    32.51361
+   ],
+   "neden": "Trugo resmi haritasında henüz hizmette değil (yakında)"
+  },
+  "ŞRJ/4555": {
+   "ad": "KAYSERİ BÜYÜKŞEHİR BELEDİYESİ",
+   "eski": [
+    38.7258,
+    35.4969
+   ],
+   "neden": "Trugo resmi haritasında henüz hizmette değil (yakında)"
+  },
+  "ŞRJ/6502": {
+   "ad": "ARDIHAN MOBİLYA",
+   "eski": [
+    40.73436,
+    31.58403
+   ],
+   "neden": "Trugo resmi haritasında henüz hizmette değil (yakında)"
+  },
+  "ŞRJ/6610": {
+   "ad": "LADİK GÖKKUŞAĞI RESTORANT",
+   "eski": [
+    41.00824,
+    28.97836
+   ],
+   "neden": "EPDK konumu adresteki ilin (KONYA) 312 km dışında"
+  },
+  "ŞRJ/7288": {
+   "ad": "FATİH ÜNVER BELLONA",
+   "eski": [
+    39.97336,
+    32.57938
+   ],
+   "neden": "Trugo resmi haritasında henüz hizmette değil (yakında)"
+  },
+  "ŞRJ/7290": {
+   "ad": "YURTBAY MOBİLYA - ÇAYCUMA",
+   "eski": [
+    41.42624,
+    32.08483
+   ],
+   "neden": "Trugo resmi haritasında henüz hizmette değil (yakında)"
+  },
+  "ŞRJ/7884": {
+   "ad": "KAVAKLI",
+   "eski": [
+    40.15417,
+    28.10167
+   ],
+   "neden": "EPDK konumu adresteki ilin (İSTANBUL) 98 km dışında"
+  },
+  "ŞRJ/7909": {
+   "ad": "LEZZETÇİ ÇAMLIK",
+   "eski": [
+    39.93336,
+    32.85974
+   ],
+   "neden": "EPDK konumu adresteki ilin (SİVAS) 261 km dışında"
+  },
+  "ŞRJ/8240": {
+   "ad": "IYAŞPARK AVM",
+   "eski": [
+    37.18118,
+    30.54498
+   ],
+   "neden": "EPDK konumu adresteki ilin (ISPARTA) 38 km dışında"
+  },
+  "ŞRJ/8460": {
+   "ad": "SİVAS TED KOLEJİ",
+   "eski": [
+    40.49008,
+    29.3088
+   ],
+   "neden": "EPDK konumu adresteki ilin (SİVAS) 569 km dışında"
+  },
+  "ŞRJ/8990": {
+   "ad": "DİVADİNLENMETESİSİ_AVANOS_ŞARJMATİK",
+   "eski": [
+    38.72067,
+    35.48236
+   ],
+   "neden": "EPDK konumu adresteki ilin (NEVŞEHİR) 34 km dışında"
+  }
+ },
+ "ekle": [
+  [
+   "OTO/1052000301",
+   "Akademikent Sitesi, Altınordu - DC",
+   "Dicle Kök",
+   40.97494,
+   37.96623,
+   "Kaynak: Otopriz resmi haritası · Cumhuriyet Mahallesi 1442. Sokak Altınordu / ORDU",
+   80,
+   0,
+   2,
+   0,
+   0
+  ],
+  [
+   "OTO/ATLASFOOD",
+   "Atlas Food, Elazığ Merkez - DC",
+   "Dicle Kök",
+   38.66725,
+   39.18858,
+   "Kaynak: Otopriz resmi haritası · Sürsürü Mahallesi Şht. Ast. Mustafa Uygur Bulvarı Merkez / ELAZIĞ",
+   120,
+   0,
+   4,
+   0,
+   0
+  ]
+ ],
+ "adres": {
+  "ŞRJ/23629": "Küre / KASTAMONU",
+  "ŞRJ/24518": "Daday / KASTAMONU"
+ }
+}

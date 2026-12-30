@@ -77,12 +77,46 @@ def epdk_listesi(depo, eski):
     return f"EPDK listesi güncellendi ({k['fetched']}, {len(rows)} istasyon)"
 
 
+def duzelt(depo, veri):
+    """kaynak/istasyon_duzeltme.json'u (istasyon_denetle.py üretir) stations'a uygula.
+
+    Tekrar çalıştırmak zararsızdır. EPDK konumu düzeltmedeki 'eski' konumdan farklıysa
+    kayıt EPDK'da değişmiş demektir; konum düzeltmesi uygulanmaz.
+    """
+    yol = os.path.join(depo, "kaynak", "istasyon_duzeltme.json")
+    if not os.path.exists(yol):
+        return "istasyon düzeltmesi yok"
+    d = json.load(open(yol, encoding="utf-8"))
+    ayni = lambda r, k: abs(r[3] - k[0]) < .001 and abs(r[4] - k[1]) < .001
+    ekle = {r[0]: r for r in d["ekle"]}
+    rows, nk, ng = [], 0, 0
+    for r in veri["stations"]["rows"]:
+        if r[0] in ekle or r[0].startswith("OTO/"):
+            continue
+        g, k = d["gizle"].get(r[0]), d["konum"].get(r[0])
+        if g and ayni(r, g["eski"]):
+            ng += 1
+            continue
+        if k and ayni(r, k["eski"]):
+            r = r[:3] + k["yeni"] + r[5:]
+            nk += 1
+        if r[0] in d.get("adres", {}):
+            r = r[:5] + [d["adres"][r[0]]] + r[6:]
+        rows.append(r)
+    rows += ekle.values()
+    if len(rows) < 10000:
+        return f"HATA: düzeltme sonrası {len(rows)} istasyon kalıyor, uygulanmadı"
+    veri["stations"]["rows"], veri["stations"]["n"] = rows, len(rows)
+    return f"istasyon düzeltmesi ({d['tarih']}): {nk} konum, {ng} gizlenen, {len(ekle)} eklenen"
+
+
 if sys.argv[1] == "--istasyon":
     # Yalnızca istasyon listesini kaynak/epdk_stations.json'dan yenile; fiyat/kampanyaya dokunma.
     depo = sys.argv[2]
     yol = os.path.join(depo, "data.json")
     eski = json.load(open(yol, encoding="utf-8"))
     print(epdk_listesi(depo, eski))
+    print(duzelt(depo, eski))
     tmp = yol + ".tmp"
     with open(tmp, "w", encoding="utf-8") as f:
         json.dump(eski, f, ensure_ascii=False, separators=(",", ":"))
@@ -109,6 +143,7 @@ for k in ("v", "updated", "updated_tr", "camps", "price", "psrc", "marka"):
 elle = elle_dogrulananlar(depo, eski)
 bayat = bayatlari_isaretle(eski["psrc"])
 epdk = epdk_listesi(depo, eski)
+duz = duzelt(depo, eski)
 rows = eski["stations"]["rows"]
 
 tmp = yol + ".tmp"
@@ -133,4 +168,5 @@ if os.path.exists(pj):
 print("elle doğrulanan:", ", ".join(elle) or "yok")
 print("3 günden eski, st=no yapılan:", ", ".join(bayat) or "yok")
 print(epdk)
+print(duz)
 print(f"tamam: {len(rows)} istasyon, {len(eski['camps'])} kampanya, güncelleme {eski.get('updated')}")
