@@ -11,7 +11,7 @@
   "per": "Süresiz · her ay yeniden",
   "ch": "SMS: SARJ yazıp 3404'e gönder",
   "until": "",
-  "checked": "26 Ara 2026 (resmi siteye şu an erişilemiyor)",
+  "checked": "30 Ara 2026",
   "terms": [
    "Sadece Paraf Doğal kredi kartıyla yurt içi şarj harcamalarında geçerli.",
    "Her ay en fazla 300 TL indirim.",
@@ -39,7 +39,7 @@
   "per": "1–31 Aralık 2026",
   "ch": "Paraf Mobil veya Halkbank Mobil › Hemen Katıl (harcamadan önce)",
   "until": "2026-12-31",
-  "checked": "26 Ara 2026 (resmi siteye şu an erişilemiyor)",
+  "checked": "30 Ara 2026",
   "terms": [
    "Yurt içi şarj istasyonlarında tek seferde 350 TL ve üzeri harcamaya 75 TL ParafPara, toplam en fazla 450 TL.",
    "Aynı gün aynı iş yerindeki 350 TL üzeri harcamalardan sadece ilki sayılır.",
@@ -1461,5 +1461,29 @@
   ],
   "url": "https://www.watmobilite.com/cozumler/kamusal-alanlar#guncel-fiyat-ve-tarifeler",
   "not": "pts: WAT indirimli tarife listesindeki lokasyonların EPDK kayıtlı konumları (isim eşleşmesi, 140/144). Yüzde, 14,49→11,99 farkıdır."
+ },
+ {
+  "id": "c_otowatt_yy",
+  "prov": "Otowatt",
+  "label": "Otowatt yeni yıl DC tek fiyat",
+  "card": "Tüm Otowatt kullanıcıları",
+  "all": true,
+  "dcOnly": true,
+  "net": [
+   "Otowatt",
+   "Aydem Plus"
+  ],
+  "pct": 21.44,
+  "cap": 1000000000,
+  "per": "26 Aralık 2026 – 3 Ocak 2027",
+  "ch": "Otomatik · indirimli fiyat ekranda görünür",
+  "until": "2027-01-03",
+  "checked": "30 Ara 2026",
+  "terms": [
+   "26 Aralık 2026 00:00 – 3 Ocak 2027 23:59 arasında tüm Otowatt DC şarj istasyonlarında fiyat 10,99 TL/kWh (normal DC tarifesi 13,99 TL/kWh).",
+   "Kod veya kayıt gerekmez; güncel tarife şarjdan önce Otowatt sitesinde ve uygulamasında görünür.",
+   "AC tarifesi değişmedi (10,99 TL/kWh)."
+  ],
+  "url": "https://www.otowatt.com.tr/haber/yeni-yila-ozel-tum-dcler-tek-fiyat"
  }
 ]
