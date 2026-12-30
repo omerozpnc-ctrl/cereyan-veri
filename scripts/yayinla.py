@@ -113,7 +113,9 @@ def duzelt(depo, veri):
     if len(rows) < 10000:
         return f"HATA: düzeltme sonrası {len(rows)} istasyon kalıyor, uygulanmadı"
     veri["stations"]["rows"], veri["stations"]["n"] = rows, len(rows)
-    return f"istasyon düzeltmesi ({d['tarih']}): {nk} konum, {ng} gizlenen, {len(ekle)} eklenen"
+    # İşletmecisi halka açık göstermeyen istasyonlar: {no: "ozel" | "sinirli"}
+    veri["stations"]["ozel"] = {r[0]: d["ozel"][r[0]] for r in rows if r[0] in d.get("ozel", {})}
+    return f"istasyon düzeltmesi ({d['tarih']}): {nk} konum, {ng} gizlenen, {len(ekle)} eklenen, {len(veri['stations']['ozel'])} özel/sınırlı"
 
 
 if sys.argv[1] == "--istasyon":

@@ -7,7 +7,7 @@ Kaynaklar:
 - Fiyatlar: şarj firmalarının kendi resmi web siteleri
 - Kampanyalar: bankaların ve operatörlerin resmi kampanya sayfaları
 
-İstasyon konumları `scripts/istasyon_denetle.py` ile Trugo, Otopriz ve `scripts/resmi_haritalar.py`'deki 29 ağın resmi haritalarına, adresteki il ve ilçeye göre denetlenir (ilçe sınırları: geoBoundaries / OpenStreetMap katkıcıları, ODbL); düzeltmeler `kaynak/istasyon_duzeltme.json` içindedir ve `yayinla.py` her yayında uygular.
+İstasyon konumları `scripts/istasyon_denetle.py` ile Trugo, Otopriz ve `scripts/resmi_haritalar.py`'deki 29 ağın resmi haritalarına, adresteki il ve ilçeye göre denetlenir (ilçe sınırları: geoBoundaries / OpenStreetMap katkıcıları, ODbL); düzeltmeler `kaynak/istasyon_duzeltme.json` içindedir ve `yayinla.py` her yayında uygular. EPDK'nın halka açık saydığı ama işletmecinin kendi haritasında özel/sınırlı kullanım yazan istasyonlar listede kalır ve `data.json` içinde `stations.ozel` (`{"ŞRJ/…": "ozel" | "sinirli"}`) ile işaretlenir.
 
 Kampanya ve fiyatlar her sabah 07:12'de (İstanbul) resmi sayfalardan kontrol edilip `data.json`, `camps.json` ve `prices.json`'a yazılır. İstasyon listesi EPDK güncellemesiyle yenilenir. Resmi kaynaktan okunamayan bilgi uydurulmaz; son doğrulanan değer, doğrulama tarihiyle birlikte gösterilir.
 

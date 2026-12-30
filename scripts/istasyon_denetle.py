@@ -22,6 +22,9 @@ görünüyor), bazı istasyonlar da işletmecinin kendi haritasında henüz hizm
     adresi, konumun bulunduğu ilçe olarak yazılır.
  8. Konum ilçe dışındaysa ve derece-dakika-saniye olarak okununca adresteki ilçeye düşüyorsa çevrilir.
  9. Adresteki ilçeden 5 km'den uzak olup doğrulanamayan kayıtlar "ELLE BAK" diye yazdırılır.
+10. EPDK'nın halka açık saydığı ama işletmecinin kendi haritasında özel/sınırlı kullanım yazan istasyon
+    listede kalır, "ozel" altında işaretlenir; uygulama uyarı gösterir ve rotada durak seçmez. Haritası
+    buradan okunmayan ağlar için istasyon_elle.json "ozel" kullanılır.
 Bir istasyonun resmi haritada bulunmaması tek başına gizleme nedeni değildir (yeni lisanslar geç ekleniyor).
 Her düzeltme EPDK'daki eski konumu taşır; EPDK kaydı değişirse eski düzeltme uygulanmaz.
 """
@@ -108,6 +111,17 @@ def resmi_yer(ad, dizin):
     # Numarası tutan yoksa ve iki tarafta da numara varsa (Petrol 2 / Petrol 1) eşleşme sayılmaz.
     es = ayni or [x for n, x in es if not n or not no]
     return es[0] if es and max(km(es[0], x) for x in es) < .5 else None
+
+
+def ozel_mi(ad, k, harita):
+    """İşletmecinin haritasında aynı istasyon halka açık değilse "ozel" / "sinirli", yoksa None."""
+    a = anahtar(ad)[0]
+    y = [(km(k, x["k"]), anahtar(x["ad"])[0], x.get("erisim")) for x in harita if abs(x["k"][0] - k[0]) < .003]
+    y = [x for x in y if x[0] < .3]
+    # Önce adı tutanlar; ad tutmuyorsa yalnız 100 m içinde ve çevredeki bütün kayıtlar aynı durumdaysa.
+    n = [x for x in y if a and x[1] and (a <= x[1] or x[1] <= a)] or (y if y and min(y)[0] < .1 else [])
+    if n and all(x[2] in ("ozel", "sinirli") for x in n):
+        return "ozel" if any(x[2] == "ozel" for x in n) else "sinirli"
 
 
 def dms(v):
@@ -238,6 +252,22 @@ def main():
                 continue
             gizle[no] = {"ad": ad, "eski": list(k), "neden": f"EPDK konumu adresteki ilin ({il}) {round(d)} km dışında"}
 
+    ozel, elle_ozel = {}, elle.get("ozel", {})
+    for r in rows:
+        no, net = r[0], r[2]
+        if no in gizle:
+            continue
+        if net in H:
+            e = ozel_mi(r[1], konum[no]["yeni"] if no in konum else (r[3], r[4]), H[net])
+        elif net in resmi_haritalar.KAYNAK:
+            e = onceki.get("ozel", {}).get(no)
+        else:
+            e = elle_ozel.get("istasyon", {}).get(no)
+        if e:
+            ozel[no] = e
+    if elle_ozel and (datetime.date.today() - datetime.date.fromisoformat(elle_ozel["kontrol"])).days > 30:
+        bak.append("elle-ozel istasyon_elle.json 'ozel' listesini işletmeci haritalarından yenile, 'kontrol' tarihini yaz |")
+
     ekle, dusen = [], []
     for e in elle.get("ekle", []):
         if "satir" in e:  # haritası buradan da okunmayan ağlar için elle hazırlanmış satır
@@ -270,11 +300,11 @@ def main():
 
     cikti = {"_aciklama": "scripts/istasyon_denetle.py üretir; yayinla.py uygular. Elle değiştirme, istisnaları istasyon_elle.json'a yaz.",
              "tarih": datetime.date.today().isoformat(), "kaynaklar": [TRUGO, OTOPRIZ] + [v[0] for v in resmi_haritalar.KAYNAK.values()],
-             "konum": konum, "gizle": gizle, "ekle": ekle, "adres": {**adresler, **elle.get("adres", {})}}
+             "konum": konum, "gizle": gizle, "ekle": ekle, "adres": {**adresler, **elle.get("adres", {})}, "ozel": ozel}
     tmp = kay("istasyon_duzeltme.json.tmp")
     json.dump(cikti, open(tmp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     os.replace(tmp, kay("istasyon_duzeltme.json"))
-    print(f"konum {len(konum)}, gizle {len(gizle)}, ekle {len(ekle)}; adres {len(cikti['adres'])}; düşen ek: {', '.join(dusen) or 'yok'}")
+    print(f"konum {len(konum)}, gizle {len(gizle)}, ekle {len(ekle)}; özel {len(ozel)}; adres {len(cikti['adres'])}; düşen ek: {', '.join(dusen) or 'yok'}")
     print("okunamayan harita:", ", ".join(okunamayan) or "yok")
     for b in bak:
         if b.split()[0] not in gizle and b.split()[0] not in konum:

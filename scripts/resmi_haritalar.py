@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Şarj ağlarının kendi resmi istasyon haritalarını okur (istasyon_denetle.py kullanır).
 
-oku(klasor=None) -> {ağ: [{"ad", "k": (enlem, boylam)}]}, [okunamayan ağlar]
+oku(klasor=None) -> {ağ: [{"ad", "k": (enlem, boylam), "erisim"}]}, [okunamayan ağlar]
+"erisim": işletmeci istasyonu halka açık göstermiyorsa "ozel" ya da "sinirli"; açıksa "acik"; bilgi yoksa None.
 Anahtar, data.json'daki ağ adıdır (EPDK unvanından). Yalnızca girişsiz, herkese açık sayfa ve
 adresler kullanılır. Bir harita açılmaz ya da beklenen sayının %70'inden az istasyon verirse o ağ
 "okunamadı" sayılır; denetim o ağın önceki düzeltmelerini korur.
@@ -20,6 +21,17 @@ def sayi(v):
         return float(v)
     except (TypeError, ValueError):
         return None
+
+
+def erisim(o):
+    """İşletmecinin kendi kaydındaki kullanım türü."""
+    for a in ("isPublic", "is_public"):
+        if o.get(a) is not None:
+            return "acik" if o[a] else "ozel"
+    if o.get("USING_TYPE"):
+        return "acik" if "halka" in o["USING_TYPE"].lower() else "ozel"
+    if o.get("usageType"):
+        return "acik" if o["usageType"] == "PublicUse" else "sinirli"
 
 
 def yer(o):
@@ -80,6 +92,16 @@ def desen(rx, ad, la, lo):
     return f
 
 
+def wat(t):
+    out = []
+    for c, la, lo, ad in re.findall(
+            r'class="kart ([^"]*)"\s+data-lat="([\d.]+)"\s+data-lng="([\d.]+)".*?class="baslik">(.*?)</h4>', t, re.S):
+        if sayi(la) and sayi(lo):
+            out.append({"ad": html.unescape(re.sub("<[^>]+>", " ", ad)).strip(), "k": (sayi(la), sayi(lo)),
+                        "erisim": "ozel" if "ozel-kullanim" in c else "acik"})
+    return out
+
+
 def zes(t):
     return [x for x in js(t) if x["ham"].get("isZesStation")]
 
@@ -106,8 +128,7 @@ def hizzlan(t):
 # ağ: (adres, okuyucu, 30 Aralık 2026'daki kayıt sayısı)
 KAYNAK = {
     "ZES": ("https://zes.net/Station/MarkerSet", zes, 1813),
-    "WAT": ("https://www.watmobilite.com/istasyon-haritasi", desen(
-        r'class="kart [^"]*"\s+data-lat="([\d.]+)"\s+data-lng="([\d.]+)".*?class="baslik">(.*?)</h4>', 3, 1, 2), 648),
+    "WAT": ("https://www.watmobilite.com/istasyon-haritasi", wat, 648),
     "En Yakıt": ("https://m.enyakit.com.tr/ea_Locations.aspx", desen(
         r"LatLng\(([\d.]+),\s*([\d.]+)\), '(.*?)', '", 3, 1, 2), 374),
     "Otojet": ("https://mapsv2.hoops.com.tr/media/dudlbi2y/istasyon_listesi_kw.json", js, 512),
@@ -147,7 +168,7 @@ def bir(ag, klasor):
         with open(os.path.join(klasor, ag.replace(" ", "_")), "w", encoding="utf-8") as f:
             f.write(t)
     try:
-        o = [{"ad": x["ad"], "k": x["k"]} for x in okuyucu(t) if 35 < x["k"][0] < 43 and 25 < x["k"][1] < 46]
+        o = [{"ad": x["ad"], "k": x["k"], "erisim": x.get("erisim") or erisim(x.get("ham", {}))} for x in okuyucu(t) if 35 < x["k"][0] < 43 and 25 < x["k"][1] < 46]
     except Exception as e:
         return ag, [], type(e).__name__
     return ag, o if len(o) >= .7 * beklenen else [], f"{len(o)}/{beklenen}"
@@ -167,4 +188,5 @@ def oku(klasor=None):
 if __name__ == "__main__":
     H, yok = oku(sys.argv[1] if len(sys.argv) > 1 else None)
     print({a: len(o) for a, o in H.items()})
+    print("halka açık olmayan:", {a: n for a, o in H.items() if (n := sum(x["erisim"] in ("ozel", "sinirli") for x in o))})
     print("okunamayan:", ", ".join(yok) or "yok")
