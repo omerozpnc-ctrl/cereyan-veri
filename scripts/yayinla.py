@@ -71,6 +71,12 @@ def epdk_listesi(depo, eski):
     yas = (datetime.date.today() - t).days
     if yas > GECERLILIK_GUN or len(rows) < 10000:
         return f"EPDK listesi kullanılmadı ({k['fetched']}, {len(rows)} istasyon), eldeki liste korundu"
+    # EPDK'da işletmeci unvanı değişince ağ adı kayabilir (30 Ara 2026: ZES -> "Electrip Enerji", 1.800 istasyon fiyatsız kaldı).
+    fiyatli = lambda s: sum(r[2] in eski.get("price", {}) for r in s)
+    once, sonra = fiyatli(eski["stations"]["rows"]), fiyatli(rows)
+    if sonra < once * .97:
+        return (f"HATA: yeni EPDK listesinde fiyatı olan istasyon {once} -> {sonra}; bir ağın adı değişmiş olabilir "
+                "(cereyan-app/scripts/build_stations.py NETS). Eldeki liste korundu")
     eski["stations"] = {"src": k.get("src", "EPDK Serbest Erişim Platformu"),
                         "url": k.get("url", "https://apigateway.epdk.gov.tr/sarjIstasyonlari"),
                         "fetched": k["fetched"], "n": len(rows), "rows": rows}
