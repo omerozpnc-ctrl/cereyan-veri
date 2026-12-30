@@ -3,7 +3,7 @@
 
 Kullanım: python3 -I scripts/epdk_cek.py <depo> [--ham dosya.json]
 EPDK saatte yaklaşık bir isteğe yanıt verir; liste bugün alındıysa yeniden istenmez.
-Ağ adı: bir işletmeci unvanının istasyonları önceki listede hangi adlaysa o ad sürer (30 Ara 2026: ZES'in unvanı
+Ağ adı: bir işletmeci unvanının istasyonları yayındaki data.json'da hangi adlaysa o ad sürer (30 Ara 2026: ZES'in unvanı
 "Electrip Enerji" oldu, 1.800 istasyon fiyatsız kaldı). Yeni unvanın adı ilk iki kelimesidir ve yazdırılır.
 Kişi adı içerebilen sarjIstasyonuIsletmecisi alanı hiç kullanılmaz.
 Hata olursa eski dosyaya dokunulmaz.
@@ -35,10 +35,23 @@ def main():
     yol = os.path.join(sys.argv[1], "kaynak", "epdk_stations.json")
     eski = json.load(open(yol, encoding="utf-8"))
     bugun = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=3)).date().isoformat()
+    onceki = {r[0]: r[2] for r in json.load(open(os.path.join(sys.argv[1], "data.json"), encoding="utf-8"))["stations"]["rows"]}
     if "--ham" in sys.argv:
         ham = open(sys.argv[sys.argv.index("--ham") + 1], encoding="utf-8").read()
     elif eski["fetched"] == bugun:
-        return print("EPDK listesi bugün zaten alınmış:", eski["n"])
+        # Listeyi bugün Mac yazdıysa ağ adları eski kurala göre olabilir: yayındaki adlara çevir.
+        c = collections.defaultdict(collections.Counter)
+        for r in eski["rows"]:
+            if r[0] in onceki:
+                c[r[2]][onceki[r[0]]] += 1
+        ad = {n: x.most_common(1)[0][0] for n, x in c.items()}
+        fark = {n: a for n, a in ad.items() if n != a}
+        if fark:
+            for r in eski["rows"]:
+                r[2] = ad.get(r[2], r[2])
+            json.dump(eski, open(yol + ".tmp", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+            os.replace(yol + ".tmp", yol)
+        return print("EPDK listesi bugün zaten alınmış:", eski["n"], "; düzeltilen ağ adı:", fark or "yok")
     else:
         r = subprocess.run(["curl", "-sS", "-f", "-m", "180", "-X", "GET", "-H", "Content-Type: application/json",
                             "--data", "{}", URL], capture_output=True)
@@ -51,7 +64,6 @@ def main():
     except (ValueError, KeyError):
         sys.exit(f"UYARI: EPDK yanıtı okunamadı; {eski['fetched']} listesi korunuyor")
 
-    onceki = {r[0]: r[2] for r in eski["rows"]}
     ag = collections.defaultdict(collections.Counter)
     for r in kayit:
         no = (r.get("sarjIstasyonuNo") or "").strip()
