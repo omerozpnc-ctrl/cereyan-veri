@@ -37,7 +37,9 @@ if (YALNIZ.length) is.splice(0, is.length, ...is.filter(x => YALNIZ.includes(x.a
       p = await isci.c.newPage();
       const r = await p.goto(url, {waitUntil: 'domcontentloaded', timeout: 30000});
       if (r && r.status() >= 400) return {hata: 'HTTP ' + r.status()};
-      await p.waitForTimeout(5000);
+      // Bazı siteler önce eski fiyatı gösterip güncelini sonradan yüklüyor (Voltrun, Magicline): ağ durulana kadar bekle.
+      await p.waitForLoadState('networkidle', {timeout: 12000}).catch(() => {});
+      await p.waitForTimeout(3000);
       for (let i = 0; i < 15; i++) { await p.mouse.wheel(0, 900); await p.waitForTimeout(150); }  // sayaçla gelen fiyatlar görünür olsun
       await p.waitForTimeout(2500);
       let t = await p.innerText('body');
