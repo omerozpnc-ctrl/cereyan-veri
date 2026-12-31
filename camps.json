@@ -11,7 +11,7 @@
   "per": "Süresiz · her ay yeniden",
   "ch": "SMS: SARJ yazıp 3404'e gönder",
   "until": "",
-  "checked": "30 Ara 2026 (resmi siteye şu an erişilemiyor)",
+  "checked": "31 Ara 2026",
   "terms": [
    "Sadece Paraf Doğal kredi kartıyla yurt içi şarj harcamalarında geçerli.",
    "Her ay en fazla 300 TL indirim.",
@@ -39,7 +39,7 @@
   "per": "1–31 Aralık 2026",
   "ch": "Paraf Mobil veya Halkbank Mobil › Hemen Katıl (harcamadan önce)",
   "until": "2026-12-31",
-  "checked": "30 Ara 2026 (resmi siteye şu an erişilemiyor)",
+  "checked": "31 Ara 2026",
   "terms": [
    "Yurt içi şarj istasyonlarında tek seferde 350 TL ve üzeri harcamaya 75 TL ParafPara, toplam en fazla 450 TL.",
    "Aynı gün aynı iş yerindeki 350 TL üzeri harcamalardan sadece ilki sayılır.",
@@ -1647,5 +1647,115 @@
    "AC tarifesi değişmedi (10,99 TL/kWh)."
   ],
   "url": "https://www.otowatt.com.tr/haber/yeni-yila-ozel-tum-dcler-tek-fiyat"
+ },
+ {
+  "id": "c_aksa_yb",
+  "prov": "Aksa Şarj",
+  "label": "Aksa Şarj yılbaşı %25",
+  "card": "Aksa Şarj uygulamasındaki bireysel kullanıcılar",
+  "all": true,
+  "net": [
+   "Aksa",
+   "Aksa Şarj"
+  ],
+  "pct": 25,
+  "cap": 1000000000,
+  "per": "31 Aralık 2026, 00:00–23:59",
+  "ch": "Aksa Şarj uygulamasında şarjdan önce ya da şarj sırasında 'Kampanya Seç' ile seç",
+  "until": "2026-12-31",
+  "checked": "31 Ara 2026",
+  "terms": [
+   "31.12.2026 00:00–23:59 arasında Aksa Şarj'ın halka açık tüm AC ve DC ünitelerinde güncel soket tarifesi üzerinden %25 indirim.",
+   "Yalnız bireysel müşteriler; kurumsal anlaşmalı işlemler ve Tesise Özel üniteler hariç.",
+   "Aksa Şarj uygulamasında aktif, onaylı ve bilgileri eksiksiz bir hesap gerekir.",
+   "Kampanya her şarjda 'Şarj Başlat' ekranındaki 'Kampanya Seç' menüsünden seçilmeli; Tak Çalıştır/QR ile başlatılan şarjda devam eden işlemde 'Değişiklik Uygula' ile seçilir. Seçilmeyen işlem standart tarifeden ücretlendirilir, geriye dönük indirim yok.",
+   "Yalnız kişisel kullanım; hesap paylaşılamaz, indirimli enerji ticari amaçla kullanılamaz."
+  ],
+  "url": "https://www.aksasarj.com.tr/kampanyalar"
+ },
+ {
+  "id": "c_ovolt_yb",
+  "prov": "Ovolt",
+  "label": "Ovolt yeni yıl 50 TL Voltpuan",
+  "card": "Ovolt uygulaması üyeleri",
+  "all": true,
+  "net": [
+   "Ovolt"
+  ],
+  "pct": 0,
+  "fix": {
+   "min": 400,
+   "amt": 50
+  },
+  "cap": 1000000000,
+  "per": "29 Aralık 2026 – 3 Ocak 2027",
+  "ch": "Ovolt uygulaması › Kupon ve İndirimler › 'ovolt27' kodunu tanımla, şarjdan önce kuponu seç",
+  "until": "2027-01-03",
+  "checked": "31 Ara 2026",
+  "terms": [
+   "29 Aralık 2026 – 3 Ocak 2027 (dahil) arasında Ovolt uygulamasıyla tek seferde 400 TL ve üzeri her şarjda 50 TL Voltpuan, aynı işlemin ödemesinde düşülür.",
+   "Şarjı başlatmadan önce 'ovolt27' kodunu 'Kupon ve İndirimler' alanına tanımlayıp kuponu seçmek gerekir.",
+   "Birden fazla şarjın tutarı birleştirilmez; her uygun işlemde tutardan bağımsız yalnız 50 TL.",
+   "Voltpuan yalnız o şarjda kullanılır, sonrakine aktarılmaz. Yararlanma adedi sınırsız."
+  ],
+  "url": "https://ovolt.com.tr"
+ },
+ {
+  "id": "c_oncharge_flor",
+  "prov": "Oncharge",
+  "label": "Oncharge Florentia Village yeni yıl fiyatı",
+  "card": "Tüm Oncharge kullanıcıları",
+  "all": true,
+  "sel": true,
+  "dcOnly": true,
+  "net": [
+   "Kalyon",
+   "Oncharge"
+  ],
+  "pct": 18.52,
+  "cap": 1000000000,
+  "per": "15 Aralık 2026 – 2 Ocak 2027",
+  "ch": "Otomatik · indirimli fiyat uygulanır",
+  "until": "2027-01-02",
+  "checked": "31 Ara 2026",
+  "ids": [
+   "ŞRJ/23591",
+   "ŞRJ/23601"
+  ],
+  "pts": [
+   [
+    41.24908,
+    28.8064
+   ]
+  ],
+  "terms": [
+   "Yalnız İstanbul Florentia Village istasyonlarında, 15 Aralık 2026 – 2 Ocak 2027 arasında.",
+   "DC hızlı şarj 11,00 TL/kWh (genel fiyat 13,50).",
+   "AC şarj 8,00 TL/kWh (genel fiyat 9,99); uygulama burada yalnız DC indirimini hesaplar."
+  ],
+  "url": "https://www.oncharge.com.tr/kampanyalar"
+ },
+ {
+  "id": "c_lumicle_tb",
+  "prov": "Lumicle",
+  "label": "Lumicle Tak-Başlat %10",
+  "card": "Lumicle kullanıcıları (Tak-Başlat açık)",
+  "all": true,
+  "dcOnly": true,
+  "net": [
+   "Lumhouse Enerji",
+   "Lumicle"
+  ],
+  "pct": 10,
+  "cap": 1000000000,
+  "per": "31 Aralık 2026'ya kadar",
+  "ch": "Lumicle uygulamasında Tak-Başlat özelliğiyle başlatılan şarj",
+  "until": "2026-12-31",
+  "checked": "31 Ara 2026",
+  "terms": [
+   "31 Aralık 2026'ya kadar Lumicle DC istasyonlarında Tak-Başlat özelliğiyle başlatılan şarjlarda %10 indirim.",
+   "Uygulamadan elle başlatılan şarjlar ve AC istasyonlar kapsam dışı."
+  ],
+  "url": "https://lumicle.com.tr/kampanyalar"
  }
 ]

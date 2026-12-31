@@ -483,6 +483,10 @@
   "Hunat": [
    9.15,
    11.65
+  ],
+  "Tesla": [
+   13.0,
+   13.0
   ]
  },
  "PSRC": {
@@ -513,11 +517,13 @@
    "marka": "Eşarj"
   },
   "Shell Recharge": {
-   "st": "user",
-   "d": "6 Ara 2026",
-   "dc": "13,99 / 16,99",
+   "st": "ok",
+   "d": "31 Ara 2026",
+   "dc": "10,99 – 16,99",
    "tier": 1,
-   "marka": "Shell Recharge"
+   "marka": "Shell Recharge",
+   "url": "ev-epdkbildirim.turkiyeshell.com/MapEmbed",
+   "ac": "10,99 – 12,99"
   },
   "Astor": {
    "st": "ok",
@@ -701,7 +707,7 @@
   "Alfamet Enerji": {
    "st": "ok",
    "url": "adze.com/en/fiyat-tarifesi",
-   "d": "30 Ara 2026",
+   "d": "31 Ara 2026",
    "marka": "ADZE Charge"
   },
   "Manas İplik": {
@@ -1204,7 +1210,7 @@
   "Anttech Bilişim": {
    "st": "ok",
    "url": "voltup.com.tr",
-   "d": "30 Ara 2026",
+   "d": "31 Ara 2026",
    "marka": "VoltUp"
   },
   "Migen Enerji": {
@@ -1234,7 +1240,7 @@
   "Tüvturk Kuzey": {
    "st": "ok",
    "url": "tuvturk.com.tr/hizmetlerimiz/muayene-hizmetleri/elektrikli-sarj-uniteleri-tarife-fiyatlari",
-   "d": "30 Ara 2026",
+   "d": "31 Ara 2026",
    "marka": "TÜVTÜRK"
   },
   "Solar Araç": {
@@ -1250,6 +1256,13 @@
    "url": "ksarj.com/fiyatlandirma",
    "d": "31 Ara 2026",
    "marka": "K-Şarj"
+  },
+  "Tesla": {
+   "st": "ok",
+   "url": "www.tesla.com/tr_TR/findus/list/superchargers/Turkey",
+   "d": "31 Ara 2026",
+   "dc": "11,70–13,00",
+   "marka": "Tesla"
   }
  }
 }
