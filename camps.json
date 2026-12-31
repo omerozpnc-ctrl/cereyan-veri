@@ -1782,5 +1782,38 @@
    "Üye olmayan kullanıcılar da ön ödemeli olarak yararlanabilir."
   ],
   "url": "https://gioev.com/haberler/gio-ev-yilbasi-kampanyasi-dc-hizli-sarj"
+ },
+ {
+  "id": "c_aos_ihl",
+  "prov": "AOS Technology",
+  "label": "AOS Ihlamur Evleri açılış %10",
+  "card": "Tüm AOS kullanıcıları",
+  "all": true,
+  "sel": true,
+  "net": [
+   "Ayhan Teknoloji",
+   "AOS Technology"
+  ],
+  "pct": 10,
+  "cap": 1000000000,
+  "per": "31 Aralık 2026'ya kadar",
+  "ch": "Otomatik · indirim şarj ücretine uygulanır",
+  "until": "2026-12-31",
+  "checked": "31 Ara 2026",
+  "ids": [
+   "ŞRJ/23678"
+  ],
+  "pts": [
+   [
+    41.04058,
+    28.78961
+   ]
+  ],
+  "terms": [
+   "Açılışa özel: yalnız Ihlamur Evleri'ndeki AOS Technology AC şarj istasyonlarında %10 indirim.",
+   "31.12.2026 tarihine kadar geçerli.",
+   "Kampanya dışındaki şarjlarda standart tarife uygulanır; AOS koşulları değiştirme hakkını saklı tutar."
+  ],
+  "url": "https://aostechnology.com.tr/kampanyalar/"
  }
 ]
