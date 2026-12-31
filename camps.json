@@ -1757,5 +1757,30 @@
    "Uygulamadan elle başlatılan şarjlar ve AC istasyonlar kapsam dışı."
   ],
   "url": "https://lumicle.com.tr/kampanyalar"
+ },
+ {
+  "id": "c_gioev_yb",
+  "prov": "GIO EV",
+  "label": "GIO EV yılbaşı DC tek fiyat",
+  "card": "Tüm GIO EV kullanıcıları (üye olmayanlar ön ödemeli)",
+  "all": true,
+  "dcOnly": true,
+  "net": [
+   "Gioev Şarj",
+   "GIO EV"
+  ],
+  "pct": 19.96,
+  "cap": 1000000000,
+  "per": "24–31 Aralık 2026",
+  "ch": "Otomatik · indirimli birim fiyat uygulanır",
+  "until": "2026-12-31",
+  "checked": "31 Ara 2026",
+  "terms": [
+   "24–31 Aralık 2026 arasında tüm GIO EV istasyonlarındaki DC soketlerde 10,99 TL/kWh (standart DC tarifesi 13,73 TL/kWh).",
+   "AC soketlerde mevcut tarife uygulanır. Fiyatlara KDV dahil.",
+   "Şarjın başladığı saat diliminde üniteye uygulanan birim fiyat esas alınır.",
+   "Üye olmayan kullanıcılar da ön ödemeli olarak yararlanabilir."
+  ],
+  "url": "https://gioev.com/haberler/gio-ev-yilbasi-kampanyasi-dc-hizli-sarj"
  }
 ]
