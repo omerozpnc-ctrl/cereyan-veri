@@ -1,5 +1,5 @@
 {
- "_aciklama": "İstasyon denetiminde elle doğrulananlar. konum/gizle: EPDK konumu 'eski' ile aynı kaldıkça uygulanır. ekle.satir: EPDK'da olmayan, işletmecinin resmi haritasında halka açık ve çalışan istasyon; 'kontrol' haritada son görüldüğü gün.",
+ "_aciklama": "İstasyon denetiminde elle doğrulananlar. konum/gizle: EPDK konumu 'eski' ile aynı kaldıkça uygulanır. ekle.satir: EPDK'da olmayan, işletmecinin resmi haritasında halka açık ve çalışan istasyon; 'kontrol' haritada son görüldüğü gün. Güç resmi kaynakta yoksa 6. ve 7. alan 0, 12. alan 'DC' ya da 'DC+AC': yayinla.py bunları stations.ek'e yazar (uygulama 1.0.9+).",
  "konum_dogru": {
   "ŞRJ/23629": "Küre Petrol Ofisi: konum Kastamonu/Küre, istasyon adıyla uyumlu; EPDK'daki Diyarbakır adresi hatalı",
   "ŞRJ/24518": "Daday Sunpet: konum Kastamonu/Daday, istasyon adıyla uyumlu; EPDK'daki Diyarbakır adresi hatalı",
@@ -241,6 +241,214 @@
     1
    ],
    "kontrol": "2026-12-30"
+  },
+  {
+   "no": "OTO/1003000101",
+   "ad": "İyaş Dinar AVM, Afyonkarahisar - DC",
+   "net": "Dicle Kök",
+   "adres": "Kaynak: Otopriz resmi haritası · Yeni Denizli Cd. No:122/A Dinar / AFYONKARAHİSAR"
+  },
+  {
+   "no": "OTO/1016000201",
+   "ad": "Seyhanlar Gross 16 Nosap, Nilüfer - DC",
+   "net": "Dicle Kök",
+   "adres": "Kaynak: Otopriz resmi haritası · Minareliçavuş, Mercan Sk. No:8 Nilüfer / BURSA"
+  },
+  {
+   "no": "EK/TRUGO1",
+   "satir": [
+    "EK/TRUGO1",
+    "O266 Oksijen Savaştepe İstanbul Yönü",
+    "Trugo",
+    39.34992,
+    27.62893,
+    "Kaynak: Trugo resmi haritası · Karaçam Mahallesi Savaştepe / BALIKESİR",
+    0,
+    0,
+    0,
+    0,
+    0,
+    "DC"
+   ],
+   "kontrol": "2026-12-31"
+  },
+  {
+   "no": "EK/TRUGO2",
+   "satir": [
+    "EK/TRUGO2",
+    "O266 Oksijen Savaştepe İzmir Yönü",
+    "Trugo",
+    39.34749,
+    27.62686,
+    "Kaynak: Trugo resmi haritası · Karaçam Mahallesi Savaştepe / BALIKESİR",
+    0,
+    0,
+    0,
+    0,
+    0,
+    "DC"
+   ],
+   "kontrol": "2026-12-31",
+   "not": "Trugo haritasının noktası (39.3504, 27.62771) otoyolun İstanbul yönü tarafında kalıyor; konum aynı tesisteki EPDK kayıtlarından (ŞRJ/1095, ŞRJ/24716) alındı."
+  },
+  {
+   "no": "EK/TRUGO3",
+   "satir": [
+    "EK/TRUGO3",
+    "Opet Çınarlıçeşme Ankara Yönü",
+    "Trugo",
+    38.46163,
+    27.33942,
+    "Kaynak: Trugo resmi haritası · Kemalpaşa / İZMİR",
+    0,
+    0,
+    0,
+    0,
+    0,
+    "DC"
+   ],
+   "kontrol": "2026-12-31"
+  },
+  {
+   "no": "EK/TRUGO4",
+   "satir": [
+    "EK/TRUGO4",
+    "Bilecik Ticaret ve Sanayi Odası",
+    "Trugo",
+    40.17032,
+    29.9783,
+    "Kaynak: Trugo resmi haritası · Merkez / BİLECİK",
+    0,
+    0,
+    0,
+    0,
+    0,
+    "DC"
+   ],
+   "kontrol": "2026-12-31"
+  },
+  {
+   "no": "EK/ZES1",
+   "satir": [
+    "EK/ZES1",
+    "Porcenter",
+    "ZES",
+    38.46228,
+    27.3685,
+    "Kaynak: ZES resmi haritası · Kemalpaşa / İZMİR",
+    0,
+    0,
+    0,
+    4,
+    0,
+    "DC+AC"
+   ],
+   "kontrol": "2026-12-31"
+  },
+  {
+   "no": "EK/ZES2",
+   "satir": [
+    "EK/ZES2",
+    "Ramada Otel Kemalpaşa",
+    "ZES",
+    38.463,
+    27.3604,
+    "Kaynak: ZES resmi haritası · Kemalpaşa / İZMİR",
+    0,
+    0,
+    0,
+    2,
+    0,
+    "DC+AC"
+   ],
+   "kontrol": "2026-12-31"
+  },
+  {
+   "no": "EK/ZES3",
+   "satir": [
+    "EK/ZES3",
+    "Akça Volvo İzmir",
+    "ZES",
+    38.46519,
+    27.3567,
+    "Kaynak: ZES resmi haritası · Kemalpaşa / İZMİR",
+    0,
+    0,
+    0,
+    0,
+    0,
+    "DC"
+   ],
+   "kontrol": "2026-12-31"
+  },
+  {
+   "no": "EK/WAT1",
+   "satir": [
+    "EK/WAT1",
+    "Buca Belediyesi Gölet",
+    "WAT",
+    38.3483,
+    27.23895,
+    "Kaynak: WAT resmi haritası · 29 Ekim, 2205. Sk. No:12 Buca / İZMİR",
+    0,
+    0,
+    0,
+    0,
+    0,
+    "DC"
+   ],
+   "kontrol": "2026-12-31"
+  },
+  {
+   "no": "EK/WAT2",
+   "satir": [
+    "EK/WAT2",
+    "Buca Belediyesi Yedigöller Cafe",
+    "WAT",
+    38.3988,
+    27.19188,
+    "Kaynak: WAT resmi haritası · Çağdaş, Buca Yedigöller Park İçi Yolu Buca / İZMİR",
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "kontrol": "2026-12-31"
+  },
+  {
+   "no": "EK/WAT3",
+   "satir": [
+    "EK/WAT3",
+    "İzmir Buca Belediyesi Sokak Hayvanları RM",
+    "WAT",
+    38.37085,
+    27.19593,
+    "Kaynak: WAT resmi haritası · Adatepe, Doğuş Cd. No:267 Buca / İZMİR",
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "kontrol": "2026-12-31"
+  },
+  {
+   "no": "EK/WAT4",
+   "satir": [
+    "EK/WAT4",
+    "izelman konak katlı otopark",
+    "WAT",
+    38.41633,
+    27.12942,
+    "Kaynak: WAT resmi haritası · Milli Kütüphane Cad. No:14 Konak / İZMİR",
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "kontrol": "2026-12-31"
   }
  ],
  "adres": {

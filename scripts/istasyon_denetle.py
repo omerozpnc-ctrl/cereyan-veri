@@ -308,7 +308,7 @@ def main():
             ekle.append(r0)
             continue
         es = [x for x in oi.get(govde(e["ad"]), []) if any(v["status"] not in ("UNKNOWN", "REMOVED") for v in x[1]["evses"])]
-        epdk = any(r[2] == e["net"] and km((r[3], r[4]), es[0][0]) < .25 for r in rows) if es else False
+        epdk = any(r[2] == e["net"] and r[0] not in konum and km((r[3], r[4]), es[0][0]) < .25 for r in rows) if es else False
         if not es or epdk:
             dusen.append(e["ad"] + (" (EPDK'ya girmiş)" if epdk else " (resmi haritada çalışmıyor)"))
             continue
