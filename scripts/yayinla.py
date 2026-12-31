@@ -113,10 +113,14 @@ def duzelt(depo, veri):
         if r[0] in d.get("adres", {}):
             r = r[:5] + [d["adres"][r[0]]] + r[6:]
         rows.append(r)
-    rows += ekle.values()
+    # Gücü resmi kaynakta yazmayan DC istasyonlar (12. alan "DC"/"DC+AC") ayrı listede: 1.0.8 ve
+    # öncesi bunları AC sanıp AC fiyatı gösterirdi; stations.ek'i yalnız 1.0.9 ve sonrası okur.
+    ek = [r for r in ekle.values() if len(r) > 11]
+    rows += [r for r in ekle.values() if len(r) <= 11]
     if len(rows) < 10000:
         return f"HATA: düzeltme sonrası {len(rows)} istasyon kalıyor, uygulanmadı"
     veri["stations"]["rows"], veri["stations"]["n"] = rows, len(rows)
+    veri["stations"]["ek"] = ek
     # İşletmecisi halka açık göstermeyen istasyonlar: {no: "ozel" | "sinirli"}
     veri["stations"]["ozel"] = {r[0]: d["ozel"][r[0]] for r in rows if r[0] in d.get("ozel", {})}
     return f"istasyon düzeltmesi ({d['tarih']}): {nk} konum, {ng} gizlenen, {len(ekle)} eklenen, {len(veri['stations']['ozel'])} özel/sınırlı"

@@ -1112,6 +1112,19 @@
    "neden": "Borenco resmi haritasındaki konum",
    "km": 3.4
   },
+  "ŞRJ/18804": {
+   "ad": "Opet Öztürkler Mersin Yönü",
+   "eski": [
+    36.94794,
+    34.79291
+   ],
+   "yeni": [
+    36.94876,
+    34.79345
+   ],
+   "neden": "WAT resmi haritasındaki konum",
+   "km": 0.1
+  },
   "ŞRJ/18821": {
    "ad": "Forya Cadde 34",
    "eski": [
@@ -2476,18 +2489,6 @@
    ],
    "neden": "Trugo resmi haritasındaki konum",
    "km": 2.4
-  },
-  "ŞRJ/18804": {
-   "ad": "Opet Öztürkler Mersin Yönü",
-   "eski": [
-    36.94794,
-    34.79291
-   ],
-   "yeni": [
-    36.94876,
-    34.79345
-   ],
-   "neden": "WAT resmi haritasındaki konum"
   }
  },
  "gizle": {
@@ -2546,6 +2547,14 @@
     40.3294
    ],
    "neden": "Doğru yeri bulunamadı: EPDK'da konum Mazıdağı, adres Midyat"
+  },
+  "ŞRJ/13042": {
+   "ad": "Opet ERSZ Akaryakıt",
+   "eski": [
+    40.72011,
+    30.36796
+   ],
+   "neden": "Doğru yeri bulunamadı: EPDK'da konum Arifiye (Opet Atl Petrol ile aynı nokta), adres Erenler"
   },
   "ŞRJ/13195": {
    "ad": "DERYA MOBİLYA",
@@ -2786,14 +2795,6 @@
     35.48236
    ],
    "neden": "EPDK konumu adresteki ilin (NEVŞEHİR) 34 km dışında"
-  },
-  "ŞRJ/13042": {
-   "ad": "Opet ERSZ Akaryakıt",
-   "eski": [
-    40.72011,
-    30.36796
-   ],
-   "neden": "Doğru yeri bulunamadı: EPDK'da konum Arifiye (Opet Atl Petrol ile aynı nokta), adres Erenler"
   }
  },
  "ekle": [
@@ -2952,6 +2953,183 @@
    1,
    1,
    1
+  ],
+  [
+   "OTO/1003000101",
+   "İyaş Dinar AVM, Afyonkarahisar - DC",
+   "Dicle Kök",
+   38.05666,
+   30.14472,
+   "Kaynak: Otopriz resmi haritası · Yeni Denizli Cd. No:122/A Dinar / AFYONKARAHİSAR",
+   240,
+   0,
+   2,
+   0,
+   0
+  ],
+  [
+   "OTO/1016000201",
+   "Seyhanlar Gross 16 Nosap, Nilüfer - DC",
+   "Dicle Kök",
+   40.24349,
+   28.93668,
+   "Kaynak: Otopriz resmi haritası · Minareliçavuş, Mercan Sk. No:8 Nilüfer / BURSA",
+   120,
+   0,
+   2,
+   0,
+   0
+  ],
+  [
+   "EK/TRUGO1",
+   "O266 Oksijen Savaştepe İstanbul Yönü",
+   "Trugo",
+   39.34992,
+   27.62893,
+   "Kaynak: Trugo resmi haritası · Karaçam Mahallesi Savaştepe / BALIKESİR",
+   0,
+   0,
+   0,
+   0,
+   0,
+   "DC"
+  ],
+  [
+   "EK/TRUGO2",
+   "O266 Oksijen Savaştepe İzmir Yönü",
+   "Trugo",
+   39.34749,
+   27.62686,
+   "Kaynak: Trugo resmi haritası · Karaçam Mahallesi Savaştepe / BALIKESİR",
+   0,
+   0,
+   0,
+   0,
+   0,
+   "DC"
+  ],
+  [
+   "EK/TRUGO3",
+   "Opet Çınarlıçeşme Ankara Yönü",
+   "Trugo",
+   38.46163,
+   27.33942,
+   "Kaynak: Trugo resmi haritası · Kemalpaşa / İZMİR",
+   0,
+   0,
+   0,
+   0,
+   0,
+   "DC"
+  ],
+  [
+   "EK/TRUGO4",
+   "Bilecik Ticaret ve Sanayi Odası",
+   "Trugo",
+   40.17032,
+   29.9783,
+   "Kaynak: Trugo resmi haritası · Merkez / BİLECİK",
+   0,
+   0,
+   0,
+   0,
+   0,
+   "DC"
+  ],
+  [
+   "EK/ZES1",
+   "Porcenter",
+   "ZES",
+   38.46228,
+   27.3685,
+   "Kaynak: ZES resmi haritası · Kemalpaşa / İZMİR",
+   0,
+   0,
+   0,
+   4,
+   0,
+   "DC+AC"
+  ],
+  [
+   "EK/ZES2",
+   "Ramada Otel Kemalpaşa",
+   "ZES",
+   38.463,
+   27.3604,
+   "Kaynak: ZES resmi haritası · Kemalpaşa / İZMİR",
+   0,
+   0,
+   0,
+   2,
+   0,
+   "DC+AC"
+  ],
+  [
+   "EK/ZES3",
+   "Akça Volvo İzmir",
+   "ZES",
+   38.46519,
+   27.3567,
+   "Kaynak: ZES resmi haritası · Kemalpaşa / İZMİR",
+   0,
+   0,
+   0,
+   0,
+   0,
+   "DC"
+  ],
+  [
+   "EK/WAT1",
+   "Buca Belediyesi Gölet",
+   "WAT",
+   38.3483,
+   27.23895,
+   "Kaynak: WAT resmi haritası · 29 Ekim, 2205. Sk. No:12 Buca / İZMİR",
+   0,
+   0,
+   0,
+   0,
+   0,
+   "DC"
+  ],
+  [
+   "EK/WAT2",
+   "Buca Belediyesi Yedigöller Cafe",
+   "WAT",
+   38.3988,
+   27.19188,
+   "Kaynak: WAT resmi haritası · Çağdaş, Buca Yedigöller Park İçi Yolu Buca / İZMİR",
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "EK/WAT3",
+   "İzmir Buca Belediyesi Sokak Hayvanları RM",
+   "WAT",
+   38.37085,
+   27.19593,
+   "Kaynak: WAT resmi haritası · Adatepe, Doğuş Cd. No:267 Buca / İZMİR",
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "EK/WAT4",
+   "izelman konak katlı otopark",
+   "WAT",
+   38.41633,
+   27.12942,
+   "Kaynak: WAT resmi haritası · Milli Kütüphane Cad. No:14 Konak / İZMİR",
+   0,
+   0,
+   0,
+   0,
+   0
   ]
  ],
  "adres": {
