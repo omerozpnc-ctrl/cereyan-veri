@@ -1,6 +1,6 @@
 {
  "_aciklama": "scripts/istasyon_denetle.py üretir; yayinla.py uygular. Elle değiştirme, istisnaları istasyon_elle.json'a yaz.",
- "tarih": "2026-12-30",
+ "tarih": "2026-12-31",
  "kaynaklar": [
   "https://trugo.com.tr/individual/network",
   "https://otopriz.mapcontentpartners.service.electroop.io/2.2/locations",
@@ -44,7 +44,7 @@
   "https://voltup.com.tr/",
   "https://solargize.com.tr/istasyonlar/"
  ],
- "epdk": "c623359a10d4352331bdaf0b9dd67dd9",
+ "epdk": "d42e3e5c94c72c3b48d49e80df8039e0",
  "konum": {
   "ŞRJ/10003": {
    "ad": "Shell Bartın Gecen",
