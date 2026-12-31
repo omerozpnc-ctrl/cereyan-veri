@@ -42,18 +42,26 @@ if (YALNIZ.length) is.splice(0, is.length, ...is.filter(x => YALNIZ.includes(x.a
       await p.waitForTimeout(2500);
       let t = await p.innerText('body');
       if (tur === 'kampanya') { const l = satirlar(t); return l.length ? {l} : {hata: 'boş sayfa'}; }
-      t += '\n' + await p.evaluate(() => [...document.querySelectorAll('[aria-label]')].map(e => e.getAttribute('aria-label')).join('\n'));
+      t = t.replace(/(₺\s*\n\s*\d{1,2})\s*\n\s*(\d{2})(?=\s*\n)/g, '$1,$2');  // kuruşu ayrı satıra yazan siteler
+      t += '\n' + await p.evaluate(() => [...document.querySelectorAll('[aria-label]')].map(e => e.getAttribute('aria-label')).map(x => /^\d{1,2}[.,]\d{1,2}$/.test(x) ? x + ' ₺' : x).join('\n'));
       const s = fiyatlar(t.replace(/\s+/g, ' '));
       return s.length ? {s} : {hata: 'fiyat görünmüyor'};
     } catch (e) { if (!p) isci.n = 99; return {hata: e.message.split('\n')[0].slice(0, 90)}; } finally { if (p) await p.close().catch(() => {}); }
   }
   const tur = async liste => { const q = [...liste]; await Promise.all(Array.from({length: ISCI}, async () => {
-    const i = {n: 0};
-    for (let x; (x = q.shift());) out[x.tur][x.ad] = await oku(i, x);
+    let i = {n: 0};
+    for (let x; (x = q.shift());) {
+      // Donan sayfa bütün işi bekletmesin: 60 saniyede bitmezse tarayıcı kapatılıp geçilir.
+      let z; const sinir = new Promise(r => { z = setTimeout(() => r({hata: 'zaman aşımı'}), 60000); });
+      const o = out[x.tur][x.ad] = await Promise.race([oku(i, x), sinir]); clearTimeout(z);
+      if (o.hata === 'zaman aşımı') { const b = i.b; i = {n: 0}; if (b) b.close().catch(() => {}); }
+    }
     if (i.b) await i.b.close().catch(() => {});
   })); };
   await tur(is);
-  await tur(is.filter(x => out[x.tur][x.ad].hata));  // bir kez daha dene
+  // Açılmayanı bir kez daha dene; bazı siteler yalnız www'li adreste çalışıyor.
+  await tur(is.filter(x => out[x.tur][x.ad].hata).map(x => ({...x, url: x.url.replace(/^https:\/\/(?!www\.)([^/.]+\.com(?:\.tr)?(?:\/|$))/, 'https://www.$1')})));
   fs.writeFileSync(cikti, JSON.stringify(out, null, 1));
   for (const k in out) { const v = Object.values(out[k]); console.log(k, 'okunan', v.filter(x => !x.hata).length, '/', v.length); }
+  process.exit(0);
 })();
