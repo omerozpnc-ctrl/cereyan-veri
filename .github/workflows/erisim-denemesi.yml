@@ -1,0 +1,16 @@
+# Buluttan açılmayan resmi sayfaların GitHub sunucusundan normal tarayıcıyla açılıp açılmadığını bir kez dener.
+name: Erişim denemesi
+on:
+  push:
+    branches: [claude/project-thread-1wu91u]
+    paths: [.github/workflows/erisim-denemesi.yml, scripts/erisim_dene.js]
+permissions:
+  contents: read
+jobs:
+  dene:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm i --no-save playwright && npx playwright install --with-deps chromium
+      - run: node scripts/erisim_dene.js
