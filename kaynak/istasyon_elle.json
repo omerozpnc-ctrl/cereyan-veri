@@ -775,6 +775,18 @@
     27.60907
    ],
    "neden": "Magicline resmi haritasındaki konum"
+  },
+  "ŞRJ/18804": {
+   "ad": "Opet Öztürkler Mersin Yönü",
+   "eski": [
+    36.94794,
+    34.79291
+   ],
+   "yeni": [
+    36.94876,
+    34.79345
+   ],
+   "neden": "WAT resmi haritasındaki konum"
   }
  },
  "gizle": {
@@ -849,6 +861,14 @@
     32.55725
    ],
    "neden": "Doğru yeri bulunamadı: EPDK'da konum Sincan, adres Çankaya"
+  },
+  "ŞRJ/13042": {
+   "ad": "Opet ERSZ Akaryakıt",
+   "eski": [
+    40.72011,
+    30.36796
+   ],
+   "neden": "Doğru yeri bulunamadı: EPDK'da konum Arifiye (Opet Atl Petrol ile aynı nokta), adres Erenler"
   }
  },
  "ozel": {
