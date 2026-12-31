@@ -30,7 +30,7 @@ if (YALNIZ.length) is.splice(0, is.length, ...is.filter(x => YALNIZ.includes(x.a
     let p;
     try {
       if (!isci.b || !isci.b.isConnected() || ++isci.n > 12) {
-        if (isci.b) await isci.b.close().catch(() => {});
+        if (isci.b) isci.b.close().catch(() => {});
         isci.n = 0; isci.b = await chromium.launch();
         isci.c = await isci.b.newContext({locale: 'tr-TR', timezoneId: 'Europe/Istanbul'});
       }
@@ -54,9 +54,10 @@ if (YALNIZ.length) is.splice(0, is.length, ...is.filter(x => YALNIZ.includes(x.a
       // Donan sayfa bütün işi bekletmesin: 60 saniyede bitmezse tarayıcı kapatılıp geçilir.
       let z; const sinir = new Promise(r => { z = setTimeout(() => r({hata: 'zaman aşımı'}), 60000); });
       const o = out[x.tur][x.ad] = await Promise.race([oku(i, x), sinir]); clearTimeout(z);
+      if (process.env.CI) console.log(x.ad, o.hata || 'okundu', Math.round(process.uptime()) + ' sn');
       if (o.hata === 'zaman aşımı') { const b = i.b; i = {n: 0}; if (b) b.close().catch(() => {}); }
     }
-    if (i.b) await i.b.close().catch(() => {});
+    if (i.b) i.b.close().catch(() => {});  // beklenmez: kapanışı donan tarayıcı işi durdurmasın
   })); };
   await tur(is);
   // Açılmayanı bir kez daha dene; bazı siteler yalnız www'li adreste çalışıyor.
