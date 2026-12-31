@@ -1139,9 +1139,9 @@
    "marka": "Köfteci Yusuf Şarj"
   },
   "Otojet": {
-   "st": "no",
+   "st": "ok",
    "url": "apimobile.oto-jet.com.tr/exapi/charge_point/1",
-   "d": "18 Ara 2026",
+   "d": "31 Ara 2026",
    "marka": "Otojet",
    "kaynak": "resmi mobil uygulama (istasyon bazlı fiyat servisi)"
   },
