@@ -1,0 +1,44 @@
+# Her gün Mac'siz ve ücretsiz: resmi fiyat/kampanya sayfalarını okur, değişmeyenlerin doğrulama
+# tarihini ilerletir, süresi biten kampanyayı kaldırır. Değişen sayfayı kendisi yazmaz, işaretler.
+name: Günlük fiyat ve kampanya okuması
+on:
+  schedule:
+    - cron: "17 4 * * *"    # 07:17 İstanbul (08:41'deki günlük kontrolden önce)
+    - cron: "17 13 * * *"   # 16:17 İstanbul
+  workflow_dispatch:
+  push:
+    branches: ["claude/**"]  # dalda yalnız okuma denemesi; yayınlamaz
+    paths: [.github/workflows/gunluk.yml, scripts/sayfa_oku.js, scripts/otomatik.py]
+permissions:
+  contents: write
+  pages: write
+concurrency: gunluk
+env:
+  TZ: Europe/Istanbul
+jobs:
+  oku:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tarayıcıyı kur
+        run: npm i --no-save --prefix "$RUNNER_TEMP/pw" playwright && "$RUNNER_TEMP/pw/node_modules/.bin/playwright" install --with-deps chromium
+      - name: Resmi sayfaları oku
+        run: NODE_PATH="$RUNNER_TEMP/pw/node_modules" node scripts/sayfa_oku.js . "$RUNNER_TEMP/okuma.json"
+      - name: Karşılaştır
+        run: |
+          git pull -q --ff-only origin "$GITHUB_REF_NAME"
+          python3 -I scripts/otomatik.py "$RUNNER_TEMP/okuma.json" .
+          python3 -I scripts/yayinla.py --otomatik .
+          git diff --stat
+      - name: Yayınla
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add data.json prices.json camps.json kaynak/otomatik.json
+          git diff --cached --quiet && exit 0
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Otomatik okuma: $(date +%F\ %H:%M)"
+          git push origin HEAD:main
+          # Bu anahtarla yapılan gönderim sayfayı kendiliğinden yenilemez; yenilemesini ayrıca iste.
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" --jq .status
