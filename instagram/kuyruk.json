@@ -130,10 +130,11 @@
       "tarih": "2026-12-31",
       "saat": "13:00",
       "aciklama": "\"Keşke ben de önce baksaydım...\" 😅\n\nAynı şarj için daha az ödeyebilirdin. Kartına ya da hattına uyan bir kampanya olabilir. Cereyan şarj etmeden önce fiyatları ve kampanyaları tek ekranda gösterir.\n\nVideodaki kampanya Garanti BBVA Bonus kartlarına özeldir: indirim nakit değil bonus olarak verilir, üst sınırı vardır ve 31.12.2026'ya kadar geçerlidir. Güncel koşullar için bankanın resmi sayfasına bak.\n\niPhone'da App Store'dan ücretsiz indir. Android sürümü çok yakında.\n\nCanlandırmadır; görüntüler ve seslendirme yapay zekâ ile oluşturulmuştur. Togg ve diğer markalarla iş birliği içermez.\n\n#elektrikliaraç #şarjistasyonu #kampanya #elektrikliaraba #cereyan",
-      "durum": "bekliyor",
+      "durum": "durduruldu",
       "dogrulama_gerekli": true,
       "not": "Kampanya 31.12.2026'da bitiyor; en geç 31 Ara yayın",
-      "dogrulandi": "2026-12-31"
+      "dogrulandi": "2026-12-31",
+      "durdurma_notu": "Ömer 31 Ara 2026: videoları beğenmedi, hiçbir yerde paylaşılmayacak"
     },
     {
       "no": 16,
@@ -152,11 +153,12 @@
       "tarih": "2026-12-31",
       "saat": "18:00",
       "aciklama": "Aynı istasyon, aynı şarj, farklı tutar. 💳\n\nKartında şarj indirimi olabilir, haberin var mı? Cereyan kartına ve hattına uyan kampanyayı istasyonun yanında gösterir.\n\nVideodaki hesap 23.12.2026 tarihli örnektir: kampanya VakıfBank Recycle Card'a özel, katılım gerektirir, aylık üst sınırı vardır ve 31.12.2026'ya kadar geçerlidir. Güncel koşullar için bankanın resmi sayfasına bak. Fiyatlar günlük değişebilir.\n\niPhone'da App Store'dan ücretsiz indir. Android sürümü çok yakında.\n\nCanlandırmadır; görüntüler ve seslendirme yapay zekâ ile oluşturulmuştur. Togg ve diğer markalarla iş birliği içermez.\n\n#elektrikliaraç #şarjistasyonu #kampanya #elektrikliaraba #cereyan",
-      "durum": "bekliyor",
+      "durum": "durduruldu",
       "dogrulama_gerekli": true,
       "not": "Kampanya 31.12.2026'da bitiyor; en geç 31 Ara yayın",
       "dogrulandi": "2026-12-31",
-      "not_": "31.12 sonrası paylaşılmaz; planlanamazsa iptal"
+      "not_": "31.12 sonrası paylaşılmaz; planlanamazsa iptal",
+      "durdurma_notu": "Ömer 31 Ara 2026: videoları beğenmedi, hiçbir yerde paylaşılmayacak"
     },
     {
       "no": 17,
@@ -175,8 +177,9 @@
       "tarih": "2027-01-02",
       "saat": "13:00",
       "aciklama": "Şarj etmeden önce Cereyan'a bak! ⚡\n\nŞarj fiyatlarını karşılaştır, kartına ve hattına uyan kampanyayı kaçırma. Kart indirimi fiyattan düşülmüş hâliyle görünür.\n\niPhone'da App Store'dan ücretsiz indir. Android sürümü çok yakında; teste katılmak için DM'den Gmail adresini gönder.\n\nCanlandırmadır; görüntüler ve seslendirme yapay zekâ ile oluşturulmuştur. Togg ve diğer markalarla iş birliği içermez.\n\n#elektrikliaraç #şarjistasyonu #togg #elektrikliaraba #cereyan",
-      "durum": "bekliyor",
-      "not": "VakıfBank kampanyası 31.12.2026'da bitiyor; en geç 31 Ara yayın"
+      "durum": "durduruldu",
+      "not": "VakıfBank kampanyası 31.12.2026'da bitiyor; en geç 31 Ara yayın",
+      "durdurma_notu": "Ömer 31 Ara 2026: videoları beğenmedi, hiçbir yerde paylaşılmayacak"
     },
     {
       "no": 18,
@@ -194,7 +197,8 @@
       "tarih": "2027-01-03",
       "saat": "13:00",
       "aciklama": "Arabanın dili olsa... 🚗💬\n\nGece otoparkta arabalar konuşmaya başlasa, ilk dertleri herhalde pahalıya yapılan şarj olurdu. Şarj etmeden önce Cereyan'a bak: fiyatları karşılaştır, kampanyanı kaçırma.\n\nTelefondaki fiyatlar 23.12.2026 tarihli gerçek uygulama ekranıdır; fiyatlar günlük değişebilir.\n\niPhone'da App Store'dan ücretsiz indir. Android sürümü çok yakında.\n\nCanlandırmadır; görüntüler ve seslendirme yapay zekâ ile oluşturulmuştur. Togg ve diğer markalarla iş birliği içermez.\n\n#elektrikliaraç #şarjistasyonu #komik #elektrikliaraba #cereyan",
-      "durum": "bekliyor"
+      "durum": "durduruldu",
+      "durdurma_notu": "Ömer 31 Ara 2026: videoları beğenmedi, hiçbir yerde paylaşılmayacak"
     },
     {
       "no": 19,
@@ -212,9 +216,10 @@
       "tarih": "2027-01-04",
       "saat": "13:00",
       "aciklama": "Kahvem de tostum da şarjdan çıktı! ☕🥪\n\nŞarj etmeden önce yakındaki istasyonların kWh fiyatlarını karşılaştırdı, cebinde 221 ₺ kaldı*. Aynı yolculuk, aynı şarj, daha az ödeme. Elektrikli araç şarj fiyatlarını ve kartına uygun şarj kampanyalarını Cereyan'da tek ekranda gör.\n\n📲 iPhone için App Store'da ücretsiz: \"Cereyan Şarj\" diye ara. Android çok yakında; teste katılmak için DM'den Gmail adresini gönder.\n\n*221 ₺ örnek hesap: 23.12.2026 tarihli WAT Mobilite DC tarifesi (14,49 ₺ yerine 11,99 ₺/kWh), 88,5 kWh şarj. Fiyatlar değişebilir.\n\nCanlandırmadır; görüntüler ve seslendirme yapay zekâ ile oluşturulmuştur. Togg ve diğer markalarla iş birliği içermez.\n\n#elektrikliaraç #şarjistasyonu #şarjfiyatları #elektrikliaraba #togg #keşfet #cereyan",
-      "durum": "bekliyor",
+      "durum": "durduruldu",
       "dogrulama_gerekli": true,
-      "not": "WAT DC 11,99-14,49 prices.json 25 Ara doğrulandı"
+      "not": "WAT DC 11,99-14,49 prices.json 25 Ara doğrulandı",
+      "durdurma_notu": "Ömer 31 Ara 2026: videoları beğenmedi, hiçbir yerde paylaşılmayacak"
     },
     {
       "no": 20,
@@ -223,7 +228,8 @@
       "kapak": "20_kapak.jpg",
       "tarih": "2027-01-03",
       "aciklama": "Şarj istasyonunun önündesin, karşında farklı ağların istasyonları var. Hangisi sana uygun? 📱\n\nCereyan'da fiyatı, soketi ve kartına uyan kampanyayı tek ekranda karşılaştır.\n\nVideo canlandırmadır; istasyonlar temsilidir.\n\n📲 iPhone için App Store'da ücretsiz: \"Cereyan Şarj\" diye ara. Android sürümü çok yakında; teste katılmak için DM'den Gmail adresini gönder.\n\n#reels #elektrikliaraç #şarjistasyonu #elektrikliaraba #cereyan",
-      "durum": "bekliyor"
+      "durum": "durduruldu",
+      "durdurma_notu": "Ömer 31 Ara 2026: videoları beğenmedi, hiçbir yerde paylaşılmayacak"
     },
     {
       "no": "R5",
@@ -233,7 +239,8 @@
       "tarih": "2027-01-05",
       "saat": "13:00",
       "aciklama": "Arabalar grup terapisinde 🛋️🚗\n\nFiyata bakılmadan şarj edilen arabalar otoparkta dertleşiyor. Arabanı terapiye düşürme: şarj etmeden önce Cereyan'a bak, fiyatları karşılaştır, kampanyanı kaçırma.\n\nTelefondaki fiyatlar 23.12.2026 tarihli gerçek uygulama ekranıdır; fiyatlar günlük değişebilir.\n\niPhone'da App Store'dan ücretsiz indir. Android sürümü çok yakında.\n\nCanlandırmadır; görüntüler ve seslendirme yapay zekâ ile oluşturulmuştur. Togg ve diğer markalarla iş birliği içermez.\n\n#elektrikliaraç #şarjistasyonu #komik #elektrikliaraba #cereyan",
-      "durum": "bekliyor"
+      "durum": "durduruldu",
+      "durdurma_notu": "Ömer 31 Ara 2026: videoları beğenmedi, hiçbir yerde paylaşılmayacak"
     },
     {
       "no": 21,
@@ -260,9 +267,10 @@
       "tarih": "2027-01-06",
       "saat": "13:00",
       "aciklama": "Lülülülü! Horoz aldı! 🐓😂\n\nEşin her şarj molasında alışverişe çıkıyorsa, bari şarjı ucuza getir. Cereyan'da şarj istasyonlarının kWh fiyatlarını ve kartına uygun kampanyaları karşılaştır, sonra fişi tak. ⚡\n\nBu videoyu her molada poşetle dönen o kişiye gönder 👇\n\n📲 iPhone için App Store'da ücretsiz: \"Cereyan Şarj\" diye ara. Android çok yakında.\n\n*221 ₺ örnek hesap: 23.12.2026 tarihli WAT Mobilite DC tarifesi (14,49 ₺ yerine 11,99 ₺/kWh), 88,5 kWh şarj. Fiyatlar değişebilir.\n\nCanlandırmadır; görüntüler ve seslendirme yapay zekâ ile oluşturulmuştur. Togg ve diğer markalarla iş birliği içermez.\n\n#elektrikliaraç #şarjistasyonu #togg #toggt10f #elektrikliaraba #mizah #keşfet #cereyan",
-      "durum": "bekliyor",
+      "durum": "durduruldu",
       "dogrulama_gerekli": true,
-      "not": "Ömer 26 Ara: v2 yayınlanmayacak, v3 (akım sesi) kullanılacak. IG'de daha önce paylaşıldıysa atla."
+      "not": "Ömer 26 Ara: v2 yayınlanmayacak, v3 (akım sesi) kullanılacak. IG'de daha önce paylaşıldıysa atla.",
+      "durdurma_notu": "Ömer 31 Ara 2026: videoları beğenmedi, hiçbir yerde paylaşılmayacak"
     },
     {
       "no": 23,
