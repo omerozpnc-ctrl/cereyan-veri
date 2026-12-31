@@ -57,6 +57,45 @@ def bayatlari_isaretle(psrc):
     return bayat
 
 
+def otomatik_uygula(depo, veri):
+    """kaynak/otomatik.json (GitHub'daki günlük okuma): resmi sayfası değişmeyenlerin doğrulama tarihini ilerlet.
+
+    Fiyat ya da koşul değiştirmez; kayıt o fiyat/koşul için değilse ya da veri daha yeniyse dokunmaz.
+    """
+    yol = os.path.join(depo, "kaynak", "otomatik.json")
+    if not os.path.exists(yol):
+        return "otomatik okuma yok"
+    o = json.load(open(yol, encoding="utf-8"))
+    yaz = lambda t: f"{t.day} {AY[t.month - 1]} {t.year}"
+    nf = nk = 0
+    for ad, k in o["fiyat"].items():
+        s = veri["psrc"].get(ad)
+        if not s or not k.get("iso") or k["durum"] not in ("ayni", "okunamadi") or veri["price"].get(ad) != k["deger"]:
+            continue
+        t = datetime.date.fromisoformat(k["iso"])
+        if t > (tarih(s.get("d", "")) or datetime.date.min):
+            s["st"], s["d"] = "ok", yaz(t)
+            nf += 1
+    for c in veri["camps"]:
+        k = o["kampanya"].get(c["id"])
+        if not k or not k.get("iso") or k["durum"] not in ("ayni", "okunamadi"):
+            continue
+        t = datetime.date.fromisoformat(k["iso"])
+        if k["deger"] == {x: v for x, v in c.items() if x not in ("checked", "pts", "ids")} and \
+                t > (tarih(" ".join(c.get("checked", "").split()[:3])) or datetime.date.min):
+            c["checked"] = yaz(t)
+            nk += 1
+    return f"otomatik okuma ({o['tarih']}): {nf} fiyatın, {nk} kampanyanın doğrulama tarihi ilerledi"
+
+
+def bitenleri_cikar(veri):
+    """Son günü geçen kampanya yayında kalmasın (günlük kontrol çalışmasa bile)."""
+    bugun = datetime.date.today().isoformat()
+    biten = [c["id"] for c in veri["camps"] if c.get("until") and c["until"] < bugun]
+    veri["camps"] = [c for c in veri["camps"] if c["id"] not in biten]
+    return biten
+
+
 def epdk_listesi(depo, eski):
     """Mac'in yayınladığı EPDK listesi yeni ve yeterliyse stations'ı değiştir."""
     yol = os.path.join(depo, "kaynak", "epdk_stations.json")
@@ -140,6 +179,26 @@ if sys.argv[1] == "--istasyon":
     os.replace(tmp, yol)
     sys.exit(0)
 
+if sys.argv[1] == "--otomatik":
+    # GitHub'daki günlük okuma: yalnız depodaki veriyle çalışır, kaynak/otomatik.json'u uygular.
+    depo = sys.argv[2]
+    yol = os.path.join(depo, "data.json")
+    veri = json.load(open(yol, encoding="utf-8"))
+    print(otomatik_uygula(depo, veri))
+    print("elle doğrulanan:", ", ".join(elle_dogrulananlar(depo, veri)) or "yok")
+    print("3 günden eski, st=no yapılan:", ", ".join(bayatlari_isaretle(veri["psrc"])) or "yok")
+    print("süresi biten kampanya:", ", ".join(bitenleri_cikar(veri)) or "yok")
+    b = datetime.date.today()
+    veri["updated"], veri["updated_tr"] = b.isoformat(), f"{b.day} {AY[b.month - 1]} {b.year}"
+    p = json.load(open(os.path.join(depo, "prices.json"), encoding="utf-8"))
+    p["PRICE"], p["PSRC"] = veri["price"], veri["psrc"]
+    for ad, v, girinti in (("prices.json", p, 1), ("camps.json", veri["camps"], 1), ("data.json", veri, None)):
+        tmp = os.path.join(depo, ad + ".tmp")
+        with open(tmp, "w", encoding="utf-8") as f:
+            json.dump(v, f, ensure_ascii=False, indent=girinti, separators=None if girinti else (",", ":"))
+        os.replace(tmp, os.path.join(depo, ad))
+    sys.exit(0)
+
 bulut, depo = sys.argv[1], sys.argv[2]
 yeni = json.load(open(os.path.join(bulut, "data.json"), encoding="utf-8"))
 yol = os.path.join(depo, "data.json")
@@ -156,6 +215,7 @@ for k in ("v", "updated", "updated_tr", "camps", "price", "psrc", "marka"):
     if k in yeni:
         eski[k] = yeni[k]
 
+oto = otomatik_uygula(depo, eski)
 elle = elle_dogrulananlar(depo, eski)
 bayat = bayatlari_isaretle(eski["psrc"])
 epdk = epdk_listesi(depo, eski)
@@ -183,6 +243,7 @@ if os.path.exists(pj):
     json.dump(p, open(pj, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print("elle doğrulanan:", ", ".join(elle) or "yok")
 print("3 günden eski, st=no yapılan:", ", ".join(bayat) or "yok")
+print(oto)
 print(epdk)
 print(duz)
 print(f"tamam: {len(rows)} istasyon, {len(eski['camps'])} kampanya, güncelleme {eski.get('updated')}")
