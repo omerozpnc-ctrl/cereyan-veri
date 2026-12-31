@@ -151,6 +151,9 @@ def duzelt(depo, veri):
             nk += 1
         if r[0] in d.get("adres", {}):
             r = r[:5] + [d["adres"][r[0]]] + r[6:]
+        w = d.get("guc", {}).get(r[0])
+        if w and r[6] == w["eski"]:  # işletmeci kendi haritasında daha düşük DC gücü gösteriyor
+            r = r[:6] + [w["yeni"]] + r[7:]
         rows.append(r)
     # Gücü resmi kaynakta yazmayan DC istasyonlar (12. alan "DC"/"DC+AC") ayrı listede: 1.0.8 ve
     # öncesi bunları AC sanıp AC fiyatı gösterirdi; stations.ek'i yalnız 1.0.9 ve sonrası okur.

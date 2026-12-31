@@ -326,7 +326,7 @@ def main():
     cikti = {"_aciklama": "scripts/istasyon_denetle.py üretir; yayinla.py uygular. Elle değiştirme, istisnaları istasyon_elle.json'a yaz.",
              "tarih": datetime.date.today().isoformat(), "kaynaklar": [TRUGO, OTOPRIZ] + [v[0] for v in resmi_haritalar.KAYNAK.values()],
              "epdk": hashlib.md5(open(kay("epdk_stations.json"), "rb").read()).hexdigest(),
-             "konum": konum, "gizle": gizle, "ekle": ekle, "adres": {**adresler, **elle.get("adres", {})}, "ozel": ozel}
+             "konum": konum, "gizle": gizle, "ekle": ekle, "adres": {**adresler, **elle.get("adres", {})}, "ozel": ozel, "guc": elle.get("guc", {})}
     tmp = kay("istasyon_duzeltme.json.tmp")
     json.dump(cikti, open(tmp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     os.replace(tmp, kay("istasyon_duzeltme.json"))

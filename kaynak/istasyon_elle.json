@@ -1,5 +1,5 @@
 {
- "_aciklama": "İstasyon denetiminde elle doğrulananlar. konum/gizle: EPDK konumu 'eski' ile aynı kaldıkça uygulanır. ekle.satir: EPDK'da olmayan, işletmecinin resmi haritasında halka açık ve çalışan istasyon; 'kontrol' haritada son görüldüğü gün. Güç resmi kaynakta yoksa 6. ve 7. alan 0, 12. alan 'DC' ya da 'DC+AC': yayinla.py bunları stations.ek'e yazar (uygulama 1.0.9+).",
+ "_aciklama": "İstasyon denetiminde elle doğrulananlar. konum/gizle: EPDK konumu 'eski' ile aynı kaldıkça uygulanır. ekle.satir: EPDK'da olmayan, işletmecinin resmi haritasında halka açık ve çalışan istasyon; 'kontrol' haritada son görüldüğü gün. Güç resmi kaynakta yoksa 6. ve 7. alan 0, 12. alan 'DC' ya da 'DC+AC': yayinla.py bunları stations.ek'e yazar (uygulama 1.0.9+). guc: işletmecinin resmi haritası EPDK'dan düşük DC gücü gösteriyorsa; EPDK gücü 'eski' ile aynı kaldıkça uygulanır.",
  "konum_dogru": {
   "ŞRJ/23629": "Küre Petrol Ofisi: konum Kastamonu/Küre, istasyon adıyla uyumlu; EPDK'daki Diyarbakır adresi hatalı",
   "ŞRJ/24518": "Daday Sunpet: konum Kastamonu/Daday, istasyon adıyla uyumlu; EPDK'daki Diyarbakır adresi hatalı",
@@ -1121,6 +1121,83 @@
    "ŞRJ/23643": "sinirli",
    "ŞRJ/24159": "sinirli",
    "ŞRJ/24160": "sinirli"
+  }
+ },
+ "guc": {
+  "ŞRJ/16091": {
+   "eski": 300,
+   "yeni": 60,
+   "not": "ASTORŞARJ O204 BALIKESİR KUZEY İSTANBUL YÖNÜ: Astor resmi haritasında en yüksek soket gücü 60 kW (31.12.2026)"
+  },
+  "ŞRJ/16092": {
+   "eski": 180,
+   "yeni": 60,
+   "not": "ASTORŞARJ O204 BALIKESİR KUZEY İZMİR YÖNÜ: Astor resmi haritasında en yüksek soket gücü 60 kW (31.12.2026)"
+  },
+  "ŞRJ/16093": {
+   "eski": 300,
+   "yeni": 60,
+   "not": "ASTORŞARJ O86 BURSA KUZEY İSTANBUL YÖNÜ: Astor resmi haritasında en yüksek soket gücü 60 kW (31.12.2026)"
+  },
+  "ŞRJ/16094": {
+   "eski": 300,
+   "yeni": 60,
+   "not": "ASTORŞARJ O86 BURSA KUZEY İZMİR YÖNÜ: Astor resmi haritasında en yüksek soket gücü 60 kW (31.12.2026)"
+  },
+  "ŞRJ/16095": {
+   "eski": 300,
+   "yeni": 60,
+   "not": "ASTORŞARJ O135 KARACABEY İSTANBUL YÖNÜ: Astor resmi haritasında en yüksek soket gücü 60 kW (31.12.2026)"
+  },
+  "ŞRJ/16096": {
+   "eski": 300,
+   "yeni": 60,
+   "not": "ASTORŞARJ O135 KARACABEY İZMİR YÖNÜ: Astor resmi haritasında en yüksek soket gücü 60 kW (31.12.2026)"
+  },
+  "ŞRJ/17788": {
+   "eski": 300,
+   "yeni": 60,
+   "not": "ASTORŞARJ OKSİJEN 0122 MURATLI İSTANBUL YÖNÜ: Astor resmi haritasında en yüksek soket gücü 60 kW (31.12.2026)"
+  },
+  "ŞRJ/17789": {
+   "eski": 300,
+   "yeni": 60,
+   "not": "ASTORŞARJ OKSİJEN 0122 MURATLI İZMİR YÖNÜ: Astor resmi haritasında en yüksek soket gücü 60 kW (31.12.2026)"
+  },
+  "ŞRJ/20522": {
+   "eski": 400,
+   "yeni": 180,
+   "not": "ASTORŞARJ BANDIRMA AKARYAKIT: Astor resmi haritasında en yüksek soket gücü 180 kW (31.12.2026)"
+  },
+  "ŞRJ/10253": {
+   "eski": 360,
+   "yeni": 150,
+   "not": "Oksijen 122 İstanbul Yönü, Muratlı: Eşarj resmi haritasında en yüksek soket gücü 150 kW (31.12.2026)"
+  },
+  "ŞRJ/10254": {
+   "eski": 360,
+   "yeni": 150,
+   "not": "Oksijen 122 İzmir Yönü, Muratlı: Eşarj resmi haritasında en yüksek soket gücü 150 kW (31.12.2026)"
+  },
+  "ŞRJ/18038": {
+   "eski": 60,
+   "yeni": 30,
+   "not": "Carrefoursa, Kurtköy: Eşarj resmi haritasında en yüksek soket gücü 30 kW (31.12.2026)"
+  },
+  "ŞRJ/3798": {
+   "eski": 300,
+   "yeni": 180,
+   "not": "Borusan Oto Avcılar: Borenco resmi haritasında en yüksek soket gücü 180 kW (31.12.2026)"
+  },
+  "ŞRJ/9863": {
+   "eski": 100,
+   "yeni": 50,
+   "not": "Dudullu OSB, Kadosan Sosyal Tesis: Borenco resmi haritasında en yüksek soket gücü 50 kW (31.12.2026)"
+  },
+  "ŞRJ/6586": {
+   "eski": 90,
+   "yeni": 60,
+   "not": "Otojet - Anadolu Üniversitesi: Otojet resmi haritasında en yüksek soket gücü 60 kW (31.12.2026)"
   }
  }
 }
