@@ -1,38 +1,131 @@
 {
  "_": "Her kaynağın kampanya listesi. kampanya_kesif.js bunlara ve sitelerin site haritasına bakar. ipucu: haber/toplayıcı; yalnız ipucu verir, yayına asla buradan bilgi girmez.",
  "resmi": {
-  "Garanti BBVA": ["https://www.bonus.com.tr/kampanyalar"],
-  "Yapı Kredi": ["https://www.worldcard.com.tr/kampanyalar"],
-  "Akbank": ["https://www.axess.com.tr/axess/kampanya/8/450/kampanyalar", "https://www.akbank.com/kampanyalar"],
-  "İş Bankası": ["https://www.maximum.com.tr/kampanyalar", "https://www.maximiles.com.tr/kampanyalar"],
-  "Ziraat Bankası": ["https://www.bankkart.com.tr/kampanyalar"],
-  "Halkbank": ["https://www.paraf.com.tr/tr/kampanyalar.html"],
-  "VakıfBank": ["https://www.vakifkart.com.tr/kampanyalar"],
-  "QNB": ["https://www.qnbcard.com.tr/kampanyalar"],
-  "Enpara": ["https://www.enpara.com/kampanyalar"],
-  "DenizBank": ["https://www.denizkartim.com/kampanyalar"],
-  "TEB": ["https://www.teb.com.tr/"],
-  "ING": ["https://www.ing.com.tr/"],
-  "HSBC": ["https://www.hsbc.com.tr/"],
-  "Şekerbank": ["https://www.sekerbank.com.tr/kampanyalar"],
-  "Fibabanka": ["https://www.fibabanka.com.tr/kampanyalar"],
-  "Odeabank": ["https://www.odeabank.com.tr/kampanyalar"],
-  "Anadolubank": ["https://www.anadolubank.com.tr/kampanyalar"],
-  "ON Dijital": ["https://on.com.tr/"],
-  "Kuveyt Türk": ["https://saglamkart.kuveytturk.com.tr/kampanyalar", "https://milesandsmiles.kuveytturk.com.tr/kampanyalar"],
-  "Türkiye Finans": ["https://www.turkiyefinans.com.tr/tr-tr/kampanyalar/Sayfalar/default.aspx", "https://www.happycard.com.tr/kampanyalar"],
-  "Albaraka Türk": ["https://www.albaraka.com.tr/tr/kampanyalar"],
-  "Vakıf Katılım": ["https://www.vakifkatilim.com.tr/"],
-  "Ziraat Katılım": ["https://www.ziraatkatilim.com.tr/kampanyalar", "https://www.katilimbankkart.com.tr/kampanyalar"],
-  "Emlak Katılım": ["https://www.emlakkatilim.com.tr/tr/kampanyalar"],
-  "TROY": ["https://www.troyodeme.com/tr/bireysel/kampanya-ve-firsatlar"],
-  "TKPAY": ["https://tkpay.com/tr"],
-  "Papara": ["https://www.papara.com/kampanyalar"],
-  "Turkcell": ["https://www.turkcell.com.tr/kampanyalar"],
-  "Vodafone": ["https://www.vodafone.com.tr/kampanyalar"],
-  "Türk Telekom": ["https://bireysel.turktelekom.com.tr/"]
+  "Garanti BBVA": [
+   "https://www.bonus.com.tr/kampanyalar"
+  ],
+  "Yapı Kredi": [
+   "https://www.worldcard.com.tr/kampanyalar"
+  ],
+  "Akbank": [
+   "https://www.axess.com.tr/axess/kampanya/8/450/kampanyalar",
+   "https://www.akbank.com/kampanyalar"
+  ],
+  "İş Bankası": [
+   "https://www.maximum.com.tr/kampanyalar",
+   "https://www.maximiles.com.tr/kampanyalar"
+  ],
+  "Ziraat Bankası": [
+   "https://www.bankkart.com.tr/kampanyalar"
+  ],
+  "Halkbank": [
+   "https://www.paraf.com.tr/tr/kampanyalar.html"
+  ],
+  "VakıfBank": [
+   "https://www.vakifkart.com.tr/kampanyalar"
+  ],
+  "QNB": [
+   "https://www.qnbcard.com.tr/kampanyalar"
+  ],
+  "Enpara": [
+   "https://www.enpara.com/kampanyalar"
+  ],
+  "DenizBank": [
+   "https://www.denizkartim.com/kampanyalar"
+  ],
+  "TEB": [
+   "https://www.teb.com.tr/"
+  ],
+  "ING": [
+   "https://www.ing.com.tr/"
+  ],
+  "HSBC": [
+   "https://www.hsbc.com.tr/"
+  ],
+  "Şekerbank": [
+   "https://www.sekerbank.com.tr/kampanyalar"
+  ],
+  "Fibabanka": [
+   "https://www.fibabanka.com.tr/kampanyalar"
+  ],
+  "Odeabank": [
+   "https://www.odeabank.com.tr/kampanyalar"
+  ],
+  "Anadolubank": [
+   "https://www.anadolubank.com.tr/kampanyalar"
+  ],
+  "ON Dijital": [
+   "https://on.com.tr/"
+  ],
+  "Kuveyt Türk": [
+   "https://saglamkart.kuveytturk.com.tr/kampanyalar",
+   "https://milesandsmiles.kuveytturk.com.tr/kampanyalar"
+  ],
+  "Türkiye Finans": [
+   "https://www.turkiyefinans.com.tr/tr-tr/kampanyalar/Sayfalar/default.aspx",
+   "https://www.happycard.com.tr/kampanyalar"
+  ],
+  "Albaraka Türk": [
+   "https://www.albaraka.com.tr/tr/kampanyalar"
+  ],
+  "Vakıf Katılım": [
+   "https://www.vakifkatilim.com.tr/"
+  ],
+  "Ziraat Katılım": [
+   "https://www.ziraatkatilim.com.tr/kart-kampanyalari"
+  ],
+  "Emlak Katılım": [
+   "https://www.emlakkatilim.com.tr/tr/kampanyalar"
+  ],
+  "TROY": [
+   "https://www.troyodeme.com/tr/bireysel/kampanya-ve-firsatlar"
+  ],
+  "TKPAY": [
+   "https://tkpay.com/tr"
+  ],
+  "Papara": [
+   "https://www.papara.com/kampanyalar"
+  ],
+  "Turkcell": [
+   "https://www.turkcell.com.tr/kampanyalar"
+  ],
+  "Vodafone": [
+   "https://www.vodafone.com.tr/kampanyalar"
+  ],
+  "Türk Telekom": [
+   "https://bireysel.turktelekom.com.tr/"
+  ]
  },
  "ipucu": {
-  "kartavantaj.com": ["https://kartavantaj.com/kategori/elektrikli-arac-sarj", "https://kartavantaj.com/kategori/elektrikli-arac-sarj/sayfa/2"]
+  "kartavantaj.com": [
+   "https://kartavantaj.com/kategori/elektrikli-arac-sarj",
+   "https://kartavantaj.com/kategori/elektrikli-arac-sarj/sayfa/2"
+  ]
+ },
+ "ag": {
+  "WAT": [
+   "https://www.watmobilite.com/kampanyalar.html"
+  ],
+  "Otopriz": [
+   "https://otopriz.com.tr/kampanyalar"
+  ],
+  "Otowatt": [
+   "https://www.otowatt.com.tr/haberler"
+  ],
+  "ZES": [
+   "https://zes.net/tr/kampanyalar"
+  ],
+  "Oncharge": [
+   "https://www.oncharge.com.tr/kampanyalar"
+  ],
+  "Beefull": [
+   "https://beefull.com/kampanyalar/"
+  ],
+  "Trugo": [
+   "https://www.trugo.com.tr/"
+  ],
+  "Voltgo": [
+   "https://voltgo.com.tr/kampanyalar"
+  ]
  }
 }
