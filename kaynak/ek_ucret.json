@@ -1,0 +1,563 @@
+{
+ "_aciklama": "Şarj ağlarının kWh dışındaki ücretleri. Yalnız ağın resmi sitesinden okunur; tahmin yazılmaz. st: var (tutar belli) | belirsiz (alınabiliyor, tutar sitede yok) | yok (resmi site alınmadığını yazıyor) | bilinmiyor. bas: [AC, DC] şarj bittikten kaç dakika sonra başlar. Listede olmayan ağ uygulamada 'bilgi yok' görünür.",
+ "genel": {
+  "basla": "Şarj başlatma ya da bağlanma ücreti alınması yönetmelikle yasak.",
+  "rez": "Rezervasyon ücreti alınırsa, şarj yapılınca iade edilir.",
+  "url": "https://www.resmigazete.gov.tr/eskiler/2026/03/20260323-4.htm",
+  "kaynak": "Şarj Hizmeti Yönetmeliği m. 25",
+  "d": "1 Oca 2027"
+ },
+ "ag": {
+  "ZES": {
+   "st": "var",
+   "url": "zes.net/tr/fiyatlandirma",
+   "d": "1 Oca 2027",
+   "bas": [
+    15,
+    15
+   ],
+   "ac": "15 dk sonra 150 ₺, 30 dk sonra 300 ₺, 45 dk sonra 450 ₺, 60 dk sonra 500 ₺",
+   "dc": "15 dk sonra 150 ₺, 30 dk sonra 300 ₺, 45 dk sonra 450 ₺, 60 dk sonra 500 ₺",
+   "rez": "Rezervasyon kullanılmaz ve iptal edilmezse ek ücret uygulanır; tutarı sitede yazmıyor."
+  },
+  "Eşarj": {
+   "st": "var",
+   "url": "esarj.com/fiyatlandirma",
+   "d": "1 Oca 2027",
+   "bas": [
+    15,
+    15
+   ],
+   "ac": "15–30 dk 100 ₺, 30–45 dk 150 ₺, 45–60 dk 200 ₺, 60–120 dk 300 ₺; 120 dakikadan sonra her 60 dk için 100 ₺",
+   "dc": "15–30 dk 150 ₺, 30–45 dk 250 ₺, 45–60 dk 400 ₺, 60–120 dk 600 ₺; 120 dakikadan sonra her 60 dk için 100 ₺",
+   "max": "Bir şarj için AC'de 2.500 ₺, DC'de 2.800 ₺"
+  },
+  "Otopriz": {
+   "st": "var",
+   "url": "otopriz.com.tr/uyelik-ve-tarifeler",
+   "d": "1 Oca 2027",
+   "bas": [
+    15,
+    15
+   ],
+   "ac": "5 ₺/dk",
+   "dc": "5 ₺/dk"
+  },
+  "Dicle Kök": {
+   "st": "var",
+   "url": "otopriz.com.tr/uyelik-ve-tarifeler",
+   "d": "1 Oca 2027",
+   "bas": [
+    15,
+    15
+   ],
+   "ac": "5 ₺/dk",
+   "dc": "5 ₺/dk"
+  },
+  "Voltrun": {
+   "st": "var",
+   "url": "voltrun.com/tr/tarifeler",
+   "d": "1 Oca 2027",
+   "bas": [
+    10,
+    10
+   ],
+   "ac": "1,50 ₺/dk",
+   "dc": "5 ₺/dk",
+   "nt": "İstasyona ve süreye göre değişebilir; istasyonun ücreti Voltrun haritasında yazar."
+  },
+  "Otojet": {
+   "st": "var",
+   "url": "oto-jet.com.tr/fiyatlarimiz",
+   "d": "1 Oca 2027",
+   "bas": [
+    30,
+    15
+   ],
+   "ac": "3 ₺/dk",
+   "dc": "5 ₺/dk",
+   "nt": "Otojet bu ücreti seçili istasyonlarında uyguluyor."
+  },
+  "Astor": {
+   "st": "yok",
+   "url": "astorsarj.com.tr",
+   "d": "1 Oca 2027",
+   "nt": "Resmi sitede AC ve DC için 0,00 ₺/dk yazıyor."
+  },
+  "Kalyon": {
+   "st": "yok",
+   "url": "oncharge.com.tr/fiyatlar",
+   "d": "1 Oca 2027",
+   "nt": "Resmi site: şarj bittikten sonra bekleme için şu an ücret alınmıyor."
+  },
+  "Volnet Enerji": {
+   "st": "yok",
+   "url": "volti.com/elektrikli-arac-sarj-fiyatlari",
+   "d": "1 Oca 2027",
+   "nt": "Resmi site: istasyonlarda işgaliye ücreti uygulanmıyor."
+  },
+  "D-Charge": {
+   "st": "var",
+   "url": "dcharge.com.tr/tarifeler",
+   "d": "1 Oca 2027",
+   "bas": [
+    15,
+    15
+   ],
+   "ac": "her 15 dk için 150 ₺",
+   "dc": "her 15 dk için 150 ₺",
+   "max": "60 dakikadan sonra ilave ücret alınmaz"
+  },
+  "Tunçmatik": {
+   "st": "var",
+   "url": "tuncmatikcharge.com/fiyatlar",
+   "d": "1 Oca 2027",
+   "bas": [
+    15,
+    15
+   ],
+   "ac": "4 ₺/dk",
+   "dc": "10 ₺/dk"
+  },
+  "Beefull": {
+   "st": "var",
+   "url": "beefull.com/tarifeler/elektrikli-arac-tarifesi",
+   "d": "1 Oca 2027",
+   "bas": [
+    60,
+    15
+   ],
+   "ac": "60 dk sonra 150 ₺, 120 dk sonra 300 ₺, 180 dk sonra 450 ₺, 240 dk sonra 500 ₺",
+   "dc": "15 dk sonra 150 ₺, 30 dk sonra 300 ₺, 45 dk sonra 450 ₺, 60 dk sonra 600 ₺"
+  },
+  "Aksa": {
+   "st": "var",
+   "url": "aksasarj.com.tr/tr/ucretler",
+   "d": "1 Oca 2027",
+   "bas": [
+    null,
+    15
+   ],
+   "dc": "10 ₺/dk",
+   "nt": "Resmi sitede yalnız DC tutarı yazıyor. Soketin ücreti Aksa Şarj uygulamasında şarj başlatma ekranında görünür."
+  },
+  "Mionti Enerji": {
+   "st": "var",
+   "url": "toger.co/pricing",
+   "d": "1 Oca 2027",
+   "bas": [
+    15,
+    15
+   ],
+   "ac": "5 ₺/dk",
+   "dc": "5 ₺/dk",
+   "max": "450 ₺"
+  },
+  "Şarjon Yenilenebilir": {
+   "st": "var",
+   "url": "sarjon.com.tr/fiyatlar",
+   "d": "1 Oca 2027",
+   "bas": [
+    15,
+    15
+   ],
+   "ac": "2 ₺/dk",
+   "dc": "2 ₺/dk",
+   "muaf": "AC şarjda 22.00–08.00 arası"
+  },
+  "Cw Enerji": {
+   "st": "belirsiz",
+   "url": "cv-charging.com/tr/arac-sarj-tarifeleri",
+   "d": "1 Oca 2027",
+   "bas": [
+    5,
+    5
+   ],
+   "nt": "Dakika başına ücret istasyona göre değişir; tutar CV Charging'in istasyon sayfasında yazar.",
+   "rez": "İstasyon ayırtılırsa ek blokaj ücreti alınabilir; tutar istasyona göre değişir."
+  },
+  "Tora Teknik": {
+   "st": "belirsiz",
+   "url": "torasarj.com/fiyatlar",
+   "d": "1 Oca 2027",
+   "nt": "Ücret uygulanacaksa tutarı şarj başlarken Tora Şarj uygulamasında bildirilir.",
+   "park": "AVM, otopark ve iş merkezlerinde otopark ücretini işletmeci ayrıca alabilir.",
+   "rez": "Rezervasyon süresinde şarj başlatılmazsa bedel alınabilir; tutar rezervasyon sırasında bildirilir."
+  },
+  "Ayhan Teknoloji": {
+   "st": "var",
+   "url": "aostechnology.com.tr",
+   "d": "1 Oca 2027",
+   "bas": [
+    15,
+    15
+   ],
+   "ac": "5 ₺/dk",
+   "dc": "5 ₺/dk",
+   "rez": "Rezervasyon kullanılmaz ve iptal edilmezse ek ücret uygulanır; tutarı sitede yazmıyor."
+  },
+  "Neva İç": {
+   "st": "var",
+   "url": "nevasarj.com/sayfalar/istasyonlarimiz/arac-sarj-ac-dc-kwh-fiyat-tarifeleri.html",
+   "d": "1 Oca 2027",
+   "bas": [
+    15,
+    15
+   ],
+   "ac": "10 ₺/dk",
+   "dc": "10 ₺/dk",
+   "max": "1.000 ₺"
+  },
+  "Santa Solar": {
+   "st": "var",
+   "url": "wattreise.com/tr/fiyatlar",
+   "d": "1 Oca 2027",
+   "bas": [
+    30,
+    30
+   ],
+   "ac": "31–60 dk 100 ₺, 61–120 dk 200 ₺, 121 dk ve sonrası 300 ₺",
+   "dc": "31–60 dk 100 ₺, 61–120 dk 200 ₺, 121 dk ve sonrası 300 ₺"
+  },
+  "Özka Enerji": {
+   "st": "var",
+   "url": "pleco.com.tr/tr/ucretler",
+   "d": "1 Oca 2027",
+   "bas": [
+    30,
+    30
+   ],
+   "ac": "2 ₺/dk",
+   "dc": "2 ₺/dk",
+   "max": "500 ₺",
+   "nt": "Site içindeki istasyonlarda uygulanmıyor."
+  },
+  "Spur Enerji": {
+   "st": "var",
+   "url": "carbonage.net",
+   "d": "1 Oca 2027",
+   "bas": [
+    30,
+    30
+   ],
+   "ac": "1,50 ₺/dk",
+   "dc": "1,50 ₺/dk",
+   "max": "500 ₺"
+  },
+  "Avel Enerji": {
+   "st": "var",
+   "url": "avrupasarj.com",
+   "d": "1 Oca 2027",
+   "bas": [
+    15,
+    15
+   ],
+   "ac": "5 ₺/dk",
+   "dc": "5 ₺/dk",
+   "max": "En fazla 4 saat ücretlendirilir"
+  },
+  "360 Enerji": {
+   "st": "var",
+   "url": "sarj.360enerji.com.tr/tarifeler",
+   "d": "1 Oca 2027",
+   "bas": [
+    30,
+    30
+   ],
+   "ac": "3 ₺/dk",
+   "dc": "3 ₺/dk"
+  },
+  "Global İnovatif": {
+   "st": "var",
+   "url": "econ.net.tr/fiyat-tarifeleri",
+   "d": "1 Oca 2027",
+   "ac": "5 ₺/dk",
+   "dc": "5 ₺/dk"
+  },
+  "Tedy Enerji": {
+   "st": "var",
+   "url": "gotedygo.com/fiyatarifeleri",
+   "d": "1 Oca 2027",
+   "ac": "0,50 ₺/dk",
+   "dc": "0,50 ₺/dk"
+  },
+  "Manas İplik": {
+   "st": "var",
+   "url": "mycharge.com.tr/sarj-istasyonu-fiyatlari",
+   "d": "1 Oca 2027",
+   "bas": [
+    5,
+    5
+   ],
+   "ac": "1 ₺/dk",
+   "dc": "5 ₺/dk",
+   "nt": "İstasyona özel bedel MyCharge uygulamasında yazar.",
+   "rez": "Blokaj (rezervasyon): AC 1 ₺/dk, DC 5 ₺/dk."
+  },
+  "Bladeco Alüminyum": {
+   "st": "var",
+   "url": "bladeco.com.tr/tarifeler",
+   "d": "1 Oca 2027",
+   "bas": [
+    15,
+    15
+   ],
+   "ac": "6 ₺/dk",
+   "dc": "12 ₺/dk",
+   "max": "AC'de 600 ₺, DC'de 1.200 ₺",
+   "muaf": "00.00–06.00 arası"
+  },
+  "Gioev Şarj": {
+   "st": "var",
+   "url": "gioev.com/fiyatlandirma",
+   "d": "1 Oca 2027",
+   "bas": [
+    10,
+    10
+   ],
+   "ac": "5 ₺/dk",
+   "dc": "5 ₺/dk",
+   "nt": "10 dakika aşılırsa beklenen sürenin tamamı ücretlendirilir."
+  },
+  "Gs Mar": {
+   "st": "var",
+   "url": "gsmcharge.com.tr/fiyatlar",
+   "d": "1 Oca 2027",
+   "ac": "2 ₺/dk",
+   "dc": "2 ₺/dk"
+  },
+  "Form Elektrik": {
+   "st": "var",
+   "url": "epsis.net/elektrikli-arac-sarj-tarifeleri",
+   "d": "1 Oca 2027",
+   "bas": [
+    15,
+    15
+   ],
+   "ac": "2 ₺/dk",
+   "dc": "5 ₺/dk",
+   "max": "600 ₺",
+   "muaf": "01.00–09.00 arası"
+  },
+  "Hes Group": {
+   "st": "var",
+   "url": "ekosarj.com/sarj-agi-tarifeleri",
+   "d": "1 Oca 2027",
+   "bas": [
+    15,
+    15
+   ],
+   "ac": "2,50 ₺/dk",
+   "dc": "2,50 ₺/dk"
+  },
+  "Karakuşlar Hali": {
+   "st": "var",
+   "url": "sarjstop.com.tr/tarifeler",
+   "d": "1 Oca 2027",
+   "bas": [
+    15,
+    15
+   ],
+   "ac": "15 dk sonra 100 ₺, 30 dk sonra 150 ₺, 45 dk sonra 200 ₺, 60 dk sonra 250 ₺",
+   "dc": "15 dk sonra 100 ₺, 30 dk sonra 150 ₺, 45 dk sonra 200 ₺, 60 dk sonra 250 ₺"
+  },
+  "Çelikler Global": {
+   "st": "var",
+   "url": "celiklerenerji.com/ucretler",
+   "d": "1 Oca 2027",
+   "bas": [
+    15,
+    15
+   ],
+   "ac": "2 ₺/dk",
+   "dc": "2 ₺/dk"
+  },
+  "Evcil Yatirim": {
+   "st": "var",
+   "url": "evccharge.com",
+   "d": "1 Oca 2027",
+   "bas": [
+    15,
+    15
+   ],
+   "ac": "2 ₺/dk",
+   "dc": "5 ₺/dk",
+   "max": "600 ₺",
+   "nt": "15 dakika aşılırsa ücret, şarjın bittiği andan itibaren hesaplanır."
+  },
+  "Beyttürk Enerji": {
+   "st": "var",
+   "url": "fixcharge.io/fiyatlar",
+   "d": "1 Oca 2027",
+   "bas": [
+    20,
+    20
+   ],
+   "ac": "100 ₺ sabit + 5 ₺/dk",
+   "dc": "100 ₺ sabit + 5 ₺/dk"
+  },
+  "Solar Araç": {
+   "st": "var",
+   "url": "solarsarj.org/fiyatlar",
+   "d": "1 Oca 2027",
+   "bas": [
+    15,
+    15
+   ],
+   "ac": "10 ₺/dk",
+   "dc": "10 ₺/dk"
+  },
+  "Gezcar Turizm": {
+   "st": "var",
+   "url": "gezcarenerji.com/fiyatlarimiz",
+   "d": "1 Oca 2027",
+   "ac": "3 ₺/dk",
+   "dc": "3 ₺/dk"
+  },
+  "Şarjlan Teknoloji": {
+   "st": "var",
+   "url": "sarjlan.com/fiyatlandirma",
+   "d": "1 Oca 2027",
+   "bas": [
+    15,
+    15
+   ],
+   "ac": "15 dk sonra 15 ₺, 30 dk sonra 30 ₺, 45 dk sonra 45 ₺, 60 dk sonra 50 ₺",
+   "dc": "15 dk sonra 15 ₺, 30 dk sonra 30 ₺, 45 dk sonra 45 ₺, 60 dk sonra 50 ₺",
+   "rez": "Rezervasyon iptal edilmeden kullanılmazsa DC'de 200 ₺, AC'de 50 ₺."
+  },
+  "Artaş Enerji": {
+   "st": "var",
+   "url": "efish.com.tr/tr/fiyatlandirma",
+   "d": "1 Oca 2027",
+   "ac": "5 ₺/dk",
+   "dc": "10 ₺/dk"
+  },
+  "Tayran Grup": {
+   "st": "var",
+   "url": "sarjtak.com/fiyat-tarifesi",
+   "d": "1 Oca 2027",
+   "ac": "3 ₺/dk",
+   "dc": "3 ₺/dk",
+   "nt": "Tarife sayfası ücretin şarj biter bitmez başladığını, sözleşmesi ilk 15 dakikanın ücretsiz olduğunu yazıyor."
+  },
+  "Greenleaf Yenilenebilir": {
+   "st": "var",
+   "url": "acropolsarj.com",
+   "d": "1 Oca 2027",
+   "bas": [
+    45,
+    30
+   ],
+   "ac": "2 ₺/dk",
+   "dc": "5 ₺/dk",
+   "nt": "İstasyona göre değişebilir."
+  },
+  "Pgd Enerji": {
+   "st": "var",
+   "url": "pgdenergy.com/fiyatlandirma",
+   "d": "1 Oca 2027",
+   "bas": [
+    15,
+    15
+   ],
+   "ac": "15 dk sonra 150 ₺, 30 dk sonra 300 ₺, 45 dk sonra 450 ₺, 60 dk sonra 600 ₺",
+   "dc": "15 dk sonra 150 ₺, 30 dk sonra 300 ₺, 45 dk sonra 450 ₺, 60 dk sonra 600 ₺",
+   "rez": "Rezervasyon kullanılmaz ve iptal edilmezse ek ücret uygulanır; tutarı sitede yazmıyor."
+  },
+  "Obişarj Elektrikli": {
+   "st": "belirsiz",
+   "url": "obisarj.com/tarifeler",
+   "d": "1 Oca 2027",
+   "bas": [
+    15,
+    15
+   ]
+  },
+  "Er Elektronik": {
+   "st": "belirsiz",
+   "url": "geldol.com/tarifelerimiz",
+   "d": "1 Oca 2027",
+   "bas": [
+    45,
+    45
+   ],
+   "nt": "Dakika başına ücret süreye ve istasyona göre değişir."
+  },
+  "Yeni Sürdürülebilir": {
+   "st": "belirsiz",
+   "url": "ecojet.com.tr/tr/uyelik-sozlesmesi",
+   "d": "1 Oca 2027",
+   "bas": [
+    20,
+    20
+   ],
+   "nt": "Dakika başına tutar Ecojet uygulamasında yazar."
+  },
+  "Solargize": {
+   "st": "belirsiz",
+   "url": "solargize.com.tr/solargize-uyelik-sozlesmesi",
+   "d": "1 Oca 2027",
+   "nt": "Üyelik sözleşmesi: park yeri boşaltılmazsa her 5 dakika için 1 kW kullanım bedeli yansıtılabilir."
+  },
+  "Eka Enerji": {
+   "st": "belirsiz",
+   "url": "ekaenerjiteknoloji.com.tr/uyelik-sozlesmesi",
+   "d": "1 Oca 2027",
+   "nt": "Üyelik sözleşmesi: araç şarj bitince hemen çekilmezse ek bedel ya da park ücreti alınabilir."
+  },
+  "Köfteci Yusuf": {
+   "st": "belirsiz",
+   "url": "kofteciyusufsarj.com/fiyat",
+   "d": "1 Oca 2027"
+  },
+  "Maksem Elektro": {
+   "st": "belirsiz",
+   "url": "mkssarj.com/tarife",
+   "d": "1 Oca 2027"
+  },
+  "Stl Solar": {
+   "st": "belirsiz",
+   "url": "evsolt.com/fiyat-tarifemiz",
+   "d": "1 Oca 2027"
+  },
+  "Wattarya Enerji": {
+   "st": "belirsiz",
+   "url": "wattarya.com/tarifeler",
+   "d": "1 Oca 2027"
+  },
+  "White Rose": {
+   "st": "belirsiz",
+   "url": "powersarj.com/fiyatlandirma",
+   "d": "1 Oca 2027"
+  },
+  "Cns Solar": {
+   "st": "belirsiz",
+   "url": "cnssolarsarj.com/tarife.php",
+   "d": "1 Oca 2027"
+  },
+  "Ekos Mobilite": {
+   "st": "belirsiz",
+   "url": "ekosmobility.com/fiyatlandirma",
+   "d": "1 Oca 2027"
+  },
+  "Tcdd Teknik": {
+   "st": "belirsiz",
+   "url": "usarj.com.tr/fiyat-tarifesi",
+   "d": "1 Oca 2027",
+   "nt": "İstasyona göre 0–1 ₺; istasyonun tutarı U-Şarj tarife sayfasında yazar."
+  },
+  "Tesla": {
+   "st": "var",
+   "url": "tesla.com/tr_TR/findus/list/superchargers/Turkey",
+   "d": "31 Ara 2026",
+   "dc": "en fazla 20 ₺/dk"
+  },
+  "Trugo": {
+   "st": "bilinmiyor",
+   "url": "trugo.com.tr/price",
+   "d": "1 Oca 2027",
+   "nt": "Resmi fiyat sayfası otopark bedelinden söz ediyor ama tutar yazmıyor."
+  }
+ }
+}

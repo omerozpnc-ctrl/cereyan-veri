@@ -60,10 +60,16 @@ def main():
         # Seçili istasyon listeleri ayrı betikle yenilenir; burada yalnız koşullara bakılır.
         deger = {x: v for x, v in c.items() if x not in ("checked", "pts", "ids")}
         out["kampanya"][ad] = karsilastir(eski.get("kampanya", {}).get(ad), o, "l", deger, iso(c.get("checked")), bugun)
+    # Kart dışı ücretler (işgal, bekleme): kaynak/ek_ucret.json, doğrulama tarihi d
+    ek = json.load(open(os.path.join(depo, "kaynak", "ek_ucret.json"), encoding="utf-8"))["ag"]
+    out["ek"] = {}
+    for ad, o in okuma.get("ek", {}).items():
+        deger = {x: v for x, v in ek[ad].items() if x != "d"}
+        out["ek"][ad] = karsilastir(eski.get("ek", {}).get(ad), o, "l", deger, iso(ek[ad].get("d")), bugun)
     with open(yol + ".tmp", "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
     os.replace(yol + ".tmp", yol)
-    for tur in ("fiyat", "kampanya"):
+    for tur in ("fiyat", "kampanya", "ek"):
         for d in ("ayni", "degisti", "fiyat_yok", "okunamadi"):
             ad = [a for a, k in out[tur].items() if k["durum"] == d]
             print(f"{tur} {d}: {len(ad)}" + ("" if d == "ayni" else " " + ", ".join(ad)))
