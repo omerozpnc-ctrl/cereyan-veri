@@ -67,6 +67,9 @@ const donem = t => [...new Set((kucuk(t).match(new RegExp(`\\d{1,2}(?:\\s*(?:${A
     // Liste ve kategori sayfaları (altında başka sayfa olan) ile biten kampanyalar aday değildir.
     const ust = new Set(urls.map(duz)); for (const k of M.keys()) for (let i = k.indexOf('/', 9); (i = k.indexOf('/', i + 1)) > 0;) ust.add(k.slice(0, i));
     for (const k of [...M.keys()]) if (ust.has(k) || /biten|arsiv|archive|\/sektor\/|\/sayfa\/|[?&]page=/i.test(k)) M.delete(k);
+    // Şarj ağının sitesinde her sayfa şarjdan söz eder: yalnız kampanya/haber sayfalarına bak.
+    if ((KAYNAK.ag || {})[ad]) for (const k of [...M.keys()]) if (!/\/(kampanya|haber|blog|news|duyuru)[^/]*\/./i.test(new URL(k).pathname + '/')) M.delete(k);
+    if (!M.size && !hata.length) hata.push('liste boş ya da engelli');
     const iliskili = ([u, t]) => LINK.test(new URL(u).pathname) || SARJ.test(kucuk(t));
     const eskiAday = new Set(Object.values(eski.aday || {}).filter(a => a.kaynak === ad).map(a => a.url));
     const hepsi = [...M], once = hepsi.filter(iliskili).map(x => x[0]);
@@ -92,7 +95,7 @@ const donem = t => [...new Set((kucuk(t).match(new RegExp(`\\d{1,2}(?:\\s*(?:${A
   const yalniz = (process.env.YALNIZ || '').split(',').filter(Boolean);
   const islenecek = Object.entries({...KAYNAK.resmi, ...KAYNAK.ag}).filter(x => !yalniz.length || yalniz.includes(x[0]));
   // Donan kaynak bütün işi bekletmesin.
-  await sinirli(islenecek, 6, x => { let z; return Promise.race([tara(x), new Promise(r => { z = setTimeout(() => { out.kaynak[x[0]] = {hata: ['zaman aşımı']}; out.gorulen[x[0]] = (eski.gorulen || {})[x[0]] || []; for (const [k, a] of Object.entries(eski.aday || {})) if (a.kaynak === x[0]) out.aday[k] = a; r(); }, 240000); })]).finally(() => clearTimeout(z)); });
+  await sinirli(islenecek, 6, x => { let z; return Promise.race([tara(x), new Promise(r => { z = setTimeout(() => { out.kaynak[x[0]] = {hata: ['zaman aşımı']}; out.gorulen[x[0]] = (eski.gorulen || {})[x[0]] || []; for (const [k, a] of Object.entries(eski.aday || {})) if (a.kaynak === x[0]) out.aday[k] = a; r(); }, 360000); })]).finally(() => clearTimeout(z)); });
   for (const [ad, urls] of Object.entries(KAYNAK.ipucu)) for (const u of urls) { const r = await liste(u).catch(() => ({l: []}));
     for (const [h, t] of r.l || []) if (/\/kampanya\//.test(h) && t) { const e = (eski.ipucu || {})[duz(h)]; out.ipucu[duz(h)] = {baslik: t, ilk: e ? e.ilk : simdi.toISOString()}; } }
   const bitti = k => { const y = [...k.matchAll(/20\d\d/g)].map(m => +m[0]); return y.length && Math.max(...y) < +bugun.slice(0, 4); };
