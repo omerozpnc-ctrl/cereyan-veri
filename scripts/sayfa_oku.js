@@ -1,6 +1,7 @@
 // Resmi fiyat ve kampanya sayfalarını tarayıcıda okur; sayfadaki fiyat kümesini / kampanya satırlarını çıkarır.
 // Kullanım: node scripts/sayfa_oku.js <depo> <cikti.json>
 // Çıktı: {"fiyat": {ağ: {"s": [8.99, 10.9]} | {"hata": "..."}}, "kampanya": {id: {"l": ["satır", ...]} | {"hata": "..."}}}
+//        "ek": {ağ: {"l": [...]}} — işgal/bekleme ücreti satırları (kaynak/ek_ucret.json'daki sayfalar)
 // Engel, insan kontrolü ya da sertifika hatası veren site AŞILMAZ; "hata" yazılır.
 const {chromium} = require('playwright'), fs = require('fs');
 const [depo, cikti] = process.argv.slice(2);
@@ -9,6 +10,11 @@ const elle = Object.keys(JSON.parse(fs.readFileSync(depo + '/dogrulama.json')));
 const is = [], ISCI = +process.env.ISCI || 6, YALNIZ = (process.env.YALNIZ || '').split(',').filter(Boolean);
 for (const [ad, k] of Object.entries(P.PSRC))
   if (k.url && k.st !== 'user' && !k.kaynak && !elle.includes(ad)) is.push({tur: 'fiyat', ad, url: 'https://' + k.url});
+const EK = JSON.parse(fs.readFileSync(depo + '/kaynak/ek_ucret.json')).ag, yalin = u => u.replace(/^(https?:\/\/)?(www\.)?/, '').split('#')[0].replace(/\/$/, '');
+// Ek ücret fiyat sayfasındaysa aynı okumadan çıkarılır; başka sayfadaysa o sayfa ayrıca açılır.
+const ekAyni = ad => EK[ad] && P.PSRC[ad] && yalin(EK[ad].url) === yalin(P.PSRC[ad].url);
+for (const [ad, k] of Object.entries(EK))
+  if (k.st !== 'bilinmiyor' && ad !== 'Tesla' && !elle.includes(ad) && !(ekAyni(ad) && is.some(x => x.ad === ad))) is.push({tur: 'ek', ad, url: 'https://' + k.url});
 for (const c of C) if (c.url) is.push({tur: 'kampanya', ad: c.id, url: c.url});
 
 const PARA = '(?:₺|TL|TRY|kr)', SAYI = '(\\d{1,2}(?:[.,]\\d{1,2})?)(?![\\d.,]*\\d)';
@@ -21,12 +27,19 @@ function fiyatlar(t) {
 }
 const satirlar = t => [...new Set(t.split('\n').map(x => x.replace(/\s+/g, ' ').trim()).filter(x => x.length > 40 && !/çerez|cookie/i.test(x)))];
 
+// İşgal/bekleme ücreti satırları. Tablo hücresi gibi kısa satır, önceki ve sonraki satırla birlikte alınır.
+const EKRE = /işgal|İşgal|İŞGAL|[Dd]akika|DAKİKA|\bdk\b|bekleme ücret|[Pp]ark ücret|ek ücret|ilave/;
+function ekSatir(t) {
+  const L = t.split('\n').map(x => x.replace(/\s+/g, ' ').trim()).filter(Boolean), s = new Set();
+  L.forEach((x, i) => { if (EKRE.test(x) || /^(AC|DC) ?(\d+ ?(TL|₺) ?){2,}/.test(x)) s.add(x.length < 30 ? [L[i - 1], x, L[i + 1]].filter(Boolean).map(y => y.slice(0, 120)).join(' ¦ ') : x.slice(0, 600)); });
+  return [...s];
+}
 if (YALNIZ.length) is.splice(0, is.length, ...is.filter(x => YALNIZ.includes(x.ad)));  // deneme için
 
 (async () => {
-  const out = {fiyat: {}, kampanya: {}};
+  const out = {fiyat: {}, kampanya: {}, ek: {}};
   // Her işçinin kendi tarayıcısı var: biri çökerse yalnız o sayfa etkilenir, tarayıcı yeniden açılır.
-  async function oku(isci, {tur, url}) {
+  async function oku(isci, {tur, ad, url}) {
     let p;
     try {
       if (!isci.b || !isci.b.isConnected() || ++isci.n > 12) {
@@ -44,6 +57,8 @@ if (YALNIZ.length) is.splice(0, is.length, ...is.filter(x => YALNIZ.includes(x.a
       await p.waitForTimeout(2500);
       let t = await p.innerText('body');
       if (tur === 'kampanya') { const l = satirlar(t); return l.length ? {l} : {hata: 'boş sayfa'}; }
+      if (tur === 'ek') { const l = ekSatir(t); return l.length ? {l} : {hata: 'ek ücret görünmüyor'}; }
+      if (ekAyni(ad)) { const l = ekSatir(t); out.ek[ad] = l.length ? {l} : {hata: 'ek ücret görünmüyor'}; }
       t = t.replace(/(₺\s*\n\s*\d{1,2})\s*\n\s*(\d{2})(?=\s*\n)/g, '$1,$2');  // kuruşu ayrı satıra yazan siteler
       t += '\n' + await p.evaluate(() => [...document.querySelectorAll('[aria-label]')].map(e => e.getAttribute('aria-label')).map(x => /^\d{1,2}[.,]\d{1,2}$/.test(x) ? x + ' ₺' : x).join('\n'));
       const s = fiyatlar(t.replace(/\s+/g, ' '));
@@ -64,6 +79,7 @@ if (YALNIZ.length) is.splice(0, is.length, ...is.filter(x => YALNIZ.includes(x.a
   await tur(is);
   // Açılmayanı bir kez daha dene; bazı siteler yalnız www'li adreste çalışıyor.
   await tur(is.filter(x => out[x.tur][x.ad].hata).map(x => ({...x, url: x.url.replace(/^https:\/\/(?!www\.)([^/.]+\.com(?:\.tr)?(?:\/|$))/, 'https://www.$1')})));
+  for (const ad of Object.keys(EK)) if (ekAyni(ad) && !out.ek[ad] && out.fiyat[ad]) out.ek[ad] = {hata: out.fiyat[ad].hata || 'okunamadı'};
   fs.writeFileSync(cikti, JSON.stringify(out, null, 1));
   for (const k in out) { const v = Object.values(out[k]); console.log(k, 'okunan', v.filter(x => !x.hata).length, '/', v.length); }
   process.exit(0);

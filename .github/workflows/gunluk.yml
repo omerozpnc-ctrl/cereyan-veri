@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
   push:
     branches: ["claude/**"]  # dalda yalnız okuma denemesi; yayınlamaz
-    paths: [.github/workflows/gunluk.yml, scripts/sayfa_oku.js, scripts/otomatik.py]
+    paths: [.github/workflows/gunluk.yml, scripts/sayfa_oku.js, scripts/otomatik.py, kaynak/ek_ucret.json]
 permissions:
   contents: write
   pages: write

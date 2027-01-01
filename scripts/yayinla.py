@@ -88,6 +88,27 @@ def otomatik_uygula(depo, veri):
     return f"otomatik okuma ({o['tarih']}): {nf} fiyatın, {nk} kampanyanın doğrulama tarihi ilerledi"
 
 
+def ek_ucret(depo, veri):
+    """kaynak/ek_ucret.json'u (işgal, bekleme, rezervasyon ücretleri) data.json'a koy.
+
+    Sayfa değişmediyse doğrulama tarihi otomatik okumadan ilerler. Tutar hiçbir zaman kendiliğinden değişmez.
+    """
+    yol = os.path.join(depo, "kaynak", "ek_ucret.json")
+    if not os.path.exists(yol):
+        return "ek ücret dosyası yok"
+    k = json.load(open(yol, encoding="utf-8"))
+    oyol = os.path.join(depo, "kaynak", "otomatik.json")
+    oto = json.load(open(oyol, encoding="utf-8")).get("ek", {}) if os.path.exists(oyol) else {}
+    for ad, x in k["ag"].items():
+        o = oto.get(ad)
+        if o and o.get("iso") and o["durum"] in ("ayni", "okunamadi") and o["deger"] == {a: v for a, v in x.items() if a != "d"}:
+            t = datetime.date.fromisoformat(o["iso"])
+            if t > (tarih(x["d"]) or datetime.date.min):
+                x["d"] = f"{t.day} {AY[t.month - 1]} {t.year}"
+    veri["ekucret"] = {"genel": k["genel"], "ag": k["ag"]}
+    return f"ek ücret: {len(k['ag'])} ağ"
+
+
 def bitenleri_cikar(veri):
     """Son günü geçen kampanya yayında kalmasın (günlük kontrol çalışmasa bile)."""
     bugun = datetime.date.today().isoformat()
@@ -188,6 +209,7 @@ if sys.argv[1] == "--otomatik":
     yol = os.path.join(depo, "data.json")
     veri = json.load(open(yol, encoding="utf-8"))
     print(otomatik_uygula(depo, veri))
+    print(ek_ucret(depo, veri))
     print("elle doğrulanan:", ", ".join(elle_dogrulananlar(depo, veri)) or "yok")
     print("3 günden eski, st=no yapılan:", ", ".join(bayatlari_isaretle(veri["psrc"])) or "yok")
     print("süresi biten kampanya:", ", ".join(bitenleri_cikar(veri)) or "yok")
@@ -219,6 +241,7 @@ for k in ("v", "updated", "updated_tr", "camps", "price", "psrc", "marka"):
         eski[k] = yeni[k]
 
 oto = otomatik_uygula(depo, eski)
+oto += "\n" + ek_ucret(depo, eski)
 elle = elle_dogrulananlar(depo, eski)
 bayat = bayatlari_isaretle(eski["psrc"])
 epdk = epdk_listesi(depo, eski)
