@@ -24,6 +24,48 @@
   "url": "https://www.paraf.com.tr/tr/parafi-taniyin/elektrikli-arac-sarj-istasyonu-indirimi.html"
  },
  {
+  "id": "c_ziraat",
+  "prov": "Ziraat Bankası",
+  "label": "Ziraat Bankkart",
+  "card": "Bireysel Bankkart kredi kartları (Jest, Prestij, Genç)",
+  "net": [
+   "Trugo",
+   "WAT",
+   "Eşarj",
+   "Astor",
+   "Petrol Ofisi",
+   "Voltrun",
+   "Otopriz",
+   "Otojet",
+   "Zeplin",
+   "Tunçmatik",
+   "Mercury",
+   "RHG Enertürk",
+   "Dicle Kök",
+   "Form Elektrik",
+   "Artaş Enerji",
+   "Porty Smart",
+   "Migen Enerji",
+   "Wattarya Enerji",
+   "Hunat"
+  ],
+  "pct": 20,
+  "cap": 750,
+  "per": "1–31 Ocak 2027",
+  "ch": "Bankkart Mobil veya bankkart.com.tr (ödemeden önce katıl)",
+  "until": "2027-01-31",
+  "checked": "1 Oca 2027",
+  "terms": [
+   "Bireysel Bankkart kredi kartıyla, Bankkart anlaşmalı şarj istasyonlarında Bankkart POS'undan 1–31 Ocak 2027'de tek seferde yapılan her ödemeye %20 Jest Lira, toplam en fazla 750 TL.",
+   "Anlaşmalı ağlar (Bankkart resmi listesi): Trugo, Eşarj, WAT Mobilite, Astor, Petrol Ofisi, Voltrun, Otopriz, Otojet, EPSIS, efish, Porty, Zeplin, Tunçmatik, Miggo, Wattarya, Mercury Şarj, K-Şarj, RHG Enertürk, Konya Elektrikli Araçlar.",
+   "Ödeme yapmadan önce Bankkart Mobil'den veya bankkart.com.tr'den kampanyaya katılmak gerekir. Sadece asıl kart sahibi katılabilir; kampanya müşteri bazındadır.",
+   "Bankkart Jest, Prestij ve Genç dahil. Bankkart Başak, Ticari, Business ve Bankkart Jest Ücretsiz kartlar hariç.",
+   "Karta para yükleme, nakit çekim, ön provizyon, iade, iptal ve Jest Lira kullanım işlemleri dahil değildir. İptal veya iadede kazanılan Jest Lira geri alınır.",
+   "Kampanya başka kampanyalarla birleştirilemez."
+  ],
+  "url": "https://bankkart.com.tr/kampanyalar/akaryakit/elektrikli-sarj-istasyonlarinda-750-tl-jest-lira"
+ },
+ {
   "id": "c_isbank",
   "prov": "İş Bankası",
   "label": "İş Bankası Maximum",
