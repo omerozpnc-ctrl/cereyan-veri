@@ -965,5 +965,101 @@
    "İşyerinin bankada kayıtlı sektör bilgisinin doğru olmasının sorumluluğu işyerine aittir (kampanya bir şarj ağıyla anlaşma değil, şarj sektörü harcaması kampanyasıdır). Resmi koşullarda başka kampanyalarla birleşme kısıtı yok."
   ],
   "url": "https://on.com.tr/on-kredi-karti-elektrikli-arac-sarj-kampanyasi"
+ },
+ {
+  "id": "c_kuveytturk",
+  "prov": "Kuveyt Türk",
+  "label": "Kuveyt Türk Ocak",
+  "card": "Kuveyt Türk bireysel kredi kartları (Sağlam Kart, Miles & Smiles, World Elite; ek ve sanal kartlar dahil)",
+  "anyNet": true,
+  "net": [],
+  "pct": 10,
+  "min": 300,
+  "cap": 750,
+  "per": "1–31 Ocak 2027",
+  "ch": "Otomatik · resmi sayfada ayrıca katılım adımı yazmıyor",
+  "until": "2027-01-31",
+  "checked": "1 Oca 2027",
+  "tek": true,
+  "terms": [
+   "Kuveyt Türk bireysel kredi kartları, 1-31 Ocak 2027 tarihleri arasında elektrikli araç şarj istasyonlarından yapacağınız 300 TL ve üzeri harcamalarınızda %10, toplamda 750 TL indirim kazandırıyor.",
+   "Kampanyadan maksimum 750 TL indirim kazanılabilir.",
+   "Miles & Smiles, Sağlam Kart ve Özel Bankacılık World Elite dahil tüm bireysel kredi kartları ile ek ve sanal kartlar kampanyaya dahildir.",
+   "Kazanım müşteri bazlıdır.",
+   "Kampanyaya katılım 50.000 müşteri ile sınırlıdır.",
+   "Kampanya diğer kampanyalarla birleştirilemez.",
+   "Kuveyt Türk kampanya koşullarında değişiklik yapma veya kampanyayı sonlandırma hakkını saklı tutar.",
+   "Resmi sayfada şarj ağı listesi yok. Cereyan notu: indirimin uygulanması işyerinin bankada şarj istasyonu olarak kayıtlı olmasına bağlı olabilir; emin olmak için bankaya sor."
+  ],
+  "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/elektrikli-arac-sarjiniza-ozel-1000-tlye-varan-indirim-3130"
+ },
+ {
+  "id": "c_garanti_shell",
+  "prov": "Garanti BBVA",
+  "label": "Garanti Bonus × Shell Recharge",
+  "card": "Garanti BBVA Bonus kredi kartları, Bonus Genç, Money Bonus, Bonus Business (sanal ve ek kartlar dahil)",
+  "net": [
+   "Shell Recharge"
+  ],
+  "pct": 50,
+  "min": 600,
+  "cap": 500,
+  "per": "1–31 Ocak 2027",
+  "ch": "BonusFlaş › HEMEN KATIL (ilk harcamadan önce)",
+  "until": "2027-01-31",
+  "checked": "1 Oca 2027",
+  "terms": [
+   "İlk harcamadan önce, BonusFlaş'tan \"HEMEN KATIL\"ın tıklanması gerekmektedir.",
+   "Shell Recharge mobil uygulamasında tek seferde gerçekleştirilen, 600 TL ve üzeri harcamaya %50 bonus verilecektir.",
+   "Kampanya dahilindeki işlemlerin mutlaka Garanti BBVA POS'u kullanılarak gerçekleştirilmiş olması gerekmektedir.",
+   "Altın Bonus, Bonus Paracard'lar ve Bonus Flexi dahil değildir.",
+   "Kampanya Shell Recharge mobil uygulaması üzerinden yapılan şarj işlemleri dahildir. Shell Recharge Türkiye uygulamasına kayıt olunması gerekmektedir.",
+   "Aynı gün yapılan işlemlerden sadece 1 kez bonus kazanılabilir; kampanya süresince bir müşteri en fazla 500 TL bonus kazanabilir.",
+   "Kullanılmayan bonuslar 6 Mart 2027 tarihinde geri alınacaktır.",
+   "BonusFlaş katılımı haricindeki alışverişler kampanyaya dahil değildir.",
+   "Sadece şahıs şirketi sahibi müşteriler ticari kartları ile BonusFlaş'tan kampanyaya katılım sağlayabilmektedir. Tüzel müşteriler kampanyaya dahil değildir.",
+   "Ödül kullanımları kampanyaya dahil değildir.",
+   "Kampanya kapsamındaki ödül kazanımlarınızda iade ve iptal işlemleri dikkate alınacaktır.",
+   "Yurt içi işlemler dahildir.",
+   "Shell & Turcas A.Ş. ve Garanti BBVA kampanya koşullarında değişiklik yapma hakkını saklı tutar.",
+   "Resmi koşullarda başka kampanyalarla birleşme kısıtı yok."
+  ],
+  "url": "https://www.bonus.com.tr/kampanyalar/shell-recharge-bonus-kampanyalari"
+ },
+ {
+  "id": "c_garanti_ovolt",
+  "prov": "Garanti BBVA",
+  "label": "Garanti Bonus × Ovolt",
+  "card": "Garanti BBVA Bonus kredi kartları, Bonus Genç, Money Bonus, Bonus Business, Paracard (sanal ve ek kartlar dahil)",
+  "net": [
+   "Ovolt"
+  ],
+  "pct": 0,
+  "fix": {
+   "min": 350,
+   "amt": 75
+  },
+  "cap": 750,
+  "per": "1–31 Ocak 2027",
+  "ch": "BonusFlaş › HEMEN KATIL (ilk harcamadan önce)",
+  "until": "2027-01-31",
+  "checked": "1 Oca 2027",
+  "terms": [
+   "İlk harcamadan önce, BonusFlaş'tan \"HEMEN KATIL\"ın tıklanması gerekmektedir.",
+   "Ovolt'ta tek seferde gerçekleştirilen, 350 TL ve üzeri harcamaya 75 TL bonus verilecektir.",
+   "Kampanya dahilindeki işlemlerin mutlaka Garanti BBVA POS'u kullanılarak gerçekleştirilmiş olması gerekmektedir.",
+   "Altın Bonus ve Bonus Flexi dahil değildir.",
+   "Kampanyaya Ovolt şarj istasyonlarından ve Ovolt mobil uygulaması üzerinden yapılan dolum işlemleri dahildir.",
+   "Bir takvim gününde 350 TL ve üzerindeki ilk harcamada 75 TL bonus; kampanya süresince bir müşteri en fazla 750 TL bonus kazanabilir.",
+   "Kullanılmayan bonuslar 6 Mart 2027 tarihinde geri alınacaktır.",
+   "BonusFlaş katılımı haricindeki alışverişler kampanyaya dahil değildir.",
+   "Sadece şahıs şirketi sahibi müşteriler ticari kartları ile BonusFlaş'tan kampanyaya katılım sağlayabilmektedir. Tüzel müşteriler kampanyaya dahil değildir.",
+   "Ödül kullanımları kampanyaya dahil değildir.",
+   "Kampanya kapsamındaki ödül kazanımlarınızda iade ve iptal işlemleri dikkate alınacaktır.",
+   "Yurt içi işlemler dahildir.",
+   "Ovolt ve Garanti BBVA kampanya koşullarında değişiklik yapma hakkını saklı tutar.",
+   "Resmi koşullarda başka kampanyalarla birleşme kısıtı yok."
+  ],
+  "url": "https://www.bonus.com.tr/kampanyalar/ovolt-akaryakit-bonus-kampanyalari"
  }
 ]
