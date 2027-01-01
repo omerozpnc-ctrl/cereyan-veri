@@ -70,6 +70,7 @@
    "Kampanyalı şarj ağlarında her 400 TL ve üzeri ödemeye %20 MaxiPuan; işlem başı en fazla 100 TL, toplam en fazla 500 TL.",
    "400 TL altı ve 3.000 TL ve üzeri işlemler sayılmaz.",
    "Sadece TROY logolu aidatlı bireysel İş Bankası kredi kartları ve TROY logolu Bankamatik kartları (ek kartlar dahil). Ticari kartlar, aidatsız kartlar, TROY logosu olmayan Bankamatik kartlar, Nays ve MaxiPara kartlar hariç.",
+   "MaxiPuan ile yapılan ödemeler, iptal ve iadeler ile listede olmayan istasyonlardaki dolumlar sayılmaz. Katılımı asıl kart sahibi yapmalıdır.",
    "Kampanyalı ağlar: 360 Enerji, 5 Şarj, Astor, Beefull, En Yakıt, EPSIS, Eşarj, G-charge, Oncharge, RHG Enertürk, Tesla, Trugo, Uşarj, Vec, Voltla, Voltrun, WAT Mobilite, ZES, Wattreise, Ovolt, Zeplin.",
    "MaxiPuanlar kampanya bitiminden sonraki 10 iş günü içinde yüklenir, son kullanım 28 Şubat 2027.",
    "Kampanya süresince başka bir şarj kampanyasında ödül alan işlemler bu kampanyada sayılmaz."
@@ -93,11 +94,12 @@
   "until": "",
   "checked": "1 Oca 2027",
   "terms": [
-   "Her ayın son günü 00:00–23:59 arası Otopriz DC hızlı şarj cihazlarında %30 indirim. AC hariç.",
-   "Kayıt, kod veya aktivasyon gerekmez; indirim şarj sırasında otomatik uygulanır. Kullanım sınırı yok.",
-   "Kurumsal filo şarjlarında da geçerli. Başka kampanyalarla birleşmez.",
-   "Otopriz kampanyayı istediği zaman bitirebilir.",
-   "Şarj %90 doluluğa ulaştıktan sonra işlemi durdurma hakkı Otopriz'e aittir."
+   "Kampanya yalnızca DC (hızlı şarj) cihazlarında gerçekleştirilen şarj işlemlerinde geçerlidir; AC kapsam dışıdır. İndirim oranı %30.",
+   "Her ayın son günü 00:00–23:59 arasında geçerlidir.",
+   "Herhangi bir katılım, kod veya aktivasyon gerekmez; indirim şarj sırasında otomatik uygulanır. Kullanım limiti yoktur. Bireysel ya da kurumsal fark etmez.",
+   "Otopriz'in sayfasında yazan: \"Bu indirim diğer kampanyalarla birleşir mi? Hayır, diğer kampanya ve indirimlerle birleştirilemez.\" Sayfa, banka kartı iadelerinden ayrıca söz etmiyor.",
+   "Şarj %90 doluluğa ulaştıktan sonra işlemi durdurma hakkı Otopriz'e aittir. Akım kontrolü tespit edilirse işlem durdurulur.",
+   "Otopriz, kampanyayı dilediği zaman sonlandırma hakkını saklı tutar."
   ],
   "url": "https://otopriz.com.tr/kampanyalar/otopriz-gunu-kampanyasi/kampanya-detaylari"
  },
@@ -856,10 +858,12 @@
   "until": "2027-01-03",
   "checked": "1 Oca 2027",
   "terms": [
-   "29 Aralık 2026 – 3 Ocak 2027 (dahil) arasında Ovolt uygulamasıyla tek seferde 400 TL ve üzeri her şarjda 50 TL Voltpuan, aynı işlemin ödemesinde düşülür.",
-   "Şarjı başlatmadan önce 'ovolt27' kodunu 'Kupon ve İndirimler' alanına tanımlayıp kuponu seçmek gerekir.",
-   "Birden fazla şarjın tutarı birleştirilmez; her uygun işlemde tutardan bağımsız yalnız 50 TL.",
-   "Voltpuan yalnız o şarjda kullanılır, sonrakine aktarılmaz. Yararlanma adedi sınırsız."
+   "29 Aralık 2026 – 3 Ocak 2027 (dahil) arasında Ovolt uygulamasıyla tek seferde 400 TL ve üzeri her şarjda 50 TL Voltpuan; aynı şarjın ödemesinde toplam bedelden düşülür.",
+   "Şarjı başlatmadan önce 'ovolt27' kodunu 'Kupon ve İndirimler' alanına tanımlayıp kuponu seçmek gerekir; sonradan girilen kod geriye dönük uygulanmaz.",
+   "Yalnız Ovolt markalı ve Ovolt'un işlettiği istasyonlarda geçerli; Ovolt uygulamasından erişilen diğer ağların (roaming) istasyonlarında geçerli değil.",
+   "Birden fazla şarjın tutarı birleştirilmez; her uygun işlemde tutardan bağımsız yalnız 50 TL. Yararlanma adedi sınırsız.",
+   "Voltpuan yalnız o şarjda kullanılır; sonrakine aktarılmaz, nakde çevrilmez, devredilmez.",
+   "İptal edilen, iade edilen veya kısmi iadeyle 400 TL'nin altına düşen işlemlerde Voltpuan verilmez."
   ],
   "url": "https://ovolt.com.tr"
  },
