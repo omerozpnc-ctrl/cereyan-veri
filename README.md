@@ -11,7 +11,7 @@ Kaynaklar:
 
 Kampanya ve fiyatlar her sabah 07:12'de (İstanbul) resmi sayfalardan kontrol edilip `data.json`, `camps.json` ve `prices.json`'a yazılır. İstasyon listesi EPDK güncellemesiyle yenilenir. Resmi kaynaktan okunamayan bilgi uydurulmaz; son doğrulanan değer, doğrulama tarihiyle birlikte gösterilir.
 
-Otomatik okuma: `.github/workflows/gunluk.yml` her gün 07:17 ve 16:17'de (İstanbul) GitHub'ın ücretsiz sunucusunda `scripts/sayfa_oku.js` ile bütün resmi fiyat ve kampanya sayfalarını açar; `scripts/otomatik.py` son doğrulanan hâlle karşılaştırıp `kaynak/otomatik.json`'a yazar. Sayfa birebir aynıysa `yayinla.py --otomatik` doğrulama tarihini ilerletir. Değişen sayfanın fiyatı ya da koşulu kendiliğinden yazılmaz (`degisti` / `fiyat_yok`); günlük kontrol okuyup düzeltir. Güvenlik kontrolü isteyen site aşılmaz.
+Otomatik okuma: `.github/workflows/gunluk.yml` her gün 05:17 ve 16:17'de (İstanbul) GitHub'ın ücretsiz sunucusunda `scripts/sayfa_oku.js` ile bütün resmi fiyat ve kampanya sayfalarını açar; `scripts/otomatik.py` son doğrulanan hâlle karşılaştırıp `kaynak/otomatik.json`'a yazar. Sayfa birebir aynıysa `yayinla.py --otomatik` doğrulama tarihini ilerletir. Değişen sayfanın fiyatı ya da koşulu kendiliğinden yazılmaz (`degisti` / `fiyat_yok`); günlük kontrol okuyup düzeltir. Güvenlik kontrolü isteyen site aşılmaz.
 
 `tesis/` klasörü istasyonların yürüme mesafesindeki yerleri (restoran, kafe, cami, tuvalet, akaryakıt…) içerir; `scripts/tesis_uret.py` ile OpenStreetMap'ten üretilir. © [OpenStreetMap katkıcıları](https://www.openstreetmap.org/copyright), [ODbL](https://opendatacommons.org/licenses/odbl/) lisansıyla.
 

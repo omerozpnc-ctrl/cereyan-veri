@@ -3,8 +3,8 @@
 name: Günlük fiyat ve kampanya okuması
 on:
   schedule:
-    - cron: "17 4 * * *"    # 07:17 İstanbul (08:41'deki günlük kontrolden önce)
-    - cron: "17 13 * * *"   # 16:17 İstanbul
+    - cron: "17 2 * * *"    # 05:17 İstanbul; GitHub yoğunken 1 saate kadar geciktiriyor, yine de 08:41 kontrolünden önce biter
+    - cron: "17 13 * * *"   # 16:17 İstanbul (gecikebilir)
   workflow_dispatch:
   push:
     branches: ["claude/**"]  # dalda yalnız okuma denemesi; yayınlamaz
