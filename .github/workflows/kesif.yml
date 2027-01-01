@@ -1,0 +1,35 @@
+# Bütün banka/kart/operatör sitelerinde yeni şarj kampanyası arar (ücretsiz, Mac'siz).
+# 2 saatte bir uyanır; normal gün ~5 saatte bir, ayın son günü + ilk iki günü ve özel gün öncesi her uyanışta tarar.
+# Bulduğunu yayınlamaz: kaynak/kesif.json'a aday yazar.
+name: Yeni kampanya keşfi
+on:
+  schedule:
+    - cron: "23 */2 * * *"
+  workflow_dispatch:
+  push:
+    branches: ["claude/**"]  # dalda yalnız deneme
+    paths: [.github/workflows/kesif.yml, scripts/kampanya_kesif.js, kaynak/kesif_kaynak.json]
+permissions:
+  contents: write
+concurrency:
+  group: kesif-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  ara:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tarayıcıyı kur
+        run: npm i --no-save --prefix "$RUNNER_TEMP/pw" playwright && "$RUNNER_TEMP/pw/node_modules/.bin/playwright" install --with-deps chromium
+      - name: Tara
+        run: NODE_PATH="$RUNNER_TEMP/pw/node_modules" node scripts/kampanya_kesif.js . ${{ github.event_name != 'schedule' && '--zorla' || '' }}
+      - uses: actions/upload-artifact@v4
+        with: {name: kesif, path: kaynak/kesif.json}
+      - name: Kaydet
+        if: github.ref == 'refs/heads/main'
+        run: |
+          git add kaynak/kesif.json
+          git diff --cached --quiet && exit 0
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Kampanya keşfi: $(TZ=Europe/Istanbul date +%F\ %H:%M)"
+          git pull -q --rebase origin main && git push origin HEAD:main
