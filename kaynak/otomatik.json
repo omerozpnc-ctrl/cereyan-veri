@@ -1,5 +1,5 @@
 {
- "tarih": "2026-12-31",
+ "tarih": "2027-01-01",
  "fiyat": {
   "Eşarj": {
    "s": [
@@ -32,7 +32,7 @@
     9.95,
     14.98
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Otopriz": {
@@ -49,7 +49,7 @@
     9.9,
     13.9
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "WAT": {
@@ -63,19 +63,19 @@
     10.99,
     14.49
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
-  "En Yakıt": {
+  "D-Charge": {
    "s": [
     10.9,
     14.9
    ],
    "deger": [
-    14.9,
+    10.9,
     14.9
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Ovolt": {
@@ -89,19 +89,19 @@
     9.99,
     14.49
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
-  "D-Charge": {
+  "En Yakıt": {
    "s": [
     10.9,
     14.9
    ],
    "deger": [
-    10.9,
+    14.9,
     14.9
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Tunçmatik": {
@@ -115,7 +115,7 @@
     10.99,
     15.49
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "ZES": {
@@ -129,7 +129,7 @@
     10.99,
     16.49
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Beefull": {
@@ -142,7 +142,20 @@
     9.9,
     13.99
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
+   "durum": "ayni"
+  },
+  "Mionti Enerji": {
+   "s": [
+    5,
+    9.9,
+    13.39
+   ],
+   "deger": [
+    9.9,
+    13.39
+   ],
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Aksa": {
@@ -159,20 +172,7 @@
     10.9,
     13.99
    ],
-   "iso": "2026-12-31",
-   "durum": "ayni"
-  },
-  "Mionti Enerji": {
-   "s": [
-    5,
-    9.9,
-    13.39
-   ],
-   "deger": [
-    9.9,
-    13.39
-   ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Cw Enerji": {
@@ -185,7 +185,7 @@
     9.99,
     13.49
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Şarjon Yenilenebilir": {
@@ -200,7 +200,7 @@
     10.99,
     13.99
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Lumhouse Enerji": {
@@ -212,7 +212,7 @@
     9.99,
     13.49
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Tora Teknik": {
@@ -224,12 +224,8 @@
     9.99,
     13.49
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
-  },
-  "Shell Recharge": {
-   "durum": "okunamadi",
-   "neden": "page.goto: Timeout 30000ms exceeded."
   },
   "Rst Teknoloji": {
    "s": [
@@ -242,12 +238,33 @@
     5.9,
     13.99
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Desa Enerji": {
    "durum": "okunamadi",
    "neden": "HTTP 500"
+  },
+  "Astor": {
+   "s": [
+    8.99,
+    10.9
+   ],
+   "deger": [
+    8.99,
+    10.9
+   ],
+   "iso": "2026-12-31",
+   "durum": "fiyat_yok",
+   "fark_iso": "2027-01-01",
+   "simdi": [
+    9.89,
+    12.49
+   ]
+  },
+  "Shell Recharge": {
+   "durum": "okunamadi",
+   "neden": "page.goto: Timeout 30000ms exceeded."
   },
   "Evbee Elektrikli": {
    "s": [
@@ -258,8 +275,25 @@
     9.95,
     14.98
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
+  },
+  "İspirli Şarj": {
+   "s": [
+    9.98,
+    13.49
+   ],
+   "deger": [
+    9.98,
+    13.49
+   ],
+   "iso": "2026-12-31",
+   "durum": "okunamadi",
+   "neden": "page.goto: net::ERR_CERT_DATE_INVALID at https://www.ispirlisarj.com/tarifeler"
+  },
+  "Alfamet Enerji": {
+   "durum": "okunamadi",
+   "neden": "HTTP 429"
   },
   "Kalyon": {
    "s": [
@@ -275,7 +309,32 @@
     9.99,
     13.5
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
+   "durum": "ayni"
+  },
+  "White Rose": {
+   "s": [
+    9.9,
+    10.9
+   ],
+   "deger": [
+    9.9,
+    10.9
+   ],
+   "iso": "2027-01-01",
+   "durum": "ayni"
+  },
+  "Neva İç": {
+   "s": [
+    9.9,
+    10,
+    13.9
+   ],
+   "deger": [
+    9.9,
+    13.9
+   ],
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Elaris Enerji": {
@@ -290,35 +349,7 @@
     9.49,
     10.0
    ],
-   "iso": "2026-12-31",
-   "durum": "ayni"
-  },
-  "Alfamet Enerji": {
-   "durum": "okunamadi",
-   "neden": "HTTP 429"
-  },
-  "White Rose": {
-   "s": [
-    9.9,
-    10.9
-   ],
-   "deger": [
-    9.9,
-    10.9
-   ],
-   "iso": "2026-12-31",
-   "durum": "ayni"
-  },
-  "Astor": {
-   "s": [
-    8.99,
-    10.9
-   ],
-   "deger": [
-    8.99,
-    10.9
-   ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Volnet Enerji": {
@@ -331,33 +362,7 @@
     9.99,
     15.7
    ],
-   "iso": "2026-12-31",
-   "durum": "ayni"
-  },
-  "Asplus Şarj": {
-   "s": [
-    7.5,
-    9.49,
-    13.9,
-    22
-   ],
-   "deger": [
-    9.49,
-    13.9
-   ],
-   "iso": "2026-12-31",
-   "durum": "ayni"
-  },
-  "Voltgo Şarj": {
-   "s": [
-    9.5,
-    12.4
-   ],
-   "deger": [
-    9.5,
-    12.4
-   ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Ayhan Teknoloji": {
@@ -372,32 +377,33 @@
     10.9,
     14.9
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
-  "Neva İç": {
+  "Voltgo Şarj": {
    "s": [
-    9.9,
-    10,
-    13.9
+    9.5,
+    12.4
    ],
    "deger": [
-    9.9,
-    13.9
+    9.5,
+    12.4
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
-  "İspirli Şarj": {
+  "Asplus Şarj": {
    "s": [
-    9.98,
-    13.49
+    7.5,
+    9.49,
+    13.9,
+    22
    ],
    "deger": [
-    9.98,
-    13.49
+    9.49,
+    13.9
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Manas İplik": {
@@ -412,7 +418,7 @@
     9.81,
     13.0
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Asm Dekorasyon": {
@@ -424,7 +430,7 @@
     9.9,
     13.95
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Şarjmatik Enerji": {
@@ -439,6 +445,18 @@
     32
    ]
   },
+  "Jetco Elektrik": {
+   "s": [
+    9.99,
+    12.99
+   ],
+   "deger": [
+    9.99,
+    12.99
+   ],
+   "iso": "2027-01-01",
+   "durum": "ayni"
+  },
   "Zeplin": {
    "s": [
     9.5,
@@ -448,7 +466,7 @@
     9.5,
     12.0
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Enay Enerji": {
@@ -460,28 +478,8 @@
     9.99,
     12.9
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
-  },
-  "Jetco Elektrik": {
-   "s": [
-    9.99,
-    12.99
-   ],
-   "deger": [
-    9.99,
-    12.99
-   ],
-   "iso": "2026-12-31",
-   "durum": "ayni"
-  },
-  "Aydem Plus": {
-   "durum": "fiyat_yok",
-   "fark_iso": "2026-12-31",
-   "simdi": [
-    9.49,
-    10.99
-   ]
   },
   "Wattarya Enerji": {
    "s": [
@@ -493,8 +491,16 @@
     9.95,
     13.45
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
+  },
+  "Aydem Plus": {
+   "durum": "fiyat_yok",
+   "fark_iso": "2026-12-31",
+   "simdi": [
+    9.49,
+    10.99
+   ]
   },
   "Sepaş Akilli": {
    "s": [
@@ -506,20 +512,7 @@
     9.9,
     12.9
    ],
-   "iso": "2026-12-31",
-   "durum": "ayni"
-  },
-  "Pgd Enerji": {
-   "s": [
-    9.99,
-    12.99,
-    30
-   ],
-   "deger": [
-    9.99,
-    12.99
-   ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Tedy Enerji": {
@@ -532,7 +525,7 @@
     9.9,
     12.9
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Charge Teknoloji": {
@@ -544,7 +537,7 @@
     8.5,
     11.0
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "360 Enerji": {
@@ -558,24 +551,21 @@
     9.49,
     12.49
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
-  "Monokon Elektrik": {
+  "Pgd Enerji": {
    "s": [
-    9.5,
-    12.5
+    9.99,
+    12.99,
+    30
    ],
    "deger": [
-    9.5,
-    12.5
+    9.99,
+    12.99
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
-  },
-  "Bölgem Mühendislik": {
-   "durum": "okunamadi",
-   "neden": "page.goto: net::ERR_CERT_DATE_INVALID at https://www.bolgem.com.tr/fiyat-tarifesi"
   },
   "Dicle Kök": {
    "s": [
@@ -591,7 +581,23 @@
     9.9,
     13.9
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
+   "durum": "ayni"
+  },
+  "Bölgem Mühendislik": {
+   "durum": "okunamadi",
+   "neden": "page.goto: net::ERR_CERT_DATE_INVALID at https://www.bolgem.com.tr/fiyat-tarifesi"
+  },
+  "Monokon Elektrik": {
+   "s": [
+    9.5,
+    12.5
+   ],
+   "deger": [
+    9.5,
+    12.5
+   ],
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Tripy Mobility": {
@@ -603,7 +609,7 @@
     9.5,
     12.99
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Bladeco Alüminyum": {
@@ -623,7 +629,7 @@
     9.98,
     12.98
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Gioev Şarj": {
@@ -640,7 +646,7 @@
     9.99,
     13.73
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Gs Mar": {
@@ -652,21 +658,23 @@
     9.99,
     11.99
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
-  "Mithra Pod": {
+  "Form Elektrik": {
    "s": [
     5,
-    10.99,
-    15.59,
-    22
+    9.9,
+    12.5,
+    17.5,
+    22,
+    30
    ],
    "deger": [
-    10.99,
-    15.59
+    9.9,
+    12.5
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "RHG Enertürk": {
@@ -679,7 +687,7 @@
     10.99,
     13.5
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Pirim Gida": {
@@ -692,7 +700,7 @@
     9.49,
     12.49
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Federal Elektrik": {
@@ -706,20 +714,7 @@
     9.9,
     13.75
    ],
-   "iso": "2026-12-31",
-   "durum": "ayni"
-  },
-  "Solargize": {
-   "s": [
-    9.99,
-    11,
-    11.99
-   ],
-   "deger": [
-    9.99,
-    11.99
-   ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Checkpoint Şarj": {
@@ -746,7 +741,27 @@
     9.49
    ],
    "iso": "2026-12-31",
-   "durum": "ayni"
+   "durum": "degisti",
+   "fark_iso": "2027-01-01",
+   "simdi": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    7.89,
+    8,
+    9,
+    9.49,
+    10,
+    11,
+    20,
+    23,
+    30,
+    37.3,
+    38.6,
+    40
+   ]
   },
   "Ekos Mobilite": {
    "s": [
@@ -757,19 +772,20 @@
     9.99,
     14.99
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
-  "Hes Group": {
+  "Solargize": {
    "s": [
-    10.49,
-    14.49
+    9.99,
+    11,
+    11.99
    ],
    "deger": [
-    10.49,
-    14.49
+    9.99,
+    11.99
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Petrol Ofisi": {
@@ -781,7 +797,7 @@
     8.99,
     11.99
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Tt Ventures": {
@@ -797,7 +813,19 @@
     10.99,
     15.99
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
+   "durum": "ayni"
+  },
+  "Hes Group": {
+   "s": [
+    10.49,
+    14.49
+   ],
+   "deger": [
+    10.49,
+    14.49
+   ],
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Stl Solar": {
@@ -809,23 +837,21 @@
     8.99,
     11.99
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
-  "Form Elektrik": {
+  "Mithra Pod": {
    "s": [
     5,
-    9.9,
-    12.5,
-    17.5,
-    22,
-    30
+    10.99,
+    15.59,
+    22
    ],
    "deger": [
-    9.9,
-    12.5
+    10.99,
+    15.59
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Enh Şarj": {
@@ -837,7 +863,7 @@
     9.49,
     12.99
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Maksem Elektro": {
@@ -849,31 +875,7 @@
     9.49,
     13.99
    ],
-   "iso": "2026-12-31",
-   "durum": "ayni"
-  },
-  "Klr Enerji": {
-   "s": [
-    11,
-    13
-   ],
-   "deger": [
-    11.0,
-    13.0
-   ],
-   "iso": "2026-12-31",
-   "durum": "ayni"
-  },
-  "Rds Gayrimenkul": {
-   "s": [
-    9.95,
-    14.98
-   ],
-   "deger": [
-    9.95,
-    14.98
-   ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Özka Enerji": {
@@ -886,7 +888,31 @@
     11.99,
     15.49
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
+   "durum": "ayni"
+  },
+  "Klr Enerji": {
+   "s": [
+    11,
+    13
+   ],
+   "deger": [
+    11.0,
+    13.0
+   ],
+   "iso": "2027-01-01",
+   "durum": "ayni"
+  },
+  "Rds Gayrimenkul": {
+   "s": [
+    9.95,
+    14.98
+   ],
+   "deger": [
+    9.95,
+    14.98
+   ],
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Şarjlan Teknoloji": {
@@ -902,7 +928,7 @@
     9.49,
     13.49
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Karakuşlar Hali": {
@@ -915,31 +941,7 @@
     9.99,
     12.99
    ],
-   "iso": "2026-12-31",
-   "durum": "ayni"
-  },
-  "Koçaslanlar Akaryakit": {
-   "s": [
-    9.5,
-    12.75
-   ],
-   "deger": [
-    9.5,
-    12.75
-   ],
-   "iso": "2026-12-31",
-   "durum": "ayni"
-  },
-  "Enerjiturk Enerji": {
-   "s": [
-    9.4,
-    11.8
-   ],
-   "deger": [
-    9.4,
-    11.8
-   ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Santa Solar": {
@@ -953,7 +955,19 @@
     10.49,
     13.64
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
+   "durum": "ayni"
+  },
+  "Koçaslanlar Akaryakit": {
+   "s": [
+    9.5,
+    12.75
+   ],
+   "deger": [
+    9.5,
+    12.75
+   ],
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Şarjzone Enerji": {
@@ -965,12 +979,24 @@
     8.9,
     12.9
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Tcdd Teknik": {
    "durum": "okunamadi",
    "neden": "HTTP 500"
+  },
+  "Enerjiturk Enerji": {
+   "s": [
+    9.4,
+    11.8
+   ],
+   "deger": [
+    9.4,
+    11.8
+   ],
+   "iso": "2027-01-01",
+   "durum": "ayni"
   },
   "Tekno Metal": {
    "s": [
@@ -981,7 +1007,20 @@
     10.49,
     13.99
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
+   "durum": "ayni"
+  },
+  "Magicline Enerji": {
+   "s": [
+    9,
+    13.5,
+    22
+   ],
+   "deger": [
+    9.0,
+    13.5
+   ],
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Artaş Enerji": {
@@ -996,20 +1035,7 @@
     10.99,
     15.99
    ],
-   "iso": "2026-12-31",
-   "durum": "ayni"
-  },
-  "Magicline Enerji": {
-   "s": [
-    9,
-    13.5,
-    22
-   ],
-   "deger": [
-    9.0,
-    13.5
-   ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Cns Solar": {
@@ -1021,7 +1047,7 @@
     9.15,
     10.0
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Çelikler Global": {
@@ -1035,7 +1061,7 @@
     9.99,
     12.99
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Evcil Yatirim": {
@@ -1048,7 +1074,7 @@
     9.79,
     13.79
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Meta Mobilite": {
@@ -1060,7 +1086,7 @@
     9.95,
     14.98
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Zey Enerji": {
@@ -1072,7 +1098,7 @@
     8.9,
     11.9
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Gwesi Elektrikli": {
@@ -1084,20 +1110,7 @@
     8.99,
     10.99
    ],
-   "iso": "2026-12-31",
-   "durum": "ayni"
-  },
-  "Beyttürk Enerji": {
-   "s": [
-    5,
-    9.98,
-    14.98
-   ],
-   "deger": [
-    9.98,
-    14.98
-   ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Şarjli Enerji": {
@@ -1110,7 +1123,7 @@
     10.9,
     12.0
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Solinved Güneş": {
@@ -1122,7 +1135,20 @@
     9.99,
     13.99
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
+   "durum": "ayni"
+  },
+  "Beyttürk Enerji": {
+   "s": [
+    5,
+    9.98,
+    14.98
+   ],
+   "deger": [
+    9.98,
+    14.98
+   ],
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Erc Sistem": {
@@ -1134,7 +1160,7 @@
     8.9,
     10.9
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Global İnovatif": {
@@ -1147,7 +1173,7 @@
     9.99,
     12.49
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Arsima Yenilenebilir": {
@@ -1159,7 +1185,7 @@
     13.99,
     14.99
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Ultrametrik Enerji": {
@@ -1174,7 +1200,7 @@
     11.49,
     16.49
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Spur Enerji": {
@@ -1188,7 +1214,7 @@
     10.99,
     15.49
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Gezcar Turizm": {
@@ -1201,7 +1227,19 @@
     11.0,
     13.0
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
+   "durum": "ayni"
+  },
+  "Başari Global": {
+   "s": [
+    9.8,
+    12.9
+   ],
+   "deger": [
+    9.8,
+    12.9
+   ],
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Myz Enerji": {
@@ -1215,32 +1253,7 @@
     9.9,
     13.9
    ],
-   "iso": "2026-12-31",
-   "durum": "ayni"
-  },
-  "Başari Global": {
-   "s": [
-    9.8,
-    12.9
-   ],
-   "deger": [
-    9.8,
-    12.9
-   ],
-   "iso": "2026-12-31",
-   "durum": "ayni"
-  },
-  "Mywest İnşaat": {
-   "s": [
-    11.4,
-    14.88,
-    22
-   ],
-   "deger": [
-    11.4,
-    14.88
-   ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "İncharge Elektrikli": {
@@ -1254,7 +1267,20 @@
     10.9,
     14.0
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
+   "durum": "ayni"
+  },
+  "Mywest İnşaat": {
+   "s": [
+    11.4,
+    14.88,
+    22
+   ],
+   "deger": [
+    11.4,
+    14.88
+   ],
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Fzy Enerji": {
@@ -1266,7 +1292,7 @@
     9.9,
     12.3
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Mod Malkarlar": {
@@ -1278,19 +1304,7 @@
     11.11,
     13.61
    ],
-   "iso": "2026-12-31",
-   "durum": "ayni"
-  },
-  "Yeni Sürdürülebilir": {
-   "s": [
-    9.99,
-    12.99
-   ],
-   "deger": [
-    9.99,
-    12.99
-   ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Köfteci Yusuf": {
@@ -1302,23 +1316,7 @@
     9.95,
     14.98
    ],
-   "iso": "2026-12-31",
-   "durum": "ayni"
-  },
-  "Migen Enerji": {
-   "durum": "okunamadi",
-   "neden": "HTTP 500"
-  },
-  "Sky World": {
-   "s": [
-    9.49,
-    11.99
-   ],
-   "deger": [
-    9.49,
-    11.99
-   ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Avel Enerji": {
@@ -1331,20 +1329,24 @@
     8.99,
     10.99
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
-  "Obişarj Elektrikli": {
+  "Sky World": {
    "s": [
-    10.99,
-    15.95
+    9.49,
+    11.99
    ],
    "deger": [
-    10.99,
-    15.95
+    9.49,
+    11.99
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
+  },
+  "Migen Enerji": {
+   "durum": "okunamadi",
+   "neden": "HTTP 500"
   },
   "Proşarj Araç": {
    "s": [
@@ -1355,7 +1357,7 @@
     9.9,
     13.9
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Er Elektronik": {
@@ -1368,7 +1370,7 @@
     11.49,
     13.99
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Full Elektrikli": {
@@ -1381,12 +1383,48 @@
     10.5,
     13.49
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
+   "durum": "ayni"
+  },
+  "Obişarj Elektrikli": {
+   "s": [
+    10.99,
+    15.95
+   ],
+   "deger": [
+    10.99,
+    15.95
+   ],
+   "iso": "2027-01-01",
+   "durum": "ayni"
+  },
+  "3 Sm": {
+   "s": [
+    9.99,
+    13.49
+   ],
+   "deger": [
+    9.99,
+    13.49
+   ],
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Tesla": {
    "durum": "okunamadi",
    "neden": "HTTP 403"
+  },
+  "Yeni Sürdürülebilir": {
+   "s": [
+    9.99,
+    12.99
+   ],
+   "deger": [
+    9.99,
+    12.99
+   ],
+   "iso": "2027-01-01",
+   "durum": "ayni"
   },
   "Akden Gemi": {
    "s": [
@@ -1405,19 +1443,7 @@
     11.5,
     13.6
    ],
-   "iso": "2026-12-31",
-   "durum": "ayni"
-  },
-  "3 Sm": {
-   "s": [
-    9.99,
-    13.49
-   ],
-   "deger": [
-    9.99,
-    13.49
-   ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Eka Enerji": {
@@ -1432,8 +1458,19 @@
     9.7,
     12.8
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
+  },
+  "Greenleaf Yenilenebilir": {
+   "durum": "degisti",
+   "fark_iso": "2027-01-01",
+   "simdi": [
+    5,
+    11.21,
+    13.88,
+    20,
+    22
+   ]
   },
   "Tayran Grup": {
    "s": [
@@ -1446,7 +1483,7 @@
     10.99,
     14.99
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Solar Araç": {
@@ -1463,7 +1500,7 @@
     12.99,
     16.49
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "Hunat": {
@@ -1475,12 +1512,8 @@
     9.15,
     11.65
    ],
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
-  },
-  "Greenleaf Yenilenebilir": {
-   "durum": "okunamadi",
-   "neden": "page.goto: net::ERR_SSL_PROTOCOL_ERROR at https://www.acropolsarj.com/#tarifeler"
   },
   "Anttech Bilişim": {
    "durum": "okunamadi",
@@ -1572,123 +1605,64 @@
    "durum": "okunamadi",
    "neden": "page.goto: net::ERR_CONNECTION_RESET at https://www.maximum.com.tr/kampanyalar/elektrikli-"
   },
-  "c_vakif": {
+  "c_ykwat": {
    "l": [
-    "Ana Sayfa > Kampanyalar > Elektrikli şarj istasyonlarından harcamalarınıza %20 indirim!",
-    "Elektrikli şarj istasyonlarından harcamalarınıza %20 indirim!",
-    "VakıfBank bireysel kredi kartı ile 1-31 Aralık 2026 tarihleri arasında VakıfBank üye iş yerlerinde seçili elektrikli şarj istasyonlarından yapacağınız harcamaların %20'si değerinde ekstre indirimi sunulacaktır.",
-    "Kampanya kapsamında indirim tutarı aylık en fazla 300 TL'dir.",
-    "Kampanyaya 5.000 TL ve üzeri işlemler dahil değildir.",
-    "Kampanyaya dahil olan elektrikli şarj istasyonları: TRUGO, ZES, CTG ELEKTRİK, ENYAKIT, MyCharge, VOLTRUN.",
-    "Kampanya müşteri bazında geçerlidir. Ek kart ve sanal kart ile yapılan alışverişler kampanyaya dahildir.",
-    "Kampanyaya sadece VakıfBank Mobil’de yer alan ''Kartınla Kazan'' üzerinden ''Hemen Katıl'' butonunu tıklayarak katılım sağlayabilirsiniz.",
-    "Kampanya katılımınızı 1-31 Aralık 2026 tarihleri arasında, alışverişinizden önce veya sonra gerçekleştirebilirsiniz.",
-    "Kampanya kapsamında kazanılan ekstre indirimi 6 Ocak 2027 tarihinde açık ve bireysel statülü kartınıza yansıtılacaktır.",
-    "Kampanyaya ticari kartlar, Bankomat Kartlar ve Recycle Card ile yapılan alışverişler, mobil temassız ödeme, nakit çekim, yurt dışı, iade, iptal ve puan kullanımı işlemleri dahil değildir.",
-    "İşlem iptal/iade durumunda yüklenen indirim geri alınacak olup, ilgili tutar kadar kartınıza borç yansıtılacaktır.",
-    "Express Card sahipleri için kampanya katılım bedeli 9,99 TL'dir.",
-    "Bu kampanya diğer kampanyalar ile birleştirilemez.",
-    "VakıfBank kötü niyetli katılım ve kullanımları eleme hakkına sahiptir. Kampanyanın kötüye kullanımının ve/veya suistimalinin tespit edilmesi halinde VakıfBank kampanyaya katılımı iptal etme hakkını saklı tutar.",
-    "VakıfBank kampanyayı dilediği zaman durdurma ve/veya kampanya koşullarını değiştirme hakkına sahiptir.",
-    "Gıda, giyim ve kozmetik alışverişlerinize 1.500 TL Worldpuan!",
-    "Özdilek'ten 3.500 TL ve üzeri alışverişinize 350 TL Worldpuan!",
-    "Adidas mağazalarından 6.000 TL ve üzeri alışverişe 635 TL Worldpuan!",
-    "Restoran harcamalarınızda %20'ye varan indirim!"
+    "Hemen başvurun, kartınız kapınıza gelsin!",
+    "World’ün 35. yılına özel WAT Mobilite'de 400 TL ve üzeri harcamaya 435 TL'ye varan Worldpuan!",
+    "World’ün 35. yılına özel WAT Mobilite Elektrikli Araç Şarj İstasyonlarında tek seferde yapılacak 400 TL ve üzeri harcamalarda 100 TL, toplamda 435 TL'ye varan Worldpuan!",
+    "1-31 Aralık 2026 tarihleri arasında, ilk alışverişten önce World Mobil uygulamasından kampanyaya katılan Yapı Kredi Bireysel kredi kartı ve Yapı Kredi Bireysel TLcard sahibi müşteriler, WAT Mobilite Elektrikli Araç Şarj İstasyonlarından tek seferde ve farklı günlerde yapacakları 400 TL ve üzeri harcamalarda 100 TL, dördüncü 400 TL harcamaya 135 TL olmak üzere toplamda 435 TL Worldpuan kazanacaktır.",
+    "Kampanya 1-31 Aralık 2026 tarihleri arasında geçerli olacaktır.",
+    "Kampanya kapsamında işlemlerin Yapı Kredi POS’undan yapılması gerekmektedir.",
+    "Kampanyaya WAT Mobilite mobil uygulaması üzerinden yapılan şarj işlemleri dahildir.",
+    "Kampanyaya Yapı Kredi bireysel kredi kartları ve Yapı Kredi bireysel TLcard'lar dahildir.",
+    "Kampanyaya Vakıfbank Worldcard’lar, Albaraka Worldcard’lar, Anadolubank Worldcard’lar, Business Worldcard’lar, Business TLcard’lar, World Eko Kartlar, Business Eko Kartlar dahil değildir; kampanya şartlarından faydalanamazlar.",
+    "Kampanyaya World Mobil uygulamasından “Hemen Katıl” butonuna tıklayarak katılım yapılabilecektir.",
+    "Kampanyaya World Mobil üzerinden katılmayan müşteriler kampanyadan puan kazanamayacaklardır.",
+    "Aynı gün aynı üye işyerinden tek seferde yapılacak 400 TL ve üzeri harcamanın ilki kampanyaya dahil olacaktır.",
+    "Kampanya tanımları müşteri bazında yapılmakta olup kampanya süresince bir müşteri en fazla 435 TL Worldpuan kazanılabilir.",
+    "Nakit çekim, iade ve puan kullanımı işlemleri dahil değildir.",
+    "Kampanyaya Worldpuan ile yapılan alışverişler dahil değildir.",
+    "Alışverişin iadesi durumunda kampanya geçersiz olacaktır.",
+    "Finans kuruluşları ve ödeme hizmet sağlayıcıları üzerinden gerçekleşen harcama işlemleri kampanyaya dahil değildir.",
+    "Kampanya kapsamında kazanılan puanlar 7 Ocak 2027'de yüklenecektir. Kazanılan Worldpuan’ların son kullanım tarihi 7 Şubat 2027 olup, kullanılmayan puanlar 8 Şubat 2027 tarihinde geri alınacaktır.",
+    "Bireysel kredi kartları için; kampanyaya katılım yapılması durumunda kampanya kapsamında kazanılan Worldpuan’lar açık statülü Yapı Kredi bireysel kredi kartları ya da TLcard'lara en az 1 adet kullanıma açık Yapı Kredi bireysel kredi kartı ya da TLcard olması durumunda yüklenecektir.",
+    "Müşterilerin kampanya katılımı yapabilmesi için açık statülü en az 1 adet Yapı Kredi bireysel kredi kartlarının veya bireysel TLcard’larının olması gerekmektedir.",
+    "Kampanyaya dahil işlemler için Yapı Kredi sisteminde tanımlı olan WAT Mobilite World üye işyeri tanımları geçerli olacaktır.",
+    "Yapı ve Kredi Bankası A.Ş. ve WAT Mobilite Çözümleri Teknoloji ve Ticaret A.Ş. kampanyayı durdurma ve kampanya şartlarında değişiklik yapma hakkını saklı tutar.",
+    "Bu kampanyamıza katılımınızla birlikte, tarafınıza ait kredi ve banka kartı işlem verileriniz 1-31 Aralık 2026 tarihleri arasında, Bankalara ait sanal ve fiziki POS'lardan toplanacaktır. Kişisel verileriniz, kampanya koşullarını sağlayıp sağlamadığınızı tespit ve takip edebilmek ve kampanya koşulları doğrultusunda sizi kampanyadan yararlandırabilmek amacıyla veri sorumlusu sıfatıyla Yapı ve Kredi Bankası A.Ş (\"Yapı Kredi\") tarafından işlenecektir. Kişisel verilerinizin işlenmesi ile ilgili ayrıntılı bilgi için Yapı ve Kredi Bankası Müşterileri Kişisel Verilerin İşlenmesi Aydınlatma Metni'ni okuyabilirsiniz. Metni okumak için: https://www.yapikredi.com.tr/yapi-kredi-hakkinda/kvkk",
+    "UTTS’li aracınızla Opet istasyonlarında World Pay ile ödeme yapmak çok kolay!",
+    "Silver Logolu Mastercard'ınız ile yurt dışındaki otel harcamalarınızda %10 indirim ayrıcalığı!",
+    "World Mobil'in Fırsatlar Dünyası Yenilendi!"
    ],
    "deger": {
-    "id": "c_vakif",
-    "prov": "VakıfBank",
-    "label": "VakıfBank kredi kartı",
-    "card": "VakıfBank bireysel kredi kartları (ek ve sanal kart dahil)",
+    "id": "c_ykwat",
+    "prov": "Yapı Kredi",
+    "label": "Yapı Kredi Worldcard",
+    "card": "Yapı Kredi bireysel kredi kartları ve TLcard",
     "net": [
-     "Trugo",
-     "ZES",
-     "CTG",
-     "En Yakıt",
-     "MyCharge",
-     "Voltrun",
-     "Manas İplik"
+     "WAT"
     ],
-    "pct": 20,
-    "maxTx": 5000,
-    "cap": 300,
+    "pct": 0,
+    "fix": {
+     "min": 400,
+     "amt": 100
+    },
+    "cap": 435,
     "per": "1–31 Aralık 2026",
-    "ch": "VakıfBank Mobil › Kartınla Kazan › Hemen Katıl (önce veya sonra)",
+    "ch": "World Mobil > Hemen Katıl (ilk harcamadan önce)",
     "until": "2026-12-31",
     "terms": [
-     "Seçili şarj istasyonlarındaki harcamaların %20'si ekstre indirimi, ayda en fazla 300 TL.",
-     "Geçerli ağlar: Trugo, ZES, CTG Elektrik, En Yakıt, MyCharge, Voltrun.",
-     "5.000 TL ve üzeri işlemler, ticari kartlar, Bankomat ve Recycle Card hariç; mobil temassız ödeme hariç.",
-     "İndirim 6 Ocak 2027'de karta yansır. Express Card için katılım bedeli 9,99 TL.",
-     "Kampanya başka kampanyalarla birleştirilemez."
+     "WAT Mobilite istasyonlarında, WAT Mobilite mobil uygulamasından tek seferde 400 TL ve üzeri şarja 100 TL Worldpuan; farklı günlerde 4. harcamada 135 TL. Toplam en fazla 435 TL.",
+     "Ödeme Yapı Kredi POS'undan geçmeli. Aynı gün aynı işyerindeki 400 TL üzeri harcamalardan sadece ilki sayılır.",
+     "İlk harcamadan önce World Mobil uygulamasından Hemen Katıl'a bas.",
+     "Worldpuanlar 7 Ocak 2027'de yüklenir. VakıfBank, Albaraka, Anadolubank Worldcard'ları, Business Worldcard ve TLcard'lar, World Eko ve Business Eko kartlar hariç.",
+     "Finans kuruluşları ve ödeme hizmet sağlayıcıları üzerinden yapılan harcamalar dahil değildir."
     ],
-    "url": "https://www.vakifkart.com.tr/kampanyalar/elektrikli-sarj-istasyonlarindan-harcamalariniza-20-indirim-41255",
-    "tek": true
+    "url": "https://www.worldcard.com.tr/kampanyalar/worldun-35-yilina-ozel-wat-mobilitede-400-tl-ve-uzeri-harcamaya-435-tlye-varan-worldpuan-aralik"
    },
    "iso": "2026-12-31",
-   "durum": "ayni"
-  },
-  "c_vakifrec": {
-   "l": [
-    "Ana Sayfa > Kampanyalar > Recycle Card ile seçili elektrikli şarj istasyonlarından harcamalarınıza 500 TL İndirim!",
-    "Recycle Card ile seçili elektrikli şarj istasyonlarından harcamalarınıza 500 TL İndirim!",
-    "VakıfBank Recycle Card ile 1-31 Aralık 2026 tarihleri arasında seçili elektrikli şarj istasyonlarından yapacağınız harcamaların %20'si değerinde ekstre indirimi sunulacaktır.",
-    "Kampanya kapsamında indirim tutarı aylık en fazla 500 TL' dir.",
-    "Kampanyaya 5.000 TL ve üzeri işlemler dahil değildir.",
-    "Kampanyaya dahil olan elektrikli şarj istasyonları: TRUGO, ZES, CTG ELEKTRİK, ENYAKIT, MyCharge, VOLTRUN, EŞARJ, TESLA, SOLARGIZE, RHG ENERTÜRK, OVOLT, SHARZ.NET.",
-    "Kampanya müşteri bazında geçerlidir. Ek kart ve sanal kart ile yapılan alışverişler kampanyaya dahildir.",
-    "Kampanyaya sadece VakıfBank Mobil’de yer alan ''Kartınla Kazan'' üzerinden ''Hemen Katıl'' tuşunu tıklayarak katılım sağlayabilirsiniz.",
-    "Kampanya katılımınızı 1-31 Aralık 2026 tarihleri arasında, alışverişinizden önce veya sonra gerçekleştirebilirsiniz.",
-    "Kampanya kapsamında kazanılan ekstre indirimi 6 Ocak 2027 tarihinde açık ve bireysel statülü kartınıza yansıtılacaktır.",
-    "Kampanyaya sadece Recycle Card ile yapılan alışverişler dahildir.",
-    "Kampanyaya diğer bireysel kredi kartları, ticari kartlar ve Bankomat Kartlar ile yapılan alışverişler dahil değildir.",
-    "Mobil temassız ödeme, nakit çekim, yurt dışı, iade, iptal ve puan kullanımı işlemleri kampanyaya dahil değildir.",
-    "Bu kampanya diğer kampanyalar ile birleştirilemez.",
-    "VakıfBank kötü niyetli katılım ve kullanımları eleme hakkına sahiptir. Kampanyanın kötüye kullanımının ve/veya suistimalinin tespit edilmesi halinde VakıfBank kampanyaya katılımı iptal etme hakkını saklı tutar.",
-    "VakıfBank kampanyayı dilediği zaman durdurma ve/veya kampanya koşullarını değiştirme hakkına sahiptir.",
-    "Restoran harcamalarınızda %20'ye varan indirim!",
-    "TROY ile Getir'den alışverişinde 500 TL'ye varan indirim!",
-    "Mastercard ileTrendyol’da 3.000 TL'ye varan indirim!",
-    "TROY ile PTTAVM.com’dan alışverişlerinize 1.000 TL indirim!"
-   ],
-   "deger": {
-    "id": "c_vakifrec",
-    "prov": "VakıfBank",
-    "label": "VakıfBank Recycle Card",
-    "card": "VakıfBank Recycle Card",
-    "net": [
-     "Trugo",
-     "ZES",
-     "CTG",
-     "En Yakıt",
-     "MyCharge",
-     "Voltrun",
-     "Eşarj",
-     "Tesla",
-     "Solargize",
-     "RHG Enertürk",
-     "Ovolt",
-     "Sharz",
-     "Manas İplik"
-    ],
-    "pct": 20,
-    "maxTx": 5000,
-    "cap": 500,
-    "per": "1–31 Aralık 2026",
-    "ch": "VakıfBank Mobil › Kartınla Kazan › Hemen Katıl (önce veya sonra)",
-    "until": "2026-12-31",
-    "terms": [
-     "Sadece Recycle Card ile seçili şarj istasyonlarında %20 ekstre indirimi, ayda en fazla 500 TL.",
-     "Geçerli ağlar: Trugo, ZES, CTG Elektrik, En Yakıt, MyCharge, Voltrun, Eşarj, Tesla, Solargize, RHG Enertürk, Ovolt, Sharz.net.",
-     "5.000 TL ve üzeri işlemler, mobil temassız ödeme ve diğer VakıfBank kartları hariç.",
-     "İndirim 6 Ocak 2027'de karta yansır.",
-     "Kampanya başka kampanyalarla birleştirilemez."
-    ],
-    "url": "https://www.vakifkart.com.tr/kampanyalar/recycle-card-ile-secili-elektrikli-sarj-istasyonlarindan-harcamalariniza-500-tl-indirim-41256",
-    "tek": true
-   },
-   "iso": "2026-12-31",
-   "durum": "ayni"
+   "durum": "okunamadi",
+   "neden": "HTTP 404"
   },
   "c_on": {
    "l": [
@@ -1752,70 +1726,46 @@
     "url": "https://on.com.tr/on-kredi-karti-elektrikli-arac-sarj-kampanyasi"
    },
    "iso": "2026-12-31",
-   "durum": "ayni"
-  },
-  "c_paraf": {
-   "durum": "okunamadi",
-   "neden": "page.goto: Timeout 30000ms exceeded."
-  },
-  "c_paraf450": {
-   "durum": "okunamadi",
-   "neden": "page.goto: Timeout 30000ms exceeded."
-  },
-  "c_garshell": {
-   "l": [
-    "SHELL RECHARGE'DA 500 TL VE ÜZERİ ALIŞVERİŞE %50 BONUS!",
-    "Shell Recharge'da 500 TL ve üzeri alışverişe %50 bonus!",
-    "Sektör: Akaryakıt / Marka: Shell Recharge",
-    "İlk harcamadan önce, BonusFlaş'tan \"HEMEN KATIL\"ın tıklanması gerekmektedir.",
-    "Shell Recharge mobil uygulamasında tek seferde gerçekleştirilen, 500 TL ve üzeri harcamaya %50 bonus verilecektir.",
-    "Kampanya dahilindeki işlemlerin mutlaka Garanti BBVA POS'u kullanılarak gerçekleştirilmiş olması gerekmektedir.",
-    "Kampanyaya sadece Garanti Bonus kredi kartları, Bonus Genç, Money Bonus, Bonus Business, sanal ve ek kartlar dahildir.",
-    "Bonus Paracard'lar ve Bonus Flexi dahil değildir.",
-    "Kampanya Shell Recharge mobil uygulaması üzerinden yapılan şarj işlemleri dahildir.",
-    "Kampanya kapsamında bir müşteri, bir takvim gününde yapmış olduğu şarj işlemlerinde sadece 500 TL ve üzerindeki harcamasında %50 bonus, toplam 750 TL bonus kazanabilir.",
-    "Kampanya kapsamında aynı gün yapılan işlemlerden sadece 1 kez bonus kazanabilir.",
-    "Kampanya müşteri bazında olup kampanya süresince bir müşteri en fazla 750 TL bonus kazanabilir.",
-    "Kampanyadan yararlanabilmek için Shell Recharge Türkiye uygulamasına kayıt olunması gerekmektedir.",
-    "Kullanılmayan bonuslar 6 Şubat 2027 tarihinde geri alınacaktır.",
-    "BonusFlaş katılımı haricindeki alışverişler kampanyaya dahil değildir.",
-    "Sadece şahıs şirketi sahibi müşteriler ticari kartları ile BonusFlaş'tan kampanyaya katılım sağlayabilmektedir. Tüzel müşteriler kampanyaya dahil değildir.",
-    "Ödül kullanımları kampanyaya dahil değildir.",
-    "Kampanya kapsamındaki ödül kazanımlarınızda iade ve iptal işlemleri dikkate alınacaktır.",
-    "Shell & Turcas A.Ş. ve Garanti BBVA kampanya koşullarında değişiklik yapma hakkını saklı tutar.",
-    "TROY logolu Bonus ile sigorta işlemlerinize",
-    "Mastercard logolu kredi kartlarnda Özel Trendyol'da",
-    "Cüzdan | Kampanyalar | Ödemeler | Kartlar",
-    "BonusFlaş'ı indirmek için kodu kameranıza veya QR kod okuyucu uygulamasına taratın",
-    "Kredi kartları ve Kişisel veri Bilgilendirmesi",
-    "Yurtdışı Dijital Platform Üyeliklerinizin Kontrolü Sizde",
-    "KurumsalGizlilik SözleşmesiKontaklarSite Haritası",
-    "Kişisel Verilerin Korunması Kanunu uyarınca gerçekleştirilen ilgili “Bilgilendirme”yi okudum."
-   ],
-   "deger": {
-    "id": "c_garshell",
-    "prov": "Garanti BBVA",
-    "label": "Garanti BBVA Bonus",
-    "card": "Bonus, Bonus Genç, Money Bonus, Bonus Business (sanal ve ek dahil)",
-    "net": [
-     "Shell Recharge"
-    ],
-    "pct": 50,
-    "min": 500,
-    "cap": 750,
-    "per": "1–31 Aralık 2026",
-    "ch": "BonusFlaş › Hemen Katıl (ilk harcamadan önce) + Shell Recharge uygulaması",
-    "until": "2026-12-31",
-    "terms": [
-     "Shell Recharge uygulamasından tek seferde 500 TL ve üzeri şarja %50 bonus.",
-     "Takvim gününde en fazla 1 kez bonus; kampanya boyunca toplam en fazla 750 TL bonus.",
-     "İlk harcamadan önce BonusFlaş'ta Hemen Katıl'a bas ve Shell Recharge Türkiye uygulamasına kayıt ol.",
-     "Altın Bonus, Bonus Paracard ve Bonus Flexi hariç. Ödeme Garanti BBVA POS'undan geçmeli. Kullanılmayan bonuslar 6 Şubat 2027'de geri alınır."
-    ],
-    "url": "https://www.bonus.com.tr/kampanyalar/shell-recharge-bonus-kampanyasi"
-   },
-   "iso": "2026-12-31",
-   "durum": "ayni"
+   "durum": "degisti",
+   "fark_iso": "2027-01-01",
+   "simdi": [
+    "ON Kredi Kartı Elektrikli Araç Şarj Kampanyası",
+    "KampanyalarON Kredi Kartı Elektrikli Araç Şarj Kampanyası",
+    "Elektrikli araç şarj istasyonlarında 500 TL’ye varan iade fırsatı!",
+    "Kampanya 01.01.2027 00:01 ile 31.01.2027 23:59 tarihleri arasında yapılan harcamalar için geçerli olacaktır.",
+    "Kampanyadan sadece ON Dijital müşterileri faydalanabilir.",
+    "Kampanyadan faydalanmaya başlamak için ilk harcamadan önce ON Dijital'den \"Hemen Katıl\" butonuna tıklayarak kampanyaya kaydolması gerekmektedir.",
+    "Kampanya kapsamında Elektrikli Araç Şarj sektöründe yapacağın harcamaların %20’si, en fazla 500 TL iade verilecektir.",
+    "Harcamanın Fiziki veya Sanal ON Kredi Kartı ile yapılması gerekmektedir.",
+    "Kampanya kapsamında bir müşteri en fazla 500 TL iade kazanabilir.",
+    "Kampanya kapsamında yapılan harcamalarda iade ve iptal işlemleri dikkate alınacaktır, iptal veya iade sonucu harcama tutarında değişiklik olması halinde yapılacak iade tutarı da değişiklik gösterebilir.",
+    "Kampanya kapsamında firmaların kendi cüzdan uygulamalarına para yüklenerek yapılan alışveriş işlemler ve cüzdan ödemeleri veya bakiye yüklemeleri kampanya kapsamı dışındadır.",
+    "Kampanyadan kazanılan nakit iadeler 5 iş gününde kredi kartına yansıtılacaktır.",
+    "Alışverişin gerçekleştirildiği iş yerinin sistemde kayıtlı sektör bilgisinin doğru olmasının sorumluluğu iş yerine aittir.",
+    "İadenin yüklenebilmesi için Kredi Kartının açık statüde olması gerekmektedir.",
+    "ON Dijital Burgan Bank kampanya koşullarında değişiklik yapma ve kampanyayı durdurma hakkını saklı tutar.",
+    "ON’un Kazandıran Dünyasında Sizi Başka Neler Bekliyor?",
+    "Tüm bankacılık işlemlerini ON Dijital rahatlığında dilediğin yerden dilediğin zaman gerçekleştirebilirsin.",
+    "Gündüz para çekip yatırsan da faiz kazanabileceğin, gündüz vadesiz gece vadeli ON Hesap ile birikimlerini “her zaman avantajlı oranlarda” değerlendirebilirsin.",
+    "3 aya kadar erteleme fırsatıyla uygun faiz oranlarıyla ON İhtiyaç Kredisi’nden faydalanabilirsin.",
+    "Hesabında nakit olmasa da Süper Ek Hesap ile acil ihtiyaçlarına anında çözüm bulabilirsin.",
+    "Avantajlı Vadeli Hesap faizi ile birikimlerini düzenli olarak büyütebilir, Hisse Senedi Hesabı açarak yıllık bakım ücreti ödemeden geleceğine yatırım yapabilirsin.",
+    "EFT, Havale ve FAST ile yapacağın 7/24 para transferlerine hiçbir zaman ücret ödemezsin.",
+    "ON Kredi Kartı ve ON Banka Kartı ile harcama yaptıkça iade kazanırsın.",
+    "Döviz ve kıymetli maden alım satım işlemlerini, haftanın her günü, her saati, canlı kurlar ve avantajlı makas aralığıyla ON FX’ten gerçekleştirirsin.",
+    "Sana özel kampanyalar ile ON’lu olmanın keyfini Avantajlar Dünyası’yla çıkarırsın.",
+    "Özturanlar Mobilya’dan yapacağın alışverişe özel vade farksız Alışveriş Kredisi ON'da!",
+    "Bellona mağazalarından yapacağın alışverişe özel %0 faizli, ilk taksiti 3 ay ertelemeli Alışveriş Kredisi ON'da!",
+    "ON’lulara özel n11.com’da 350 TL Hediye Çeki Fırsatı!",
+    "APSIYON davet kodu ile hemen ON’lu olun! ON Maximum Kredi Kartı ile yapacağınız aidat ödemelerinin %50’si iade!",
+    "MERHABAON davet kodu ile hemen ON’lu olun! Migros Uygulaması ve Migros Websitesinde ON Maximum Kredi Kartı ile yapacağınız harcamaların %50’si iade!",
+    "ON’lulara özel Mr Usta'da tüm hizmetlerde %50 indirim.",
+    "ON Hesap | Gece ve Gündüz Ayrımı Olmadan Avantajlı Faiz",
+    "Güvenli Elektronik Bankacılık Hizmetlerimiz",
+    "Kıymetli Madenler Sorumlu Tedarik Zinciri Politikası",
+    "Kıymetli Madenler Tedarik Zinciri Raporları",
+    "Kişisel Verilerin Korunması Hakkında Aydınlatma Metni"
+   ]
   },
   "c_garovolt": {
    "l": [
@@ -1871,7 +1821,214 @@
     "url": "https://www.bonus.com.tr/kampanyalar/ovolt-akaryakit-bonus-kampanyasi"
    },
    "iso": "2026-12-31",
-   "durum": "ayni"
+   "durum": "degisti",
+   "fark_iso": "2027-01-01",
+   "simdi": [
+    "OVOLT'TA 350 TL VE ÜZERİ ALIŞVERİŞE 75 TL BONUS!",
+    "Ovolt'ta 350 TL ve üzeri alışverişe 75 TL bonus!",
+    "İlk harcamadan önce, BonusFlaş'tan \"HEMEN KATIL\"ın tıklanması gerekmektedir.",
+    "Ovolt'ta tek seferde gerçekleştirilen, 350 TL ve üzeri harcamaya 75 TL bonus verilecektir.",
+    "Kampanya dahilindeki işlemlerin mutlaka Garanti BBVA POS'u kullanılarak gerçekleştirilmiş olması gerekmektedir.",
+    "Kampanyaya sadece Garanti Bonus kredi kartları, Bonus Genç, Money Bonus, Bonus Business, Paracard, sanal ve ek kartlar dahildir.",
+    "Altın Bonus ve Bonus Flexi dahil değildir.",
+    "Kampanyaya Ovolt şarj istasyonlarından ve Ovolt mobil uygulaması üzerinden yapılan dolum işlemleri dahildir.",
+    "Kampanya kapsamında bir müşteri, bir takvim gününde yapmış olduğu şarj işlemlerinde sadece 350 TL ve üzerindeki ilk harcamasında 75 TL bonus, toplam 750 TL bonus kazanabilir.",
+    "Kampanya kapsamında aynı gün yapılan işlemlerden sadece 1 kez bonus kazanabilir.",
+    "Kampanya müşteri bazında olup kampanya süresince bir müşteri en fazla 750 TL bonus kazanabilir.",
+    "Kullanılmayan bonuslar 6 Şubat 2027 tarihinde geri alınacaktır.",
+    "BonusFlaş katılımı haricindeki alışverişler kampanyaya dahil değildir.",
+    "Sadece şahıs şirketi sahibi müşteriler ticari kartları ile BonusFlaş'tan kampanyaya katılım sağlayabilmektedir. Tüzel müşteriler kampanyaya dahil değildir.",
+    "Ödül kullanımları kampanyaya dahil değildir.",
+    "Kampanya kapsamındaki ödül kazanımlarınızda iade ve iptal işlemleri dikkate alınacaktır.",
+    "Ovolt ve Garanti BBVA kampanya koşullarında değişiklik yapma hakkını saklı tutar.",
+    "Bu kampanyanın süresi dolmuştur. Güncel Bonus Kredi Kartı kampanyalarını takip edin fırsatları kaçırmayın.",
+    "Garanti BBVA POS'u olan okullarda peşin ödemelerinize",
+    "Giyim, ayakkabı ve çanta alışverişlerinize toplam",
+    "Cüzdan | Kampanyalar | Ödemeler | Kartlar",
+    "BonusFlaş'ı indirmek için kodu kameranıza veya QR kod okuyucu uygulamasına taratın",
+    "Kredi kartları ve Kişisel veri Bilgilendirmesi",
+    "Yurtdışı Dijital Platform Üyeliklerinizin Kontrolü Sizde",
+    "KurumsalGizlilik SözleşmesiKontaklarSite Haritası",
+    "Kişisel Verilerin Korunması Kanunu uyarınca gerçekleştirilen ilgili “Bilgilendirme”yi okudum."
+   ]
+  },
+  "c_garshell": {
+   "l": [
+    "SHELL RECHARGE'DA 500 TL VE ÜZERİ ALIŞVERİŞE %50 BONUS!",
+    "Shell Recharge'da 500 TL ve üzeri alışverişe %50 bonus!",
+    "Sektör: Akaryakıt / Marka: Shell Recharge",
+    "İlk harcamadan önce, BonusFlaş'tan \"HEMEN KATIL\"ın tıklanması gerekmektedir.",
+    "Shell Recharge mobil uygulamasında tek seferde gerçekleştirilen, 500 TL ve üzeri harcamaya %50 bonus verilecektir.",
+    "Kampanya dahilindeki işlemlerin mutlaka Garanti BBVA POS'u kullanılarak gerçekleştirilmiş olması gerekmektedir.",
+    "Kampanyaya sadece Garanti Bonus kredi kartları, Bonus Genç, Money Bonus, Bonus Business, sanal ve ek kartlar dahildir.",
+    "Bonus Paracard'lar ve Bonus Flexi dahil değildir.",
+    "Kampanya Shell Recharge mobil uygulaması üzerinden yapılan şarj işlemleri dahildir.",
+    "Kampanya kapsamında bir müşteri, bir takvim gününde yapmış olduğu şarj işlemlerinde sadece 500 TL ve üzerindeki harcamasında %50 bonus, toplam 750 TL bonus kazanabilir.",
+    "Kampanya kapsamında aynı gün yapılan işlemlerden sadece 1 kez bonus kazanabilir.",
+    "Kampanya müşteri bazında olup kampanya süresince bir müşteri en fazla 750 TL bonus kazanabilir.",
+    "Kampanyadan yararlanabilmek için Shell Recharge Türkiye uygulamasına kayıt olunması gerekmektedir.",
+    "Kullanılmayan bonuslar 6 Şubat 2027 tarihinde geri alınacaktır.",
+    "BonusFlaş katılımı haricindeki alışverişler kampanyaya dahil değildir.",
+    "Sadece şahıs şirketi sahibi müşteriler ticari kartları ile BonusFlaş'tan kampanyaya katılım sağlayabilmektedir. Tüzel müşteriler kampanyaya dahil değildir.",
+    "Ödül kullanımları kampanyaya dahil değildir.",
+    "Kampanya kapsamındaki ödül kazanımlarınızda iade ve iptal işlemleri dikkate alınacaktır.",
+    "Shell & Turcas A.Ş. ve Garanti BBVA kampanya koşullarında değişiklik yapma hakkını saklı tutar.",
+    "TROY logolu Bonus ile sigorta işlemlerinize",
+    "Mastercard logolu kredi kartlarnda Özel Trendyol'da",
+    "Cüzdan | Kampanyalar | Ödemeler | Kartlar",
+    "BonusFlaş'ı indirmek için kodu kameranıza veya QR kod okuyucu uygulamasına taratın",
+    "Kredi kartları ve Kişisel veri Bilgilendirmesi",
+    "Yurtdışı Dijital Platform Üyeliklerinizin Kontrolü Sizde",
+    "KurumsalGizlilik SözleşmesiKontaklarSite Haritası",
+    "Kişisel Verilerin Korunması Kanunu uyarınca gerçekleştirilen ilgili “Bilgilendirme”yi okudum."
+   ],
+   "deger": {
+    "id": "c_garshell",
+    "prov": "Garanti BBVA",
+    "label": "Garanti BBVA Bonus",
+    "card": "Bonus, Bonus Genç, Money Bonus, Bonus Business (sanal ve ek dahil)",
+    "net": [
+     "Shell Recharge"
+    ],
+    "pct": 50,
+    "min": 500,
+    "cap": 750,
+    "per": "1–31 Aralık 2026",
+    "ch": "BonusFlaş › Hemen Katıl (ilk harcamadan önce) + Shell Recharge uygulaması",
+    "until": "2026-12-31",
+    "terms": [
+     "Shell Recharge uygulamasından tek seferde 500 TL ve üzeri şarja %50 bonus.",
+     "Takvim gününde en fazla 1 kez bonus; kampanya boyunca toplam en fazla 750 TL bonus.",
+     "İlk harcamadan önce BonusFlaş'ta Hemen Katıl'a bas ve Shell Recharge Türkiye uygulamasına kayıt ol.",
+     "Altın Bonus, Bonus Paracard ve Bonus Flexi hariç. Ödeme Garanti BBVA POS'undan geçmeli. Kullanılmayan bonuslar 6 Şubat 2027'de geri alınır."
+    ],
+    "url": "https://www.bonus.com.tr/kampanyalar/shell-recharge-bonus-kampanyasi"
+   },
+   "iso": "2026-12-31",
+   "durum": "degisti",
+   "fark_iso": "2027-01-01",
+   "simdi": [
+    "SHELL RECHARGE'DA 500 TL VE ÜZERİ ALIŞVERİŞE %50 BONUS!",
+    "Shell Recharge'da 500 TL ve üzeri alışverişe %50 bonus!",
+    "Sektör: Akaryakıt / Marka: Shell Recharge",
+    "İlk harcamadan önce, BonusFlaş'tan \"HEMEN KATIL\"ın tıklanması gerekmektedir.",
+    "Shell Recharge mobil uygulamasında tek seferde gerçekleştirilen, 500 TL ve üzeri harcamaya %50 bonus verilecektir.",
+    "Kampanya dahilindeki işlemlerin mutlaka Garanti BBVA POS'u kullanılarak gerçekleştirilmiş olması gerekmektedir.",
+    "Kampanyaya sadece Garanti Bonus kredi kartları, Bonus Genç, Money Bonus, Bonus Business, sanal ve ek kartlar dahildir.",
+    "Bonus Paracard'lar ve Bonus Flexi dahil değildir.",
+    "Kampanya Shell Recharge mobil uygulaması üzerinden yapılan şarj işlemleri dahildir.",
+    "Kampanya kapsamında bir müşteri, bir takvim gününde yapmış olduğu şarj işlemlerinde sadece 500 TL ve üzerindeki harcamasında %50 bonus, toplam 750 TL bonus kazanabilir.",
+    "Kampanya kapsamında aynı gün yapılan işlemlerden sadece 1 kez bonus kazanabilir.",
+    "Kampanya müşteri bazında olup kampanya süresince bir müşteri en fazla 750 TL bonus kazanabilir.",
+    "Kampanyadan yararlanabilmek için Shell Recharge Türkiye uygulamasına kayıt olunması gerekmektedir.",
+    "Kullanılmayan bonuslar 6 Şubat 2027 tarihinde geri alınacaktır.",
+    "BonusFlaş katılımı haricindeki alışverişler kampanyaya dahil değildir.",
+    "Sadece şahıs şirketi sahibi müşteriler ticari kartları ile BonusFlaş'tan kampanyaya katılım sağlayabilmektedir. Tüzel müşteriler kampanyaya dahil değildir.",
+    "Ödül kullanımları kampanyaya dahil değildir.",
+    "Kampanya kapsamındaki ödül kazanımlarınızda iade ve iptal işlemleri dikkate alınacaktır.",
+    "Shell & Turcas A.Ş. ve Garanti BBVA kampanya koşullarında değişiklik yapma hakkını saklı tutar.",
+    "Bu kampanyanın süresi dolmuştur. Güncel Bonus Kredi Kartı kampanyalarını takip edin fırsatları kaçırmayın.",
+    "Garanti BBVA POS'u olan okullarda peşin ödemelerinize",
+    "Giyim, ayakkabı ve çanta alışverişlerinize toplam",
+    "Cüzdan | Kampanyalar | Ödemeler | Kartlar",
+    "BonusFlaş'ı indirmek için kodu kameranıza veya QR kod okuyucu uygulamasına taratın",
+    "Kredi kartları ve Kişisel veri Bilgilendirmesi",
+    "Yurtdışı Dijital Platform Üyeliklerinizin Kontrolü Sizde",
+    "KurumsalGizlilik SözleşmesiKontaklarSite Haritası",
+    "Kişisel Verilerin Korunması Kanunu uyarınca gerçekleştirilen ilgili “Bilgilendirme”yi okudum."
+   ]
+  },
+  "c_paraf": {
+   "durum": "okunamadi",
+   "neden": "page.goto: Timeout 30000ms exceeded."
+  },
+  "c_paraf450": {
+   "durum": "okunamadi",
+   "neden": "page.goto: Timeout 30000ms exceeded."
+  },
+  "c_vakifrec": {
+   "l": [
+    "Ana Sayfa > Kampanyalar > Recycle Card ile seçili elektrikli şarj istasyonlarından harcamalarınıza 500 TL İndirim!",
+    "Recycle Card ile seçili elektrikli şarj istasyonlarından harcamalarınıza 500 TL İndirim!",
+    "VakıfBank Recycle Card ile 1-31 Aralık 2026 tarihleri arasında seçili elektrikli şarj istasyonlarından yapacağınız harcamaların %20'si değerinde ekstre indirimi sunulacaktır.",
+    "Kampanya kapsamında indirim tutarı aylık en fazla 500 TL' dir.",
+    "Kampanyaya 5.000 TL ve üzeri işlemler dahil değildir.",
+    "Kampanyaya dahil olan elektrikli şarj istasyonları: TRUGO, ZES, CTG ELEKTRİK, ENYAKIT, MyCharge, VOLTRUN, EŞARJ, TESLA, SOLARGIZE, RHG ENERTÜRK, OVOLT, SHARZ.NET.",
+    "Kampanya müşteri bazında geçerlidir. Ek kart ve sanal kart ile yapılan alışverişler kampanyaya dahildir.",
+    "Kampanyaya sadece VakıfBank Mobil’de yer alan ''Kartınla Kazan'' üzerinden ''Hemen Katıl'' tuşunu tıklayarak katılım sağlayabilirsiniz.",
+    "Kampanya katılımınızı 1-31 Aralık 2026 tarihleri arasında, alışverişinizden önce veya sonra gerçekleştirebilirsiniz.",
+    "Kampanya kapsamında kazanılan ekstre indirimi 6 Ocak 2027 tarihinde açık ve bireysel statülü kartınıza yansıtılacaktır.",
+    "Kampanyaya sadece Recycle Card ile yapılan alışverişler dahildir.",
+    "Kampanyaya diğer bireysel kredi kartları, ticari kartlar ve Bankomat Kartlar ile yapılan alışverişler dahil değildir.",
+    "Mobil temassız ödeme, nakit çekim, yurt dışı, iade, iptal ve puan kullanımı işlemleri kampanyaya dahil değildir.",
+    "Bu kampanya diğer kampanyalar ile birleştirilemez.",
+    "VakıfBank kötü niyetli katılım ve kullanımları eleme hakkına sahiptir. Kampanyanın kötüye kullanımının ve/veya suistimalinin tespit edilmesi halinde VakıfBank kampanyaya katılımı iptal etme hakkını saklı tutar.",
+    "VakıfBank kampanyayı dilediği zaman durdurma ve/veya kampanya koşullarını değiştirme hakkına sahiptir.",
+    "Restoran harcamalarınızda %20'ye varan indirim!",
+    "TROY ile Getir'den alışverişinde 500 TL'ye varan indirim!",
+    "Mastercard ileTrendyol’da 3.000 TL'ye varan indirim!",
+    "TROY ile PTTAVM.com’dan alışverişlerinize 1.000 TL indirim!"
+   ],
+   "deger": {
+    "id": "c_vakifrec",
+    "prov": "VakıfBank",
+    "label": "VakıfBank Recycle Card",
+    "card": "VakıfBank Recycle Card",
+    "net": [
+     "Trugo",
+     "ZES",
+     "CTG",
+     "En Yakıt",
+     "MyCharge",
+     "Voltrun",
+     "Eşarj",
+     "Tesla",
+     "Solargize",
+     "RHG Enertürk",
+     "Ovolt",
+     "Sharz",
+     "Manas İplik"
+    ],
+    "pct": 20,
+    "maxTx": 5000,
+    "cap": 500,
+    "per": "1–31 Aralık 2026",
+    "ch": "VakıfBank Mobil › Kartınla Kazan › Hemen Katıl (önce veya sonra)",
+    "until": "2026-12-31",
+    "terms": [
+     "Sadece Recycle Card ile seçili şarj istasyonlarında %20 ekstre indirimi, ayda en fazla 500 TL.",
+     "Geçerli ağlar: Trugo, ZES, CTG Elektrik, En Yakıt, MyCharge, Voltrun, Eşarj, Tesla, Solargize, RHG Enertürk, Ovolt, Sharz.net.",
+     "5.000 TL ve üzeri işlemler, mobil temassız ödeme ve diğer VakıfBank kartları hariç.",
+     "İndirim 6 Ocak 2027'de karta yansır.",
+     "Kampanya başka kampanyalarla birleştirilemez."
+    ],
+    "url": "https://www.vakifkart.com.tr/kampanyalar/recycle-card-ile-secili-elektrikli-sarj-istasyonlarindan-harcamalariniza-500-tl-indirim-41256",
+    "tek": true
+   },
+   "iso": "2026-12-31",
+   "durum": "degisti",
+   "fark_iso": "2027-01-01",
+   "simdi": [
+    "Ana Sayfa > Kampanyalar > Recycle Card ile seçili elektrikli şarj istasyonlarından harcamalarınıza 500 TL İndirim!",
+    "Recycle Card ile seçili elektrikli şarj istasyonlarından harcamalarınıza 500 TL İndirim!",
+    "VakıfBank Recycle Card ile 1-31 Aralık 2026 tarihleri arasında seçili elektrikli şarj istasyonlarından yapacağınız harcamaların %20'si değerinde ekstre indirimi sunulacaktır.",
+    "Kampanya kapsamında indirim tutarı aylık en fazla 500 TL' dir.",
+    "Kampanyaya 5.000 TL ve üzeri işlemler dahil değildir.",
+    "Kampanyaya dahil olan elektrikli şarj istasyonları: TRUGO, ZES, CTG ELEKTRİK, ENYAKIT, MyCharge, VOLTRUN, EŞARJ, TESLA, SOLARGIZE, RHG ENERTÜRK, OVOLT, SHARZ.NET.",
+    "Kampanya müşteri bazında geçerlidir. Ek kart ve sanal kart ile yapılan alışverişler kampanyaya dahildir.",
+    "Kampanyaya sadece VakıfBank Mobil’de yer alan ''Kartınla Kazan'' üzerinden ''Hemen Katıl'' tuşunu tıklayarak katılım sağlayabilirsiniz.",
+    "Kampanya katılımınızı 1-31 Aralık 2026 tarihleri arasında, alışverişinizden önce veya sonra gerçekleştirebilirsiniz.",
+    "Kampanya kapsamında kazanılan ekstre indirimi 6 Ocak 2027 tarihinde açık ve bireysel statülü kartınıza yansıtılacaktır.",
+    "Kampanyaya sadece Recycle Card ile yapılan alışverişler dahildir.",
+    "Kampanyaya diğer bireysel kredi kartları, ticari kartlar ve Bankomat Kartlar ile yapılan alışverişler dahil değildir.",
+    "Mobil temassız ödeme, nakit çekim, yurt dışı, iade, iptal ve puan kullanımı işlemleri kampanyaya dahil değildir.",
+    "Bu kampanya diğer kampanyalar ile birleştirilemez.",
+    "VakıfBank kötü niyetli katılım ve kullanımları eleme hakkına sahiptir. Kampanyanın kötüye kullanımının ve/veya suistimalinin tespit edilmesi halinde VakıfBank kampanyaya katılımı iptal etme hakkını saklı tutar.",
+    "VakıfBank kampanyayı dilediği zaman durdurma ve/veya kampanya koşullarını değiştirme hakkına sahiptir.",
+    "Mastercard sahiplerine Galataport otopark ödemelerinde %50 indirim!",
+    "Restoran harcamalarınızda %20'ye varan indirim!",
+    "Karcher online’dan yapacağınız alışverişlere %15 indirim!"
+   ]
   },
   "c_ziraat": {
    "l": [
@@ -1938,7 +2095,13 @@
     "tek": true
    },
    "iso": "2026-12-31",
-   "durum": "ayni"
+   "durum": "degisti",
+   "fark_iso": "2027-01-01",
+   "simdi": [
+    "Bankkart Mobil uygulaması iOS ve Android platformlarında yayında! Sitenin üst kısmında bulunan \"Bankkart Mobil\" linkini kullanarak uygulama hakkında detaylı bilgi alabilirsiniz.",
+    "Bankkart ile ilgili merak ettiğiniz tüm sorulara Sıkça Sorulan Sorular sayfasında Bankkart başlığı altından erişebilirsiniz.",
+    "Bize Ulaşın Sıkça Sorulan Sorular Ödeme Noktaları Güvenli E-Ticaret Program Ortakları Sözleşmeler"
+   ]
   },
   "c_vfred": {
    "l": [
@@ -1999,116 +2162,148 @@
     ],
     "url": "https://zes.net/tr/kampanyalar/vodafonered"
    },
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
-  "c_vfpay": {
+  "c_vakif": {
    "l": [
-    "Türkiye’nin dört bir yanında sunduğumuz kesintisiz şarj istasyonlarımızla, şimdi daha da avantajlı kampanyalarla yanınızdayız.",
-    "Kampanya 24.07.2026 - 31.12.2026 tarihleri arasında geçerlidir. Kampanya bitiş tarihinden sonra yapılan harcamalar için nakit iade yüklemesi yapılmayacaktır.",
-    "Kampanyadan Vodafone Pay Fiziksel Kart veya Sanal Kart ile Vodafone Pay uygulaması üzerinden kampanya döneminde harcama yapan kullanıcılar yararlanabilir.",
-    "Kampanya kapsamında Zes istasyonlarında yapacağın her harcamada %15, toplamda ise bir kullanıcıya en fazla 500 TL nakit iade yatırılacaktır.",
-    "Kampanyadan yararlanabilmek için harcama yapmadan önce Vodafone Pay Uygulaması içerisindeki Kampanyalar alanında bulunan “Vodafone Pay ZES Kampanyası”nda yer alan “Kampanyaya Katıl” butonuna tıklanarak kampanyaya katılım talebinin iletilmiş olması gerekmektedir. Buton tıklandığında talebiniz otomatik olarak alınacaktır. Talep iletilmeden önce yapılan harcamalar için kampanya kapsamında nakit iade yüklemesi yapılmayacaktır.",
-    "Vodafone Pay’de yer alan diğer kart kampanyaları ile birleştirilemez. Vodafone Telefon ve Ev İnterneti Fatura, Kolay Paket Yükleme, İstanbulkart Bakiye Yükleme ve Kurum Fatura ödemeleri bu kampanya kazanımına dahil değildir.",
-    "Vodafone Pay numara değişikliği yapıldığı durumlarda, kullanıcıların kampanyadan faydalanabilmeleri için tekrar \"Kampanyaya Katıl\" butonuna tıklamaları gerekmektedir.",
-    "Kullanıcıların işlemleri takip edilecek olup, kampanyayı suistimal ettiği ve/veya yasa dışı işlemler gerçekleştirmek amacıyla kullandığı, gerçek olmayan ancak gerçek alışveriş izlenimi yaratan işlemler, aynı iş yerinden şüpheli sürede veya sıra dışı adette yapılan işlemler, bölünerek gerçekleştirilen işlemler vb.tespit edilen kullanıcılara nakit iade yüklemesi yapılmayacak, nakit iade yüklemesi yapılan kullanıcılardan bu tutarlar geri alınacaktır.",
-    "Kazanılan nakit iade, Vodafone Pay Fiziksel Kart, Sanal Kart ve/veya Vodafone Pay uygulaması üzerinden TR Karekod (QR) ile işlem yapılabilen her yerde kullanılabilir.",
-    "Nakit iadenin yükleneceği anda, kullanıcının hesabında en az 1 adet Vodafone Pay Kart'ının aktif olması gerekir. Hesabında aktif Vodafone Pay Kart bulunmayan kullanıcılara nakit iade yüklemesi yapılamayacaktır.",
-    "Uygulama mağazalarından Vodafone Pay uygulamasını indirerek anında ücretsiz sanal kart oluşturabilir,",
-    "Vodafone Mağazaları’ndan Vodafone Pay Fiziksel Kart satın alabilirsiniz.",
-    "Kampanyalar hakkında detaylı bilgi almak için 0212 942 21 21 telefon numarası üzerinden Vodafone Pay Müşteri Hizmetleri’ne ulaşarak destek alabilirsiniz.",
-    "Vodafone Elektronik Para ve Ödeme Hizmetleri A.Ş ve Zes herhangi bir zamanda kampanya değiştirme ve kampanyayı gerekçe belirtmeksizin iptal etme, durdurma, uzatma ya da sona erdirme hak ve yetkisine sahiptir.",
-    "Kampanyanın süresi içerisinde herhangi bir değişiklik yapılması halinde, bu durum katılımcılara açık ve net bir şekilde duyurulacaktır.",
-    "Kampanya, 21 Aralık 2026 21:00 – 22 Aralık 2026 08:00 tarihleri arasında Zes’in kampanyaya dahil lokasyonlarında geçerlidir. Bu saatler arasında başlatılan şarj işlemlerinde, geçerli şarj hizmeti bedeline (TL/kWh, KDV dahil) %21 indirim otomatik...",
-    "Kampanya, Vodafone Red (Red Premium & Red Elite) müşterilerine 16 Şubat 2026 – 31 Aralık 2026 tarihleri arasında Zes’in şarj ağı içerisinde yer alan halka açık şarj istasyonlarında geçerlidir. Kampanya, Zes tarafında bireysel müşteriler için geçerli...",
-    "Kampanya, 31 Aralık 2026 tarihlerine kadar yalnızca Metro Market’in Nilüfer, Kepez, Mersin, Kozyatağı ve Güneşli mağazalarında yapılan, kampanya koşullarına uygun alışverişlerde geçerlidir. Kampanya kapsamında, alkol ve tütün ürünleri hariç 5.000...",
-    "Kampanya 24.07.2026 - 31.12.2026 tarihleri arasında geçerlidir. Kampanya bitiş tarihinden sonra yapılan harcamalar için nakit iade yüklemesi yapılmayacaktır. Kampanyadan Vodafone Pay Fiziksel Kart veya Sanal Kart ile Vodafone Pay uygulaması...",
-    "Kampanya, 2 Kasım – 30 Aralık 2026 tarihleri arasında katılımcı HerLastik bayilerinde geçerlidir. Bu tarih aralığı dışında düzenlenen faturalar kampanya kapsamı dışındadır. • Tek seferde en az 4 adet Pirelli marka oto veya SUV (4x4) yaz, kış veya...",
-    "Kampanya, 20.01.2026-31.12.2026 tarihleri arasında geçerlidir. Kampanya kapsamında, Anadolu Sigorta’da yürürlükte aktif kasko sigortası bulunan tüm bireysel müşteriler, Sigortam Cepte’den ayda bir kez alabilecekleri kampanya kodu ile Zes’in...",
-    "Kampanya, TAV Passport müşterileri için 5 Mayıs 2026 – 31 Aralık 2026 tarihleri arasında Zes’in şarj ağı içerisinde yer alan halka açık şarj istasyonlarında geçerlidir. Kampanya, Zes tarafında bireysel müşteriler için geçerli olup, kurumsal...",
-    "Kampanya tarihi: 1 Ağustos – 30 Haziran 2026 Kod geçerlilik tarihi: 30 Haziran 2026 Voltify’dan elektrikli araç kiralayanlara özel Zes’te %10 indirim imkanı sağlıyoruz. Bir müşteri bir kodu uygulamaya tanımladığında kampanya süresince indirimden...",
-    "Kampanya, 27 Ağustos 2026 saat 00:00 ile 7 Eylül 2026 saat 23:59 arasında başlatılan şarj işlemleri için geçerlidir. Kampanya süresince, Türkiye genelindeki Zes Şarj Ağı içerisinde yer alan tüm DC ve HPC şarj istasyonlarında gerçekleştirilen uygun...",
-    "Müşteri hizmetleriyle ilgili tüm sorularınız için bizimle iletişime geçebilirsiniz. Aşağıdaki formu doldurarak taleplerinizi kolayca iletebilirsiniz."
+    "Ana Sayfa > Kampanyalar > Elektrikli şarj istasyonlarından harcamalarınıza %20 indirim!",
+    "Elektrikli şarj istasyonlarından harcamalarınıza %20 indirim!",
+    "VakıfBank bireysel kredi kartı ile 1-31 Aralık 2026 tarihleri arasında VakıfBank üye iş yerlerinde seçili elektrikli şarj istasyonlarından yapacağınız harcamaların %20'si değerinde ekstre indirimi sunulacaktır.",
+    "Kampanya kapsamında indirim tutarı aylık en fazla 300 TL'dir.",
+    "Kampanyaya 5.000 TL ve üzeri işlemler dahil değildir.",
+    "Kampanyaya dahil olan elektrikli şarj istasyonları: TRUGO, ZES, CTG ELEKTRİK, ENYAKIT, MyCharge, VOLTRUN.",
+    "Kampanya müşteri bazında geçerlidir. Ek kart ve sanal kart ile yapılan alışverişler kampanyaya dahildir.",
+    "Kampanyaya sadece VakıfBank Mobil’de yer alan ''Kartınla Kazan'' üzerinden ''Hemen Katıl'' butonunu tıklayarak katılım sağlayabilirsiniz.",
+    "Kampanya katılımınızı 1-31 Aralık 2026 tarihleri arasında, alışverişinizden önce veya sonra gerçekleştirebilirsiniz.",
+    "Kampanya kapsamında kazanılan ekstre indirimi 6 Ocak 2027 tarihinde açık ve bireysel statülü kartınıza yansıtılacaktır.",
+    "Kampanyaya ticari kartlar, Bankomat Kartlar ve Recycle Card ile yapılan alışverişler, mobil temassız ödeme, nakit çekim, yurt dışı, iade, iptal ve puan kullanımı işlemleri dahil değildir.",
+    "İşlem iptal/iade durumunda yüklenen indirim geri alınacak olup, ilgili tutar kadar kartınıza borç yansıtılacaktır.",
+    "Express Card sahipleri için kampanya katılım bedeli 9,99 TL'dir.",
+    "Bu kampanya diğer kampanyalar ile birleştirilemez.",
+    "VakıfBank kötü niyetli katılım ve kullanımları eleme hakkına sahiptir. Kampanyanın kötüye kullanımının ve/veya suistimalinin tespit edilmesi halinde VakıfBank kampanyaya katılımı iptal etme hakkını saklı tutar.",
+    "VakıfBank kampanyayı dilediği zaman durdurma ve/veya kampanya koşullarını değiştirme hakkına sahiptir.",
+    "Gıda, giyim ve kozmetik alışverişlerinize 1.500 TL Worldpuan!",
+    "Özdilek'ten 3.500 TL ve üzeri alışverişinize 350 TL Worldpuan!",
+    "Adidas mağazalarından 6.000 TL ve üzeri alışverişe 635 TL Worldpuan!",
+    "Restoran harcamalarınızda %20'ye varan indirim!"
    ],
    "deger": {
-    "id": "c_vfpay",
-    "prov": "Vodafone",
-    "label": "Vodafone Pay",
-    "card": "Vodafone Pay fiziksel veya sanal kart",
+    "id": "c_vakif",
+    "prov": "VakıfBank",
+    "label": "VakıfBank kredi kartı",
+    "card": "VakıfBank bireysel kredi kartları (ek ve sanal kart dahil)",
     "net": [
-     "ZES"
+     "Trugo",
+     "ZES",
+     "CTG",
+     "En Yakıt",
+     "MyCharge",
+     "Voltrun",
+     "Manas İplik"
     ],
-    "pct": 15,
-    "cap": 500,
-    "per": "31 Aralık 2026'ya kadar",
-    "ch": "Vodafone Pay › Kampanyalar › Vodafone Pay ZES Kampanyası › Kampanyaya Katıl (önce)",
-    "until": "2026-12-31",
-    "terms": [
-     "Vodafone Pay kartıyla ZES istasyonlarındaki her harcamaya %15 nakit iade, toplam en fazla 500 TL.",
-     "Harcamadan önce Vodafone Pay uygulamasında Kampanyaya Katıl'a bas.",
-     "Vodafone Pay'deki diğer kart kampanyalarıyla birleşmez."
-    ],
-    "url": "https://zes.net/tr/kampanyalar/vodafonepay"
-   },
-   "iso": "2026-12-31",
-   "durum": "ayni"
-  },
-  "c_ykwat": {
-   "l": [
-    "Hemen başvurun, kartınız kapınıza gelsin!",
-    "World’ün 35. yılına özel WAT Mobilite'de 400 TL ve üzeri harcamaya 435 TL'ye varan Worldpuan!",
-    "World’ün 35. yılına özel WAT Mobilite Elektrikli Araç Şarj İstasyonlarında tek seferde yapılacak 400 TL ve üzeri harcamalarda 100 TL, toplamda 435 TL'ye varan Worldpuan!",
-    "1-31 Aralık 2026 tarihleri arasında, ilk alışverişten önce World Mobil uygulamasından kampanyaya katılan Yapı Kredi Bireysel kredi kartı ve Yapı Kredi Bireysel TLcard sahibi müşteriler, WAT Mobilite Elektrikli Araç Şarj İstasyonlarından tek seferde ve farklı günlerde yapacakları 400 TL ve üzeri harcamalarda 100 TL, dördüncü 400 TL harcamaya 135 TL olmak üzere toplamda 435 TL Worldpuan kazanacaktır.",
-    "Kampanya 1-31 Aralık 2026 tarihleri arasında geçerli olacaktır.",
-    "Kampanya kapsamında işlemlerin Yapı Kredi POS’undan yapılması gerekmektedir.",
-    "Kampanyaya WAT Mobilite mobil uygulaması üzerinden yapılan şarj işlemleri dahildir.",
-    "Kampanyaya Yapı Kredi bireysel kredi kartları ve Yapı Kredi bireysel TLcard'lar dahildir.",
-    "Kampanyaya Vakıfbank Worldcard’lar, Albaraka Worldcard’lar, Anadolubank Worldcard’lar, Business Worldcard’lar, Business TLcard’lar, World Eko Kartlar, Business Eko Kartlar dahil değildir; kampanya şartlarından faydalanamazlar.",
-    "Kampanyaya World Mobil uygulamasından “Hemen Katıl” butonuna tıklayarak katılım yapılabilecektir.",
-    "Kampanyaya World Mobil üzerinden katılmayan müşteriler kampanyadan puan kazanamayacaklardır.",
-    "Aynı gün aynı üye işyerinden tek seferde yapılacak 400 TL ve üzeri harcamanın ilki kampanyaya dahil olacaktır.",
-    "Kampanya tanımları müşteri bazında yapılmakta olup kampanya süresince bir müşteri en fazla 435 TL Worldpuan kazanılabilir.",
-    "Nakit çekim, iade ve puan kullanımı işlemleri dahil değildir.",
-    "Kampanyaya Worldpuan ile yapılan alışverişler dahil değildir.",
-    "Alışverişin iadesi durumunda kampanya geçersiz olacaktır.",
-    "Finans kuruluşları ve ödeme hizmet sağlayıcıları üzerinden gerçekleşen harcama işlemleri kampanyaya dahil değildir.",
-    "Kampanya kapsamında kazanılan puanlar 7 Ocak 2027'de yüklenecektir. Kazanılan Worldpuan’ların son kullanım tarihi 7 Şubat 2027 olup, kullanılmayan puanlar 8 Şubat 2027 tarihinde geri alınacaktır.",
-    "Bireysel kredi kartları için; kampanyaya katılım yapılması durumunda kampanya kapsamında kazanılan Worldpuan’lar açık statülü Yapı Kredi bireysel kredi kartları ya da TLcard'lara en az 1 adet kullanıma açık Yapı Kredi bireysel kredi kartı ya da TLcard olması durumunda yüklenecektir.",
-    "Müşterilerin kampanya katılımı yapabilmesi için açık statülü en az 1 adet Yapı Kredi bireysel kredi kartlarının veya bireysel TLcard’larının olması gerekmektedir.",
-    "Kampanyaya dahil işlemler için Yapı Kredi sisteminde tanımlı olan WAT Mobilite World üye işyeri tanımları geçerli olacaktır.",
-    "Yapı ve Kredi Bankası A.Ş. ve WAT Mobilite Çözümleri Teknoloji ve Ticaret A.Ş. kampanyayı durdurma ve kampanya şartlarında değişiklik yapma hakkını saklı tutar.",
-    "Bu kampanyamıza katılımınızla birlikte, tarafınıza ait kredi ve banka kartı işlem verileriniz 1-31 Aralık 2026 tarihleri arasında, Bankalara ait sanal ve fiziki POS'lardan toplanacaktır. Kişisel verileriniz, kampanya koşullarını sağlayıp sağlamadığınızı tespit ve takip edebilmek ve kampanya koşulları doğrultusunda sizi kampanyadan yararlandırabilmek amacıyla veri sorumlusu sıfatıyla Yapı ve Kredi Bankası A.Ş (\"Yapı Kredi\") tarafından işlenecektir. Kişisel verilerinizin işlenmesi ile ilgili ayrıntılı bilgi için Yapı ve Kredi Bankası Müşterileri Kişisel Verilerin İşlenmesi Aydınlatma Metni'ni okuyabilirsiniz. Metni okumak için: https://www.yapikredi.com.tr/yapi-kredi-hakkinda/kvkk",
-    "UTTS’li aracınızla Opet istasyonlarında World Pay ile ödeme yapmak çok kolay!",
-    "Silver Logolu Mastercard'ınız ile yurt dışındaki otel harcamalarınızda %10 indirim ayrıcalığı!",
-    "World Mobil'in Fırsatlar Dünyası Yenilendi!"
-   ],
-   "deger": {
-    "id": "c_ykwat",
-    "prov": "Yapı Kredi",
-    "label": "Yapı Kredi Worldcard",
-    "card": "Yapı Kredi bireysel kredi kartları ve TLcard",
-    "net": [
-     "WAT"
-    ],
-    "pct": 0,
-    "fix": {
-     "min": 400,
-     "amt": 100
-    },
-    "cap": 435,
+    "pct": 20,
+    "maxTx": 5000,
+    "cap": 300,
     "per": "1–31 Aralık 2026",
-    "ch": "World Mobil > Hemen Katıl (ilk harcamadan önce)",
+    "ch": "VakıfBank Mobil › Kartınla Kazan › Hemen Katıl (önce veya sonra)",
     "until": "2026-12-31",
     "terms": [
-     "WAT Mobilite istasyonlarında, WAT Mobilite mobil uygulamasından tek seferde 400 TL ve üzeri şarja 100 TL Worldpuan; farklı günlerde 4. harcamada 135 TL. Toplam en fazla 435 TL.",
-     "Ödeme Yapı Kredi POS'undan geçmeli. Aynı gün aynı işyerindeki 400 TL üzeri harcamalardan sadece ilki sayılır.",
-     "İlk harcamadan önce World Mobil uygulamasından Hemen Katıl'a bas.",
-     "Worldpuanlar 7 Ocak 2027'de yüklenir. VakıfBank, Albaraka, Anadolubank Worldcard'ları, Business Worldcard ve TLcard'lar, World Eko ve Business Eko kartlar hariç.",
-     "Finans kuruluşları ve ödeme hizmet sağlayıcıları üzerinden yapılan harcamalar dahil değildir."
+     "Seçili şarj istasyonlarındaki harcamaların %20'si ekstre indirimi, ayda en fazla 300 TL.",
+     "Geçerli ağlar: Trugo, ZES, CTG Elektrik, En Yakıt, MyCharge, Voltrun.",
+     "5.000 TL ve üzeri işlemler, ticari kartlar, Bankomat ve Recycle Card hariç; mobil temassız ödeme hariç.",
+     "İndirim 6 Ocak 2027'de karta yansır. Express Card için katılım bedeli 9,99 TL.",
+     "Kampanya başka kampanyalarla birleştirilemez."
     ],
-    "url": "https://www.worldcard.com.tr/kampanyalar/worldun-35-yilina-ozel-wat-mobilitede-400-tl-ve-uzeri-harcamaya-435-tlye-varan-worldpuan-aralik"
+    "url": "https://www.vakifkart.com.tr/kampanyalar/elektrikli-sarj-istasyonlarindan-harcamalariniza-20-indirim-41255",
+    "tek": true
    },
    "iso": "2026-12-31",
+   "durum": "degisti",
+   "fark_iso": "2027-01-01",
+   "simdi": [
+    "Ana Sayfa > Kampanyalar > Elektrikli şarj istasyonlarından harcamalarınıza %20 indirim!",
+    "Elektrikli şarj istasyonlarından harcamalarınıza %20 indirim!",
+    "VakıfBank bireysel kredi kartı ile 1-31 Aralık 2026 tarihleri arasında VakıfBank üye iş yerlerinde seçili elektrikli şarj istasyonlarından yapacağınız harcamaların %20'si değerinde ekstre indirimi sunulacaktır.",
+    "Kampanya kapsamında indirim tutarı aylık en fazla 300 TL'dir.",
+    "Kampanyaya 5.000 TL ve üzeri işlemler dahil değildir.",
+    "Kampanyaya dahil olan elektrikli şarj istasyonları: TRUGO, ZES, CTG ELEKTRİK, ENYAKIT, MyCharge, VOLTRUN.",
+    "Kampanya müşteri bazında geçerlidir. Ek kart ve sanal kart ile yapılan alışverişler kampanyaya dahildir.",
+    "Kampanyaya sadece VakıfBank Mobil’de yer alan ''Kartınla Kazan'' üzerinden ''Hemen Katıl'' butonunu tıklayarak katılım sağlayabilirsiniz.",
+    "Kampanya katılımınızı 1-31 Aralık 2026 tarihleri arasında, alışverişinizden önce veya sonra gerçekleştirebilirsiniz.",
+    "Kampanya kapsamında kazanılan ekstre indirimi 6 Ocak 2027 tarihinde açık ve bireysel statülü kartınıza yansıtılacaktır.",
+    "Kampanyaya ticari kartlar, Bankomat Kartlar ve Recycle Card ile yapılan alışverişler, mobil temassız ödeme, nakit çekim, yurt dışı, iade, iptal ve puan kullanımı işlemleri dahil değildir.",
+    "İşlem iptal/iade durumunda yüklenen indirim geri alınacak olup, ilgili tutar kadar kartınıza borç yansıtılacaktır.",
+    "Express Card sahipleri için kampanya katılım bedeli 9,99 TL'dir.",
+    "Bu kampanya diğer kampanyalar ile birleştirilemez.",
+    "VakıfBank kötü niyetli katılım ve kullanımları eleme hakkına sahiptir. Kampanyanın kötüye kullanımının ve/veya suistimalinin tespit edilmesi halinde VakıfBank kampanyaya katılımı iptal etme hakkını saklı tutar.",
+    "VakıfBank kampanyayı dilediği zaman durdurma ve/veya kampanya koşullarını değiştirme hakkına sahiptir.",
+    "Ace Card ile harcamalarınıza çift kişilik hediye bilet!",
+    "Mobil Temassız Ödeme ile 300 TL Worldpuan!",
+    "4 adet 1.500 TL ve üzeri akaryakıt alışverişinize 250 TL Worldpuan!",
+    "Seçili e-ticaret alışverişlerinize 1.000 TL Worldpuan!"
+   ]
+  },
+  "c_qnb": {
+   "durum": "okunamadi",
+   "neden": "page.goto: Timeout 30000ms exceeded."
+  },
+  "c_otopriz": {
+   "l": [
+    "Ayın Otopriz Günü: Son Gün, En Yüksek İndirim!",
+    "Her Ayın Son Günü Artık \"Ayın Otopriz Günü\"",
+    "Ayın son günü, %30 indirim Otopriz kullanıcılarını bekliyor.",
+    "Kampanya, yalnızca DC (hızlı şarj) cihazlarında geçerlidir.",
+    "Kampanya, yalnızca DC (hızlı şarj) cihazlarında gerçekleştirilen şarj işlemlerinde geçerlidir. AC cihazlardaki işlemler kampanya kapsamı dışındadır.",
+    "Kampanya her ayın son gününde geçerlidir.",
+    "Kampanya kapsamında tüm kullanıcılar otomatik olarak faydalanır.",
+    "Herhangi bir katılım, kod veya aktivasyon gerekmez.",
+    "İndirim, şarj işlemi sırasında otomatik olarak uygulanır.",
+    "Kampanya kapsamında kullanım limiti bulunmamaktadır.",
+    "Şarj işleminin %90 doluluk seviyesine ulaşmasından sonra işlemi durdurma hakkı Otopriz’e aittir.",
+    "Akım kontrolü tespit edilmesi durumunda işlem Otopriz tarafından durdurulacaktır.",
+    "Kampanya, ayın son günü 00:00 – 23:59 saatleri arasında geçerlidir.",
+    "Otopriz DC (hızlı şarj) istasyonlarında başlattığınız tüm şarj işlemleri otomatik olarak kampanya kapsamında olur. Ayrıca bir işlem yapmanıza gerek yoktur.",
+    "Faturanızda hem indirim oranı (%30) hem de indirim tutarı (₺) ayrı olarak gösterilir.",
+    "Kampanya sadece ayın son günü için geçerlidir. Otopriz, kampanyayı dilediği zaman sonlandırma hakkını saklı tutar.",
+    "Bu indirim diğer kampanyalarla birleşir mi?",
+    "Hayır, diğer kampanya ve indirimlerle birleştirilemez.",
+    "İndirim, normal (AC) şarj işlemlerinde de geçerli mi?",
+    "Hayır. Kampanya yalnızca DC (hızlı şarj) cihazlarında geçerlidir. AC cihazlarda gerçekleştirilen şarj işlemlerinde indirim uygulanmaz.",
+    "Şarj sırasında indirimin uygulandığını nasıl anlayabilirim?",
+    "Şarj işlemi bittikten sonra hem uygulama bildiriminde hem de faturanızda indirim tutarı ayrı olarak görünür.",
+    "Şirket aracı kullanıyorum, faturalar şirkete kesiliyor. İndirim yine uygulanıyor mu?",
+    "Evet. Otopriz DC istasyonlarında yapılan her işlemde indirim faturaya otomatik olarak yansır; bireysel ya da kurumsal fark etmez.",
+    "Şarj işlemim %90 seviyesinde durduruldu, neden?",
+    "Kampanya günlerinde istasyon yoğunluğunun yönetilebilmesi için, şarj işleminin %90 doluluk seviyesine ulaşmasının ardından işlemi sonlandırma hakkı Otopriz’e aittir.",
+    "7/24 çağrı merkezimizle iletişime geçebilirsiniz.",
+    "Mobil Uygulamamızla Aracınızı Daha Kolay Şarj Edin"
+   ],
+   "deger": {
+    "id": "c_otopriz",
+    "prov": "Otopriz",
+    "all": true,
+    "lastDay": true,
+    "dcOnly": true,
+    "net": [
+     "Otopriz",
+     "Dicle Kök"
+    ],
+    "pct": 30,
+    "cap": 1000000000,
+    "per": "Her ayın son günü (31 Aralık)",
+    "ch": "Otomatik · kayıt veya kod gerekmez",
+    "until": "",
+    "terms": [
+     "Her ayın son günü 00:00–23:59 arası Otopriz DC hızlı şarj cihazlarında %30 indirim. AC hariç.",
+     "Kayıt, kod veya aktivasyon gerekmez; indirim şarj sırasında otomatik uygulanır. Kullanım sınırı yok.",
+     "Kurumsal filo şarjlarında da geçerli. Başka kampanyalarla birleşmez.",
+     "Otopriz kampanyayı istediği zaman bitirebilir.",
+     "Şarj %90 doluluğa ulaştıktan sonra işlemi durdurma hakkı Otopriz'e aittir."
+    ],
+    "url": "https://otopriz.com.tr/kampanyalar/otopriz-gunu-kampanyasi/kampanya-detaylari"
+   },
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "c_otopriz_sec": {
@@ -2160,12 +2355,59 @@
     "url": "https://otopriz.com.tr/kampanyalar/indirimli-istasyonlar/kampanya-detaylari",
     "not": "pts: Otopriz'in resmi indirimli istasyon listesindeki istasyonların konumları (Otopriz harita verisi, 30 Ara). Listede olmayan Otopriz istasyonları (ör. Isparta İyaş Bulvar AVM) bu kampanyaya dahil değildir. Eski uygulama sürümleri sel:true olduğu için bu kampanyayı göstermez."
    },
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
-  "c_qnb": {
-   "durum": "okunamadi",
-   "neden": "page.goto: Timeout 30000ms exceeded."
+  "c_vfpay": {
+   "l": [
+    "Türkiye’nin dört bir yanında sunduğumuz kesintisiz şarj istasyonlarımızla, şimdi daha da avantajlı kampanyalarla yanınızdayız.",
+    "Kampanya 24.07.2026 - 31.12.2026 tarihleri arasında geçerlidir. Kampanya bitiş tarihinden sonra yapılan harcamalar için nakit iade yüklemesi yapılmayacaktır.",
+    "Kampanyadan Vodafone Pay Fiziksel Kart veya Sanal Kart ile Vodafone Pay uygulaması üzerinden kampanya döneminde harcama yapan kullanıcılar yararlanabilir.",
+    "Kampanya kapsamında Zes istasyonlarında yapacağın her harcamada %15, toplamda ise bir kullanıcıya en fazla 500 TL nakit iade yatırılacaktır.",
+    "Kampanyadan yararlanabilmek için harcama yapmadan önce Vodafone Pay Uygulaması içerisindeki Kampanyalar alanında bulunan “Vodafone Pay ZES Kampanyası”nda yer alan “Kampanyaya Katıl” butonuna tıklanarak kampanyaya katılım talebinin iletilmiş olması gerekmektedir. Buton tıklandığında talebiniz otomatik olarak alınacaktır. Talep iletilmeden önce yapılan harcamalar için kampanya kapsamında nakit iade yüklemesi yapılmayacaktır.",
+    "Vodafone Pay’de yer alan diğer kart kampanyaları ile birleştirilemez. Vodafone Telefon ve Ev İnterneti Fatura, Kolay Paket Yükleme, İstanbulkart Bakiye Yükleme ve Kurum Fatura ödemeleri bu kampanya kazanımına dahil değildir.",
+    "Vodafone Pay numara değişikliği yapıldığı durumlarda, kullanıcıların kampanyadan faydalanabilmeleri için tekrar \"Kampanyaya Katıl\" butonuna tıklamaları gerekmektedir.",
+    "Kullanıcıların işlemleri takip edilecek olup, kampanyayı suistimal ettiği ve/veya yasa dışı işlemler gerçekleştirmek amacıyla kullandığı, gerçek olmayan ancak gerçek alışveriş izlenimi yaratan işlemler, aynı iş yerinden şüpheli sürede veya sıra dışı adette yapılan işlemler, bölünerek gerçekleştirilen işlemler vb.tespit edilen kullanıcılara nakit iade yüklemesi yapılmayacak, nakit iade yüklemesi yapılan kullanıcılardan bu tutarlar geri alınacaktır.",
+    "Kazanılan nakit iade, Vodafone Pay Fiziksel Kart, Sanal Kart ve/veya Vodafone Pay uygulaması üzerinden TR Karekod (QR) ile işlem yapılabilen her yerde kullanılabilir.",
+    "Nakit iadenin yükleneceği anda, kullanıcının hesabında en az 1 adet Vodafone Pay Kart'ının aktif olması gerekir. Hesabında aktif Vodafone Pay Kart bulunmayan kullanıcılara nakit iade yüklemesi yapılamayacaktır.",
+    "Uygulama mağazalarından Vodafone Pay uygulamasını indirerek anında ücretsiz sanal kart oluşturabilir,",
+    "Vodafone Mağazaları’ndan Vodafone Pay Fiziksel Kart satın alabilirsiniz.",
+    "Kampanyalar hakkında detaylı bilgi almak için 0212 942 21 21 telefon numarası üzerinden Vodafone Pay Müşteri Hizmetleri’ne ulaşarak destek alabilirsiniz.",
+    "Vodafone Elektronik Para ve Ödeme Hizmetleri A.Ş ve Zes herhangi bir zamanda kampanya değiştirme ve kampanyayı gerekçe belirtmeksizin iptal etme, durdurma, uzatma ya da sona erdirme hak ve yetkisine sahiptir.",
+    "Kampanyanın süresi içerisinde herhangi bir değişiklik yapılması halinde, bu durum katılımcılara açık ve net bir şekilde duyurulacaktır.",
+    "Kampanya, 21 Aralık 2026 21:00 – 22 Aralık 2026 08:00 tarihleri arasında Zes’in kampanyaya dahil lokasyonlarında geçerlidir. Bu saatler arasında başlatılan şarj işlemlerinde, geçerli şarj hizmeti bedeline (TL/kWh, KDV dahil) %21 indirim otomatik...",
+    "Kampanya, Vodafone Red (Red Premium & Red Elite) müşterilerine 16 Şubat 2026 – 31 Aralık 2026 tarihleri arasında Zes’in şarj ağı içerisinde yer alan halka açık şarj istasyonlarında geçerlidir. Kampanya, Zes tarafında bireysel müşteriler için geçerli...",
+    "Kampanya, 31 Aralık 2026 tarihlerine kadar yalnızca Metro Market’in Nilüfer, Kepez, Mersin, Kozyatağı ve Güneşli mağazalarında yapılan, kampanya koşullarına uygun alışverişlerde geçerlidir. Kampanya kapsamında, alkol ve tütün ürünleri hariç 5.000...",
+    "Kampanya 24.07.2026 - 31.12.2026 tarihleri arasında geçerlidir. Kampanya bitiş tarihinden sonra yapılan harcamalar için nakit iade yüklemesi yapılmayacaktır. Kampanyadan Vodafone Pay Fiziksel Kart veya Sanal Kart ile Vodafone Pay uygulaması...",
+    "Kampanya, 2 Kasım – 30 Aralık 2026 tarihleri arasında katılımcı HerLastik bayilerinde geçerlidir. Bu tarih aralığı dışında düzenlenen faturalar kampanya kapsamı dışındadır. • Tek seferde en az 4 adet Pirelli marka oto veya SUV (4x4) yaz, kış veya...",
+    "Kampanya, 20.01.2026-31.12.2026 tarihleri arasında geçerlidir. Kampanya kapsamında, Anadolu Sigorta’da yürürlükte aktif kasko sigortası bulunan tüm bireysel müşteriler, Sigortam Cepte’den ayda bir kez alabilecekleri kampanya kodu ile Zes’in...",
+    "Kampanya, TAV Passport müşterileri için 5 Mayıs 2026 – 31 Aralık 2026 tarihleri arasında Zes’in şarj ağı içerisinde yer alan halka açık şarj istasyonlarında geçerlidir. Kampanya, Zes tarafında bireysel müşteriler için geçerli olup, kurumsal...",
+    "Kampanya tarihi: 1 Ağustos – 30 Haziran 2026 Kod geçerlilik tarihi: 30 Haziran 2026 Voltify’dan elektrikli araç kiralayanlara özel Zes’te %10 indirim imkanı sağlıyoruz. Bir müşteri bir kodu uygulamaya tanımladığında kampanya süresince indirimden...",
+    "Kampanya, 27 Ağustos 2026 saat 00:00 ile 7 Eylül 2026 saat 23:59 arasında başlatılan şarj işlemleri için geçerlidir. Kampanya süresince, Türkiye genelindeki Zes Şarj Ağı içerisinde yer alan tüm DC ve HPC şarj istasyonlarında gerçekleştirilen uygun...",
+    "Müşteri hizmetleriyle ilgili tüm sorularınız için bizimle iletişime geçebilirsiniz. Aşağıdaki formu doldurarak taleplerinizi kolayca iletebilirsiniz."
+   ],
+   "deger": {
+    "id": "c_vfpay",
+    "prov": "Vodafone",
+    "label": "Vodafone Pay",
+    "card": "Vodafone Pay fiziksel veya sanal kart",
+    "net": [
+     "ZES"
+    ],
+    "pct": 15,
+    "cap": 500,
+    "per": "31 Aralık 2026'ya kadar",
+    "ch": "Vodafone Pay › Kampanyalar › Vodafone Pay ZES Kampanyası › Kampanyaya Katıl (önce)",
+    "until": "2026-12-31",
+    "terms": [
+     "Vodafone Pay kartıyla ZES istasyonlarındaki her harcamaya %15 nakit iade, toplam en fazla 500 TL.",
+     "Harcamadan önce Vodafone Pay uygulamasında Kampanyaya Katıl'a bas.",
+     "Vodafone Pay'deki diğer kart kampanyalarıyla birleşmez."
+    ],
+    "url": "https://zes.net/tr/kampanyalar/vodafonepay"
+   },
+   "iso": "2027-01-01",
+   "durum": "ayni"
   },
   "c_wat_ind": {
    "l": [
@@ -2314,7 +2556,7 @@
     "url": "https://www.watmobilite.com/cozumler/kamusal-alanlar#guncel-fiyat-ve-tarifeler",
     "not": "ids: WAT indirimli tarife listesindeki istasyonların EPDK numaraları (yeni sürümler bunu kullanır); pts: eski sürümler için konumları, komşusunda listede olmayan WAT istasyonu bulunan nokta yazılmaz. İkisi birlikte güncellenir (notlar/secili_istasyon.js). Yüzde, 14,49→11,99 farkıdır."
    },
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "c_aksa_yb": {
@@ -2505,42 +2747,170 @@
     "url": "https://www.aksasarj.com.tr/kampanyalar"
    },
    "iso": "2026-12-31",
-   "durum": "ayni"
-  },
-  "c_oncharge_flor": {
-   "l": [
-    "Kurban Bayramı'na özel %20 indirim. Bayram yolculuklarınızı enerjiyle dolduruyoruz. 6–9 Haziran 2025 tarihleri arasında Oncharge istasyonlarında %20 indirim fırsatını kaçırmayın!",
-    "Emeğin gücüne, dayanışmanın enerjisine inanıyoruz",
-    "1 Mayıs Emek ve Dayanışma Günü'nde emeğin gücünü ve dayanışmanın enerjisini birlikte yaşıyoruz. Tüm Oncharge istasyonlarında 1 Mayıs Perşembe günü boyunca %20 indirim. Temiz enerjiyle geleceğe yolculuk ederken, emeğe ve birlikteliğe de değer veriyoruz.",
-    "Kalyon Electrical Vehicle Enerji Yatırım A.Ş.",
-    "© 2026 Kalyon Electrical Vehicle Enerji Yatırım A.Ş."
-   ],
-   "deger": {
-    "id": "c_oncharge_flor",
-    "prov": "Oncharge",
-    "label": "Oncharge Florentia Village yeni yıl fiyatı",
-    "card": "Tüm Oncharge kullanıcıları",
-    "all": true,
-    "sel": true,
-    "dcOnly": true,
-    "net": [
-     "Kalyon",
-     "Oncharge"
-    ],
-    "pct": 18.52,
-    "cap": 1000000000,
-    "per": "15 Aralık 2026 – 2 Ocak 2027",
-    "ch": "Otomatik · indirimli fiyat uygulanır",
-    "until": "2027-01-02",
-    "terms": [
-     "Yalnız İstanbul Florentia Village istasyonlarında, 15 Aralık 2026 – 2 Ocak 2027 arasında.",
-     "DC hızlı şarj 11,00 TL/kWh (genel fiyat 13,50).",
-     "AC şarj 8,00 TL/kWh (genel fiyat 9,99); uygulama burada yalnız DC indirimini hesaplar."
-    ],
-    "url": "https://www.oncharge.com.tr/kampanyalar"
-   },
-   "iso": "2026-12-31",
-   "durum": "ayni"
+   "durum": "degisti",
+   "fark_iso": "2027-01-01",
+   "simdi": [
+    "Elektrikli araç deneyiminizi daha avantajlı, daha ekonomik ve daha konforlu hale getirmek için Aksa Şarj’ın avantajlar dünyasına hoş geldiniz!",
+    "Aksa Şarj olarak her sürücünün ihtiyaçlarına uygun, yenilikçi ve tasarruf sağlayan kampanyalar sunuyoruz. Siz de hemen Aksa Şarj’ın avantajlarını keşfedin, yolculuğunuza güç katın.",
+    "Yeni Yıla Enerji Dolu Bir Başlangıç Yapıyoruz! 🎄⚡",
+    "Yeni yılın coşkusunu Aksa Şarj’dan %25 indirimle karşılıyoruz.",
+    "31 Aralık günü halka açık Aksa Şarj istasyonlarında aracınızı avantajlı şarj edin, yeni yılın enerjisini yolculuklarınıza taşıyın!",
+    "Bursa’da Yol Üstündeki Yeni Şarj Durağınız Biçen Plaza!",
+    "Bursa’nın ana ulaşım güzergahlarından biri olan İstanbul Caddesi üzerinde yer alan Biçen Plaza’da artık Aksa Şarj yanınızda!",
+    "Üstelik açılışa özel ilk ay boyunca %15 indirim fırsatı sizleri bekliyor!",
+    "Rotanızdan uzaklaşmadan aracınızı şarj edin, enerjinizi yenileyin ve yolculuğunuza keyifle devam edin.",
+    "Duru Park Konutları’nda Şarj Hizmetimiz Başladı!",
+    "Elektrikli araç kullanıcıları artık Pendik Duru Park Konutları’nda bulunan, halka açık 1 adet 80 kW DC şarj ünitemizle araçlarını kolayca şarj edebilir.",
+    "Aracınızı şarj edin, enerjinizi yenileyin ve yolculuğunuza Aksa Şarj ile devam edin!",
+    "Cumhuriyetimizin enerjisiyle geleceğe birlikte yol alıyoruz!",
+    "29 Ekim Cumhuriyet Bayramı coşkusunu, Aksa Şarj’dan %29 indirimle paylaşıyoruz.",
+    "29 Ekim günü aracınızı avantajlı şarj edin, bayramın enerjisini yolculuğunuza taşıyın!",
+    "Karaköprü Belediyesi’nde Şarj Hizmetimiz Başladı!",
+    "Elektrikli araç kullanıcıları artık Şanlıurfa Karaköprü Belediyesi’nde 1 adet 80 kW DC ve 1 adet 22 kW AC şarj ünitemizle araçlarını kolayca şarj edebilir.",
+    "Molanızı keyifle değerlendirirken aracınızı şarj edin, enerjinizi yenileyin ve yolculuğunuza kesintisiz devam edin.",
+    "Malatya Bostanbaşı Güvenli Hipermarket’te Yeni Aksa Şarj Noktası!",
+    "Aksa Şarj, Elazığ’ın ardından Malatya Yeşilyurt’taki Bostanbaşı Güvenli Hipermarket’te de hizmetinizde!",
+    "Yeni şarj noktamızla elektrikli araç kullanıcılarına hızlı, güvenilir ve konforlu bir şarj deneyimi sunuyoruz. Alışverişiniz sırasında aracınızı şarj ederek molanızı değerlendirebilir, yolculuğunuza enerji dolu devam edebilirsiniz.",
+    "Üstelik açılışa özel ilk ay boyunca geçerli %15 indirim fırsatıyla Aksa Şarj’ın hızlı şarj deneyiminden avantajlı fiyatlarla yararlanabilirsiniz.",
+    "Kırlangıç Vadi’de Hızlı Şarj Hizmeti Başladı!",
+    "Çanakkale Kepez’de bulunan Kırlangıç Vadi’de, halka açık 1 adet 80 kW DC şarj ünitemiz tüm elektrikli araç kullanıcılarının hizmetine açıldı.",
+    "Aracınızı hızlı ve kolayca şarj ederken açılışa özel ilk ay boyunca %15 indirim fırsatından yararlanabilirsiniz.",
+    "Aksa Şarj ile enerjinizi yenileyin, yolculuğunuza kesintisiz devam edin!",
+    "Pazar Belediyesi Sosyal Tesisleri’nde Hızlı Şarj Dönemi Başladı!",
+    "Elektrikli araç kullanıcıları artık Rize Pazar Belediyesi Sosyal Tesisleri’nde 60 kW DC şarj ünitemizle araçlarını hızlı ve kolayca şarj edebilir.",
+    "Molanızı keyifli bir şekilde değerlendirirken aracınızı şarj edin, enerjinizi yenileyin ve yolculuğunuza kesintisiz devam edin.",
+    "Elazığ Güvenli Hipermarket’te Yeni Aksa Şarj Noktası!",
+    "Aksa Şarj, Elazığ Güvenli Hipermarket’te hizmete sunduğu yeni şarj noktasıyla elektrikli araç kullanıcılarına hızlı, güvenilir ve konforlu bir şarj deneyimi sunuyor.",
+    "Lokasyonda yer alan 1 adet 80 kW DC hızlı şarj ünitesi sayesinde alışverişiniz sırasında aracınızı kısa sürede şarj ederek yolculuğunuza kesintisiz devam edebilirsiniz.",
+    "Gümüşhane’de Elektrikli Yolculuklara Yeni Enerji!",
+    "Aksa Şarj, Gümüş Otel Gümüşhane Merkez lokasyonundaki yeni şarj noktasıyla elektrikli araç kullanıcılarına hızlı ve güvenilir bir şarj deneyimi sunuyor.",
+    "Lokasyonda yer alan 160 kW DC hızlı şarj ünitesi, yolculuklarınıza kısa bir mola verirken aracınızı pratik ve verimli şekilde şarj etmenize yardımcı oluyor.",
+    "Üstelik açılışa özel ilk ay boyunca %15 indirim fırsatıyla elektrikli yolculuğunuza avantajlı bir başlangıç yapabilirsiniz!",
+    "Malatya’da Elektrikli Yolculuklara Yeni Enerji!",
+    "Aksa Şarj, Aksa Doğalgaz Malatya Yeşilyurt lokasyonunda yeni şarj istasyonunu hizmete sundu. Şehir içindeki yolculuklarınızda veya rotanız üzerindeki molalarınızda aracınızı hızlı ve güvenilir şekilde şarj edebilirsiniz.",
+    "Lokasyonda bulunan 160 kW DC hızlı şarj ünitesinin yanı sıra 2 adet 22 kW AC şarj ünitesi ile farklı şarj ihtiyaçlarına uygun seçenekler sunuluyor.",
+    "Yeni istasyona özel ilk ay %15 şarj indirimi avantajı sizi bekliyor!",
+    "Aracınızı şarj ederken molanızın keyfini çıkarın, avantajlı fiyatlarla yolunuza enerjik bir şekilde devam edin.",
+    "Giresun Bulancak Millet Bahçesi’nde Yeni Aksa Şarj İstasyonu!",
+    "Elektrikli araç kullanıcıları için konforlu ve hızlı şarj deneyimi şimdi Giresun Bulancak Belediyesi Millet Bahçesi’nde!",
+    "Aksa Şarj’ın hizmete aldığı 160 kW DC ultra hızlı şarj ünitesi sayesinde aracınızı kısa sürede şarj ederek yolculuğunuza güvenle devam edebilirsiniz. Şehir içinde kısa bir mola verirken ya da uzun yol öncesinde ihtiyacınız olan enerjiye kolayca ulaşın.",
+    "Açılışa özel ilk ay boyunca %15 indirim avantajıyla Aksa Şarj deneyimini daha avantajlı yaşayın.",
+    "Hızlı, güvenilir ve erişilebilir şarj noktalarıyla Aksa Şarj, yolculuğunuzun her anında yanınızda!",
+    "Sakarya’da Şarj Konforu Yeni Bir Noktada!",
+    "Aksa Şarj, Aksa Doğalgaz Sakarya lokasyonunda hizmete açtığı yeni istasyonuyla elektrikli araç kullanıcılarına hızlı ve güvenilir bir şarj deneyimi sunuyor. Yolculuğunuza kısa bir mola verirken aracınızı güvenle şarj edebilirsiniz.",
+    "Lokasyonda yer alan 80 kW DC hızlı şarj ünitesi, aracınızı kısa sürede şarj etmenize olanak tanırken, ilk ay boyunca geçerli %15 şarj indirimi ile yolculuklarınızı daha avantajlı hale getiriyor.",
+    "Enerjinizi tazeleyin, avantajlı şarj fırsatını kaçırmayın ve yolunuza güvenle devam edin.",
+    "Beykoz Hisar Evleri’nde Elektrikli Araç Şarj Noktası Hizmete Açıldı!",
+    "Aksa Şarj, Beykoz Hisar Evleri’nde devreye aldığı yeni şarj istasyonuyla hem site sakinlerine hem de tüm elektrikli araç kullanıcılarına güvenilir ve pratik bir şarj deneyimi sunuyor.",
+    "Lokasyonda bulunan 1 adet 80 kW DC hızlı şarj ünitesi ile 3 adet 22 kW AC şarj ünitesi, farklı ihtiyaçlara uygun şarj seçenekleri sağlayarak araçlarınızı güvenle şarj etmenize olanak tanıyor.",
+    "Açılışa özel ilk ay boyunca %15 indirim avantajından yararlanarak şarj deneyiminizi daha ekonomik hale getirebilir, Aksa Şarj kalitesini avantajlı fiyatlarla keşfedebilirsiniz.",
+    "Malkara’da Elektrikli Araçlar İçin Yeni Enerji Noktası!",
+    "Aksa Şarj, Erdinç Deniz Akaryakıt Malkara İstasyonu’ndaki yeni lokasyonuyla elektrikli araç kullanıcılarına hızlı, güvenli ve konforlu bir şarj deneyimi sunuyor.",
+    "Lokasyonda hizmet veren 1 adet 160 kW ve 1 adet 240 kW DC hızlı şarj ünitesi, aracınızı çok daha kısa sürede şarj etmenize yardımcı olurken, yolculuklarınızda kesintisiz ve verimli bir deneyim sağlıyor.",
+    "Üstelik açılışa özel ilk ay boyunca %15 indirim fırsatıyla şarj deneyimi şimdi çok daha avantajlı!",
+    "Kalkandere, Rize’de Elektrikli Araçlar İçin Yeni Enerji Noktası!",
+    "Aksa Şarj, Kalkandere, Rize’de hizmete açtığı yeni lokasyonuyla elektrikli araç kullanıcılarına güvenli, konforlu ve kolay erişilebilir bir şarj deneyimi sunuyor.",
+    "Lokasyonda hizmet veren 2 adet AC şarj ünitesi, aracınızı günlük ihtiyaçlarınıza uygun şekilde şarj etmenize olanak tanırken, verimli ve pratik bir çözüm sunuyor.",
+    "Elektrikli aracınızı güvenle şarj edebileceğiniz yeni Aksa Şarj noktamızda sizi bekliyoruz. Yolculuklarınıza kesintisiz enerji katmak için Kalkandere’deyiz!",
+    "Oksijen Manisa’da Ultra Hızlı Şarj Deneyimi Başladı!",
+    "Elektrikli araç kullanıcıları artık O375 Oksijen Manisa Tesisleri’nde daha hızlı ve konforlu bir şarj deneyimi yaşayabilir. Ultra hızlı şarj ünitelerimiz sayesinde aracınızı kısa sürede şarj ederek yolculuğunuza kesintisiz devam edebilirsiniz.",
+    "Molanızı verimli değerlendirin, enerjinizi yenileyin ve yolunuza güvenle devam edin.",
+    "Aksa Şarj Şanlıurfa Fuar Merkezi istasyonumuz artık daha güçlü hizmet veriyor. Yeni 60 kW DC hızlı şarj cihazımız ile aracınızı pratik ve konforlu bir şekilde şarj edebilirsiniz.",
+    "Yenilenen istasyonumuza özel ilk ay boyunca tüm DC şarjlarda %15 indirim!",
+    "Yolunuza enerji katmak, bekleme süresini azaltmak ve avantajlı şarj deneyimini yaşamak için Şanlıurfa Fuar Merkezi’nde sizi bekliyoruz.",
+    "16–21 Haziran arasında, seçili Aksa Şarj istasyonlarında 10.00–13.00 saatleri arasında %20 indirim fırsatından yararlanın.",
+    "Kocaeli, Balıkesir, Trabzon ve Rize’deki seçili noktalarda sizleri bekliyoruz.",
+    "Türsan Park Dinlenme Tesisleri'nde Ultra Hızlı Şarj Deneyimi Başladı!",
+    "Elektrikli araç kullanıcıları için hızlı, güvenilir ve konforlu şarj hizmeti artık Türsan Park Dinlenme Tesisleri'nde sizleri bekliyor.",
+    "İstanbul yönünde 2 adet 180 kW, Ankara yönünde ise 2 adet 180 kW ultra hızlı şarj cihazımız ile aracınızı kısa sürede şarj ederek yolculuğunuza kesintisiz devam edebilirsiniz.",
+    "Üstelik açılışa özel ilk ay boyunca %15 indirim fırsatından yararlanarak şarj deneyiminizi daha avantajlı hale getirebilirsiniz.",
+    "Modern altyapımız ve kolay erişilebilir şarj noktalarımız sayesinde mola sürenizi verimli değerlendirebilir, enerji ihtiyacınızı güvenle karşılayabilirsiniz.",
+    "Türsan Park Dinlenme Tesisleri'nde enerjinizi yenileyin, yolunuza güvenle devam edin!",
+    "Sancaktepe’de Elektrikli Araçlar İçin Yeni Enerji Noktası!",
+    "Aksa Şarj, Alice Village Sitesi’ndeki yeni lokasyonuyla elektrikli araç kullanıcılarına hızlı, güvenli ve konforlu bir şarj deneyimi sunuyor.",
+    "Lokasyonda hizmet veren 60 kW DC hızlı şarj ünitesi, aracınızı kısa sürede şarj etmenize yardımcı olurken günlük kullanım ihtiyaçlarınız için verimli ve pratik bir çözüm sağlıyor.",
+    "Aksa Şarj'da Dünya Çevre Günü'ne Özel %30 İndirim!",
+    "Geleceğe temiz bir iz bırakmak, her şarjda dünyaya nefes olmak demek!",
+    "Bugüne kadar elektrikli araçlarımızla yaptığımız her yolculukta yüz binlerce ağaca hep beraber nefes olduk. Şimdi bu yeşil etkiyi daha da büyütme zamanı! Çevreye duyduğumuz sorumlulukla, geleceğimizi birlikte güzelleştiriyoruz.",
+    "5 Haziran Dünya Çevre Günü’ne özel, halka açık Aksa Şarj istasyonlarında şarj kullanımları %30 indirimli!",
+    "Siz de bugün rotanızı Aksa Şarj’a çevirin, hem doğaya katkıda bulunun hem de avantajlı şarjın keyfini çıkarın. Yolların yeni enerjisi, geleceğin temiz izi!",
+    "Bayram Yolculuğunda Enerjiniz Hiç Bitmesin!",
+    "Aksa Şarj'dan bayrama özel, seçili istasyonlarda 23-31 Mayıs tarihleri arasında tam 9 gün boyunca %20 indirim fırsatını kaçırmayın.",
+    "İstanbul Fatih’te Şarj Konforuna Güçlü Bir Nokta Daha!",
+    "Aksa Şarj, İMÇ’de hizmete aldığı yeni nesil şarj istasyonlarıyla elektrikli araç kullanıcılarına merkezi konumda hızlı, erişilebilir ve güvenilir bir şarj deneyimi sunuyor.",
+    "Lokasyonda bulunan 3 adet AC şarj ünitesi, 1 adet 60 kW DC hızlı şarj ünitesi ve 2 adet 160 kW ultra hızlı DC şarj ünitesi sayesinde aracınızı ihtiyacınıza uygun şekilde kolayca şarj edebilirsiniz.",
+    "İster daha uzun süreli parklarınızda AC şarjın konforunu tercih edin, ister yüksek hızlı DC ünitelerle zamandan tasarruf edin; Aksa Şarj ile enerjiniz her an yanınızda.",
+    "İstanbul Başakşehir’de Şarj Deneyimine Bir Durak Daha!",
+    "Aksa Şarj, Kayaşehir İş ve Yaşam Merkezi’ndeki lokasyonuyla elektrikli araç kullanıcılarına hızlı, güvenli ve konforlu bir şarj deneyimi sunuyor.",
+    "Lokasyonda yer alan 160 kW ultra hızlı DC şarj ünitesi, kısa sürede yüksek performanslı şarj imkânı sağlarken; 60 kW DC hızlı şarj cihazı ise pratik ve verimli bir alternatif sunuyor.",
+    "Şehrin merkezinde enerjinizi yenileyin, sürüş keyfinize kaldığınız yerden devam edin.",
+    "Trabzon’un Maçka ilçesinde yer alan Adıgüzel Akaryakıt, artık Aksa Şarj altyapısıyla elektrikli araç kullanıcılarını da ağırlıyor.",
+    "Bölgede seyahat edenler için büyük kolaylık sağlayan bu noktada bulunan 120 kW DC hızlı şarj istasyonu, aracınızı kısa sürede yüksek seviyede şarj etmenize imkan tanıyor.",
+    "Açılışa özel ilk ay %15 indirim avantajıyla, yolculuğunuza daha ekonomik ve güvenli devam edebilirsiniz.",
+    "Karadeniz’in eşsiz manzaraları eşliğinde yol alırken, enerjinizi Adıgüzel Akaryakıt’ta yenileyin.",
+    "Balıkesir Karesi’de Şarj Konforu Yeni Bir Noktada!",
+    "Aksa Şarj, Aksa Doğalgaz Balıkesir lokasyonundaki yeni noktasıyla elektrikli araç kullanıcılarına pratik ve konforlu bir deneyim sunuyor. Yolculuğunuza kısa bir mola verirken aracınızı güvenle şarj edebilirsiniz.",
+    "Lokasyonda bulunan 60 kW gücündeki DC hızlı şarj ünitesi, zamandan tasarruf etmenizi sağlarken; 2 adet AC şarj cihazı ise daha uzun süreli parklar için ideal bir alternatif sunuyor.",
+    "Enerjinizi tazeleyin, yolunuza güvenle devam edin.",
+    "Aksa Şarj Çengelköy istasyonumuz yenilendi. Artık 3 adet 160 kW DC hızlı şarj ve 2 adet AC cihaz ile aracını çok daha kısa sürede şarj edebilir, zamanını kendine ayırabilirsin. Yenilenmeye özel: 15 gün boyunca %15 indirim fırsatı!",
+    "Daha fazla güç, daha az bekleme Çengelköy’de seni bekliyor.",
+    "Aksa Şarj’ın yeni hızlı şarj noktası, Elazığ Kovancılar’daki Çobanoğlu Restoran Cafe lokasyonunda hizmete başladı. Yolculuğunuza keyifli bir mola verirken aracınızı da hızlıca şarj edebilirsiniz.",
+    "Lokasyonda bulunan 180 kW gücündeki DC hızlı şarj cihazı, elektrikli aracınızı yüksek performansla kısa sürede şarj etmenizi sağlar.",
+    "Açılışa özel olarak ilk ay boyunca %15 indirim fırsatı da sizleri bekliyor.",
+    "Lezzetli bir mola, hızlı bir şarj için Çobanoğlu Restoran Cafe’de Aksa Şarj sizi bekliyor.",
+    "Antalya’nın gözde tatil noktalarından Mirada Del Mar Hotel, artık Aksa Şarj ile elektrikli araç kullanıcılarına da hizmet veriyor.",
+    "Halka açık kullanım sunan bu lokasyonda bulunan 60 kW DC hızlı şarj cihazı, aracınızı kısa sürede şarj etmenizi sağlıyor.",
+    "Üstelik açılışa özel ilk ay %15 indirim fırsatıyla şarj etmek şimdi daha avantajlı.",
+    "Tatilinizin keyfini çıkarırken aracınızı kolayca şarj edin, yolunuza kesintisiz devam edin.",
+    "Elazığ Valiliği’nde Halka Açık Şarj Noktası Hizmete Girdi!",
+    "Aksa Şarj, Elazığ Valiliği’nde kurduğu yeni nesil şarj istasyonlarıyla elektrikli araç kullanıcılarına halka açık, erişilebilir ve güvenilir bir şarj deneyimi sunuyor.",
+    "Lokasyonda bulunan 1 adet 22 kW AC ve 1 adet 60 kW DC hızlı şarj ünitesi sayesinde aracınızı ihtiyacınıza uygun şekilde şarj edebilir, yolculuğunuza kesintisiz devam edebilirsiniz.",
+    "İster günlük kullanım için ideal AC şarjı tercih edin, ister hızlı enerji ihtiyacınız için DC ünitesini kullanın her an yola hazırsınız!",
+    "Aksa Şarj ile enerjiniz hep yüksek, yolculuğunuz hep keyifli olsun!",
+    "Aksa Şarj olarak bayram boyunca yanınızdayız!",
+    "Halka açık tüm istasyonlarımızda geçerli %20 indirim fırsatıyla yolculuklarınızı daha keyifli ve avantajlı hale getiriyoruz.",
+    "Siz sevdiklerinizle kavuşmanın mutluluğunu yaşayın, biz rotanızı enerjimizle tamamlayalım.",
+    "Bayramınız enerji dolu, yolculuklarınız güvenli olsun!",
+    "Aksa Şarj, İstanbul’un en hareketli noktalarından biri olan Bakırköy Nef 22’de elektrikli araç kullanıcılarıyla buluşuyor. Şehrin merkezinde, günlük temponuza uyum sağlayan hızlı ve güvenilir bir şarj deneyimi sizi bekliyor.",
+    "Lokasyonda bulunan 110 ve 160 kW DC hızlı şarj cihazı, aracınızı kısa sürede şarj etmenizi sağlayarak yolculuğunuza kesintisiz devam etmenize yardımcı olur.",
+    "Üstelik açılışa özel ilk ay %15 indirim fırsatı ile şarj etmek şimdi daha avantajlı.",
+    "Şehrin enerjisini yakalayın, Aksa Şarj ile Bakırköy’de yolunuza güçlü bir şekilde devam edin.",
+    "Söke’de Yolunuza Enerji Katacak Yeni Nokta!",
+    "Aksa Şarj’ın yeni hızlı şarj noktası Aydın Söke’deki Sultan Çöp Şiş lokasyonunda hizmete başladı. Yolculuğunuza kısa bir mola verirken aracınızı da hızlıca şarj edebilirsiniz.",
+    "Lokasyonda bulunan 160 kW ve 240 kW gücündeki DC hızlı şarj cihazları, elektrikli aracınızı yüksek performansla kısa sürede şarj etmenizi sağlar.",
+    "Lezzetli bir mola, hızlı bir şarj ve kesintisiz bir yolculuk için Sultan Çöp Şiş’te Aksa Şarj sizi bekliyor.",
+    "Körfez Park’ta Ultra Hızlı Şarj Deneyimi Başladı!",
+    "Aksa Şarj, Körfez Park’taki halka açık hızlı şarj istasyonlarında sizleri güçlü bir altyapı ve özel bir fırsatla karşılıyor.",
+    "İstanbul yönünde 2 adet 400 kW, Ankara yönünde ise 2 adet 400 kW ultra hızlı şarj cihazı ile elektrikli aracınızı çok daha kısa sürede şarj edebilirsiniz.",
+    "Üstelik açılışa özel ilk ay %15 indirim fırsatıyla, yolculuğunuza daha avantajlı şekilde devam edebilirsiniz.",
+    "Aksa Şarj ile yola güvenle devam edin, enerjiniz hiç düşmesin!",
+    "25 Şubat tarihinde tüm Aksa Şarj istasyonlarımızda geçerli %25 indirim fırsatı ile elektrikli sürüş deneyiminizi daha avantajlı hale getiriyoruz.",
+    "Güvenilir altyapımız, sürdürülebilir enerji vizyonumuzla; enerjinin kaynağından yollara uzanan bu yolculukta sizinle birlikte ilerliyoruz.",
+    "Hayatın ritmini birlikte yükseltmeye devam edelim.",
+    "Aksa Şarj ile yola daima bir adım önde çıkın.",
+    "Renault Elif Bayisi’nde Şarj Avantajı Sizi Bekliyor!",
+    "Aksa Şarj olarak Renault Elif Bayisi lokasyonunda yer alan halka açık şarj ünitelerimizde geçerli, ilk aya özel %15 indirim fırsatını sizlerle buluşturuyoruz.",
+    "Merkezi konum, güvenilir altyapı ve avantajlı fiyatlarla elektrikli araç şarj deneyimini Aksa Şarj ile yaşayın.",
+    "Bingöl Genç Millet Bahçesi’nde Enerjiniz Hiç Bitmesin!",
+    "Aksa Şarj, Bingöl Genç Millet Bahçesi’ndeki halka açık şarj istasyonlarında sizleri özel bir avantajla karşılıyor. Açılışa özel ilk ay %15 indirim fırsatıyla elektrikli aracınızı daha avantajlı şekilde şarj edebilirsiniz.",
+    "Evinpark Tepe’de Şarj Avantajı Sizi Bekliyor!",
+    "Aksa Şarj olarak Evinpark Tepe lokasyonunda yer alan halka açık şarj ünitelerimizde geçerli, ilk aya özel %15 indirim fırsatını sizlerle buluşturuyoruz.",
+    "Konforlu lokasyon, güvenilir altyapı ve avantajlı fiyatlarla şarj deneyimini Aksa Şarj ile yaşayın.",
+    "Varyap Meridian 2’de Avantajlı DC Şarj Fırsatını Kaçırma!",
+    "Aksa Şarj olarak Varyap Meridian 2 lokasyonundaki DC ünitelerimizde ilk aya özel %15 indirim fırsatını sizlerle buluşturuyoruz!",
+    "Günlük rotanızda ya da hafta sonu yolculuklarınızda enerjimiz hep yanınızda.",
+    "Hızlı, güçlü ve avantajlı şarj deneyimi için Varyap Meridian 2’de sizi bekliyoruz.",
+    "Magnolia Shop Kavacık’ta Avantajlı Şarj Fırsatını Kaçırma!",
+    "Magnolia Shop Kavacık şubesinde hafta sonu geçerli %15 indirim fırsatı sizleri bekliyor!",
+    "Hafta sonu yolculuklarınızda enerjimiz hep yanınızda!",
+    "Yeni Yıla Tam Enerjiyle, Aksa Şarj’la Başla!",
+    "31 Aralık tarihinde tüm Aksa Şarj istasyonlarında geçerli 2025’e özel %25 şarj indirimi sizleri bekliyor!",
+    "Aksa Şarj Mobil Uygulaması ile aracınızı kolayca şarj edin!",
+    "Aksa Şarj mobil uygulamasını App Store ve Google Play' den ücretsiz hemen indirin, tüm işlemlerinizi kolayca gerçekleştirin.",
+    "Kişisel Veriler Hakkında Aydınlatma Bildirimi",
+    "Kullanım Koşulları ve Gizlilik Politikası",
+    "Aksa Müşteri Çözümleri 2027 | Tüm Hakları Saklıdır"
+   ]
   },
   "c_ovolt_yb": {
    "l": [
@@ -2611,7 +2981,7 @@
     ],
     "url": "https://ovolt.com.tr"
    },
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "c_otowatt_yy": {
@@ -2644,8 +3014,51 @@
     ],
     "url": "https://www.otowatt.com.tr/haber/yeni-yila-ozel-tum-dcler-tek-fiyat"
    },
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
+  },
+  "c_oncharge_flor": {
+   "l": [
+    "Kurban Bayramı'na özel %20 indirim. Bayram yolculuklarınızı enerjiyle dolduruyoruz. 6–9 Haziran 2025 tarihleri arasında Oncharge istasyonlarında %20 indirim fırsatını kaçırmayın!",
+    "Emeğin gücüne, dayanışmanın enerjisine inanıyoruz",
+    "1 Mayıs Emek ve Dayanışma Günü'nde emeğin gücünü ve dayanışmanın enerjisini birlikte yaşıyoruz. Tüm Oncharge istasyonlarında 1 Mayıs Perşembe günü boyunca %20 indirim. Temiz enerjiyle geleceğe yolculuk ederken, emeğe ve birlikteliğe de değer veriyoruz.",
+    "Kalyon Electrical Vehicle Enerji Yatırım A.Ş.",
+    "© 2026 Kalyon Electrical Vehicle Enerji Yatırım A.Ş."
+   ],
+   "deger": {
+    "id": "c_oncharge_flor",
+    "prov": "Oncharge",
+    "label": "Oncharge Florentia Village yeni yıl fiyatı",
+    "card": "Tüm Oncharge kullanıcıları",
+    "all": true,
+    "sel": true,
+    "dcOnly": true,
+    "net": [
+     "Kalyon",
+     "Oncharge"
+    ],
+    "pct": 18.52,
+    "cap": 1000000000,
+    "per": "15 Aralık 2026 – 2 Ocak 2027",
+    "ch": "Otomatik · indirimli fiyat uygulanır",
+    "until": "2027-01-02",
+    "terms": [
+     "Yalnız İstanbul Florentia Village istasyonlarında, 15 Aralık 2026 – 2 Ocak 2027 arasında.",
+     "DC hızlı şarj 11,00 TL/kWh (genel fiyat 13,50).",
+     "AC şarj 8,00 TL/kWh (genel fiyat 9,99); uygulama burada yalnız DC indirimini hesaplar."
+    ],
+    "url": "https://www.oncharge.com.tr/kampanyalar"
+   },
+   "iso": "2026-12-31",
+   "durum": "degisti",
+   "fark_iso": "2027-01-01",
+   "simdi": [
+    "Kurban Bayramı'na özel %20 indirim. Bayram yolculuklarınızı enerjiyle dolduruyoruz. 6–9 Haziran 2025 tarihleri arasında Oncharge istasyonlarında %20 indirim fırsatını kaçırmayın!",
+    "Emeğin gücüne, dayanışmanın enerjisine inanıyoruz",
+    "1 Mayıs Emek ve Dayanışma Günü'nde emeğin gücünü ve dayanışmanın enerjisini birlikte yaşıyoruz. Tüm Oncharge istasyonlarında 1 Mayıs Perşembe günü boyunca %20 indirim. Temiz enerjiyle geleceğe yolculuk ederken, emeğe ve birlikteliğe de değer veriyoruz.",
+    "Kalyon Electrical Vehicle Enerji Yatırım A.Ş.",
+    "© 2027 Kalyon Electrical Vehicle Enerji Yatırım A.Ş."
+   ]
   },
   "c_lumicle_tb": {
    "l": [
@@ -2680,65 +3093,7 @@
     ],
     "url": "https://lumicle.com.tr/kampanyalar"
    },
-   "iso": "2026-12-31",
-   "durum": "ayni"
-  },
-  "c_otopriz": {
-   "l": [
-    "Ayın Otopriz Günü: Son Gün, En Yüksek İndirim!",
-    "Her Ayın Son Günü Artık \"Ayın Otopriz Günü\"",
-    "Ayın son günü, %30 indirim Otopriz kullanıcılarını bekliyor.",
-    "Kampanya, yalnızca DC (hızlı şarj) cihazlarında geçerlidir.",
-    "Kampanya, yalnızca DC (hızlı şarj) cihazlarında gerçekleştirilen şarj işlemlerinde geçerlidir. AC cihazlardaki işlemler kampanya kapsamı dışındadır.",
-    "Kampanya her ayın son gününde geçerlidir.",
-    "Kampanya kapsamında tüm kullanıcılar otomatik olarak faydalanır.",
-    "Herhangi bir katılım, kod veya aktivasyon gerekmez.",
-    "İndirim, şarj işlemi sırasında otomatik olarak uygulanır.",
-    "Kampanya kapsamında kullanım limiti bulunmamaktadır.",
-    "Şarj işleminin %90 doluluk seviyesine ulaşmasından sonra işlemi durdurma hakkı Otopriz’e aittir.",
-    "Akım kontrolü tespit edilmesi durumunda işlem Otopriz tarafından durdurulacaktır.",
-    "Kampanya, ayın son günü 00:00 – 23:59 saatleri arasında geçerlidir.",
-    "Otopriz DC (hızlı şarj) istasyonlarında başlattığınız tüm şarj işlemleri otomatik olarak kampanya kapsamında olur. Ayrıca bir işlem yapmanıza gerek yoktur.",
-    "Faturanızda hem indirim oranı (%30) hem de indirim tutarı (₺) ayrı olarak gösterilir.",
-    "Kampanya sadece ayın son günü için geçerlidir. Otopriz, kampanyayı dilediği zaman sonlandırma hakkını saklı tutar.",
-    "Bu indirim diğer kampanyalarla birleşir mi?",
-    "Hayır, diğer kampanya ve indirimlerle birleştirilemez.",
-    "İndirim, normal (AC) şarj işlemlerinde de geçerli mi?",
-    "Hayır. Kampanya yalnızca DC (hızlı şarj) cihazlarında geçerlidir. AC cihazlarda gerçekleştirilen şarj işlemlerinde indirim uygulanmaz.",
-    "Şarj sırasında indirimin uygulandığını nasıl anlayabilirim?",
-    "Şarj işlemi bittikten sonra hem uygulama bildiriminde hem de faturanızda indirim tutarı ayrı olarak görünür.",
-    "Şirket aracı kullanıyorum, faturalar şirkete kesiliyor. İndirim yine uygulanıyor mu?",
-    "Evet. Otopriz DC istasyonlarında yapılan her işlemde indirim faturaya otomatik olarak yansır; bireysel ya da kurumsal fark etmez.",
-    "Şarj işlemim %90 seviyesinde durduruldu, neden?",
-    "Kampanya günlerinde istasyon yoğunluğunun yönetilebilmesi için, şarj işleminin %90 doluluk seviyesine ulaşmasının ardından işlemi sonlandırma hakkı Otopriz’e aittir.",
-    "7/24 çağrı merkezimizle iletişime geçebilirsiniz.",
-    "Mobil Uygulamamızla Aracınızı Daha Kolay Şarj Edin"
-   ],
-   "deger": {
-    "id": "c_otopriz",
-    "prov": "Otopriz",
-    "all": true,
-    "lastDay": true,
-    "dcOnly": true,
-    "net": [
-     "Otopriz",
-     "Dicle Kök"
-    ],
-    "pct": 30,
-    "cap": 1000000000,
-    "per": "Her ayın son günü (31 Aralık)",
-    "ch": "Otomatik · kayıt veya kod gerekmez",
-    "until": "",
-    "terms": [
-     "Her ayın son günü 00:00–23:59 arası Otopriz DC hızlı şarj cihazlarında %30 indirim. AC hariç.",
-     "Kayıt, kod veya aktivasyon gerekmez; indirim şarj sırasında otomatik uygulanır. Kullanım sınırı yok.",
-     "Kurumsal filo şarjlarında da geçerli. Başka kampanyalarla birleşmez.",
-     "Otopriz kampanyayı istediği zaman bitirebilir.",
-     "Şarj %90 doluluğa ulaştıktan sonra işlemi durdurma hakkı Otopriz'e aittir."
-    ],
-    "url": "https://otopriz.com.tr/kampanyalar/otopriz-gunu-kampanyasi/kampanya-detaylari"
-   },
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "c_gioev_yb": {
@@ -2802,7 +3157,7 @@
     ],
     "url": "https://gioev.com/haberler/gio-ev-yilbasi-kampanyasi-dc-hizli-sarj"
    },
-   "iso": "2026-12-31",
+   "iso": "2027-01-01",
    "durum": "ayni"
   },
   "c_aos_ihl": {
@@ -2837,7 +3192,14 @@
     "url": "https://aostechnology.com.tr/kampanyalar/"
    },
    "iso": "2026-12-31",
-   "durum": "ayni"
+   "durum": "degisti",
+   "fark_iso": "2027-01-01",
+   "simdi": [
+    "AOS Technology şarj istasyonlarında geçerli kampanyalarımız; geçerlilik tarihleri, geçerli olduğu lokasyonlar ve koşullarıyla birlikte bu sayfada yayımlanır.",
+    "Şu anda yürürlükte olan bir kampanya bulunmamaktadır. Güncel fiyatlar için Tarifeler sayfasını inceleyebilirsiniz.",
+    "Genel koşullar: Kampanyalar yalnızca belirtilen tarihler arasında ve belirtilen lokasyonlardaki AOS Technology şarj istasyonlarında geçerlidir. Kampanya dışındaki şarj işlemlerinde standart tarifeler uygulanır. AOS Technology, fiyatlarda ve kampanya koşullarında değişiklik yapma hakkını saklı tutar. Bilgi için: 444 10 19",
+    "Sultançiftliği Mh. 10 Sk. No. 13/2 Sultangazi, İstanbul"
+   ]
   }
  }
 }
