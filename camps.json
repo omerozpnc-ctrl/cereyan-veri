@@ -1098,5 +1098,88 @@
    "Aksa Şarj, önceden bildirimde bulunmaksızın kampanya süresini, kapsamdaki istasyonları, indirim oranlarını ve diğer koşulları değiştirme hakkını saklı tutar."
   ],
   "url": "https://www.aksasarj.com.tr/tr/kampanyalar"
+ },
+ {
+  "id": "c_paraf450",
+  "prov": "Halkbank",
+  "label": "Halkbank Paraf",
+  "card": "Paraf, Parafly, sanal ve ek kartlar",
+  "anyNet": true,
+  "net": [],
+  "pct": 0,
+  "fix": {
+   "min": 450,
+   "amt": 75
+  },
+  "cap": 450,
+  "per": "1–31 Ocak 2027",
+  "ch": "Paraf Mobil veya Halkbank Mobil › Hemen Katıl (harcamadan önce)",
+  "until": "2027-01-31",
+  "checked": "1 Oca 2027",
+  "terms": [
+   "Kampanya kapsamında yurt içi elektrikli araç şarj istasyonlarında tek seferde yapılacak 450 TL ve üzeri harcamaya 75 TL, toplam 450 TL ParafPara verilecektir.",
+   "Kampanya müşteri bazlı olup, bir müşteri kampanyaya bir kez katılabilir ve en fazla 450 TL ParafPara kazanabilir.",
+   "Kampanyaya katılmak için harcama yapmadan önce Paraf Mobil veya Halkbank Mobil uygulamasının Paraf kart kampanyaları alanında yer alan HEMEN KATIL butonuna tıklanması gerekmektedir.",
+   "Aynı gün aynı iş yerinde yapılan 450 TL ve üzeri harcamalardan ilki kampanyaya dahildir.",
+   "Bir kart ile katılım yapıldığında müşterinin tüm kartları kampanyaya dahil olur. Hedefe ulaşılan harcama hangi kart ile yapılırsa ParafPara ödülü o karta yansıtılır.",
+   "Kampanyaya elektrikli araç şarj istasyonu kategorisine giren iş yerlerinde yapılan harcamalar dahildir. İş yerinin sistemde kayıtlı sektör bilgisinin doğru olmasının sorumluluğu iş yerine aittir.",
+   "Paraf Gençİz, Paraf Genç, banka kartları, ticari kartlar, Halkcard'lar, ParafPara kullanarak yapılan işlemler, iptal ve iade işlemleri kampanyaya dahil değildir.",
+   "Kazanılan ParafPara'lar, işyerinin POS günsonu işlemiyle harcamanın banka sistemine ulaşmasından bir gün sonra karta yansıtılacaktır.",
+   "Türkiye Halk Bankası A.Ş. kampanya koşullarının tamamında değişiklik yapma ve/veya kampanyayı durdurma hakkını saklı tutar.",
+   "Resmi koşullarda başka kampanyalarla birleşme kısıtı yok. Bu bir şarj ağıyla anlaşma değil, sektör kampanyasıdır."
+  ],
+  "url": "https://www.paraf.com.tr/tr/kampanyalar/akaryakit/elektrikli-arac-sarj-istasyonu-harcamalariniza-450-tl-parafpara111.html"
+ },
+ {
+  "id": "c_ziraat_katilim",
+  "prov": "Ziraat Katılım",
+  "label": "Ziraat Katılım Bankkart",
+  "card": "Ziraat Katılım bireysel Bankkart kredi kartı",
+  "net": [
+   "Trugo",
+   "WAT",
+   "Eşarj",
+   "Astor",
+   "Petrol Ofisi",
+   "Voltrun",
+   "Otopriz",
+   "Otojet",
+   "Zeplin",
+   "Tunçmatik",
+   "Mercury",
+   "RHG Enertürk",
+   "Dicle Kök",
+   "Form Elektrik",
+   "Artaş Enerji",
+   "Porty Smart",
+   "Migen Enerji",
+   "Wattarya Enerji",
+   "Hunat",
+   "Neva İç",
+   "Neva",
+   "En Yakıt",
+   "Beefull",
+   "Checkpoint Şarj"
+  ],
+  "pct": 20,
+  "cap": 750,
+  "per": "8 Aralık 2026 – 7 Ocak 2027",
+  "ch": "Ziraat Katılım Mobil, web sitesi veya İnternet Şube (ödemeden önce katıl)",
+  "until": "2027-01-07",
+  "checked": "1 Oca 2027",
+  "tek": true,
+  "terms": [
+   "Ziraat Katılım Bankkart kredi kartınız ile Elektrikli Araç Şarj İstasyonları üye işyerlerinde 8 Aralık 2026 - 7 Ocak 2027 tarihleri arasında tek seferde yapacağınız her ödemenizde %20, toplam 750 TL Bankkart Lira kazanabilirsiniz.",
+   "Bankkart Lira kazanabilmek için alışveriş yapmadan önce Ziraat Katılım Mobil, Web Sitesi veya İnternet Şube üzerinden kampanyaya katılmanız gerekmektedir.",
+   "Anlaşmalı ağlar (resmi liste): Trugo, Eşarj, WAT Mobilite, Astor, Petrol Ofisi, Voltrun, Otopriz, Otojet, EPSIS, Neva, En Yakıt, efish, Beefull, Porty, Zeplin, Tunçmatik, Checkpoint, Miggo, Wattarya, Mercury Şarj, K-Şarj, RHG Enertürk, Konya Elektrikli Araçlar.",
+   "Bankkart Liralar, şartları yerine getiren müşterilerin kartlarına anında yüklenecektir.",
+   "Kampanya müşteri bazındadır ve bir müşteri en fazla 750 TL Bankkart Lira kazanabilecektir. Katılım sadece asıl kart sahibi müşteriler tarafından yapılabilir.",
+   "Yalnızca Ziraat Katılım Bireysel Bankkart kredi kartı ile yapılacak işlemler dahildir. Ticari ve ücretsiz kartlar dahil değildir.",
+   "Kazanılan Bankkart Liralar Bankkart anlaşmalı üye iş yerlerinde Bankkart POS'larında kullanılabilir.",
+   "Karta para yükleme, ön provizyon, iade, iptal ve Bankkart Lira kullanım işlemleri dahil değildir. İade edilen işlemlerde kazanılan Bankkart Liralar geri alınır; kartta yeterli Bankkart Lira yoksa ekstreye borç olarak yansıtılır.",
+   "Kampanya başka kampanyalarla birleştirilemez.",
+   "Banka kampanya koşullarının tamamında değişiklik yapma ve kampanyayı durdurma hakkına sahiptir."
+  ],
+  "url": "https://www.ziraatkatilim.com.tr/kart-kampanyalari/elektrikli-arac-sarj-istasyonlarinda-750-tl-bankkart-lira-5"
  }
 ]
