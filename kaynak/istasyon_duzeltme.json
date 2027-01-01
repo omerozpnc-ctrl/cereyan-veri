@@ -44,7 +44,7 @@
   "https://voltup.com.tr/",
   "https://solargize.com.tr/istasyonlar/"
  ],
- "epdk": "9adb41337c175c0f18f14a485bcaff61",
+ "epdk": "802d2cbffacb0b55e4d62238e348b6f7",
  "konum": {
   "ŞRJ/10003": {
    "ad": "Shell Bartın Gecen",
@@ -3165,10 +3165,8 @@
   "ŞRJ/20192": "Osmangazi / BURSA",
   "ŞRJ/20793": "Şiran / GÜMÜŞHANE",
   "ŞRJ/20965": "Etimesgut / ANKARA",
-  "ŞRJ/21441": "İnegöl / BURSA",
   "ŞRJ/21752": "Seydikemer / MUĞLA",
   "ŞRJ/21753": "Köyceğiz / MUĞLA",
-  "ŞRJ/21808": "Imbros / ÇANAKKALE",
   "ŞRJ/22197": "Menemen / İZMİR",
   "ŞRJ/22198": "Menemen / İZMİR",
   "ŞRJ/22625": "Pınarbaşı / KAYSERİ",
@@ -3184,13 +3182,9 @@
   "ŞRJ/24224": "Konyaaltı / ANTALYA",
   "ŞRJ/24465": "Onikişubat / KAHRAMANMARAŞ",
   "ŞRJ/24518": "Daday / KASTAMONU",
-  "ŞRJ/2454": "Karacabey / BURSA",
-  "ŞRJ/24643": "Güngören / İSTANBUL",
   "ŞRJ/24644": "Büyükçekmece / İSTANBUL",
   "ŞRJ/24646": "Çatalca / İSTANBUL",
-  "ŞRJ/24647": "Şile / İSTANBUL",
   "ŞRJ/24738": "Osmangazi / BURSA",
-  "ŞRJ/2701": "Mucur / KIRŞEHİR",
   "ŞRJ/3441": "Büyükçekmece / İSTANBUL",
   "ŞRJ/4277": "Etimesgut / ANKARA",
   "ŞRJ/575": "Kadıköy / İSTANBUL",
@@ -3204,8 +3198,7 @@
   "ŞRJ/7682": "Üsküdar / İSTANBUL",
   "ŞRJ/8050": "Arsuz / HATAY",
   "ŞRJ/8389": "Kepez / ANTALYA",
-  "ŞRJ/8832": "Kavak / SAMSUN",
-  "ŞRJ/9124": "Karesi / BALIKESİR"
+  "ŞRJ/8832": "Kavak / SAMSUN"
  },
  "ozel": {
   "ŞRJ/10080": "ozel",
