@@ -1061,5 +1061,42 @@
    "Resmi koşullarda başka kampanyalarla birleşme kısıtı yok."
   ],
   "url": "https://www.bonus.com.tr/kampanyalar/ovolt-akaryakit-bonus-kampanyalari"
+ },
+ {
+  "id": "c_aksa_bicen",
+  "prov": "Aksa Şarj",
+  "label": "Aksa Şarj Biçen Plaza açılış indirimi",
+  "card": "Aksa Şarj uygulaması bireysel kullanıcıları",
+  "all": true,
+  "sel": true,
+  "dcOnly": true,
+  "net": [
+   "Aksa"
+  ],
+  "pct": 15,
+  "cap": 1000000000,
+  "per": "21 Aralık 2026 – 21 Ocak 2027",
+  "ch": "Aksa Şarj uygulaması › Şarj Başlat › Kampanya Seç (şarjdan önce veya şarj sırasında)",
+  "until": "2027-01-21",
+  "checked": "1 Oca 2027",
+  "ids": [
+   "ŞRJ/23530"
+  ],
+  "pts": [
+   [
+    40.23645,
+    29.06163
+   ]
+  ],
+  "terms": [
+   "Kampanya, 21.12.2026 – 21.01.2027 tarihleri arasında Aksa Şarj Biçen Plaza istasyonunda bulunan halka açık DC şarj ünitesinde, yalnızca bireysel müşteriler için geçerlidir. Kurumsal anlaşma kapsamında gerçekleştirilen işlemler kapsam dışındadır.",
+   "İlgili soketlerde geçerli olan güncel soket tarifesi üzerinden %15 indirim uygulanır.",
+   "Aksa Şarj mobil uygulamasında aktif ve onaylı bir hesaba sahip olunması ve hesap bilgilerinin eksiksiz doldurulmuş olması gerekmektedir.",
+   "Kampanya, şarj işlemi başlatılmadan önce veya şarj işlemi sırasında seçilmelidir: \"Şarj Başlat\" ekranında \"Kampanya Seç\"; Tak Çalıştır ya da QR kod ile başlatılan işlemlerde \"Değişiklik Uygula\". Seçim yapılmadan tamamlanan işlemler standart tarifeden ücretlendirilir, geriye dönük indirim uygulanmaz.",
+   "Kampanya yalnızca kişisel kullanım içindir; hesap üçüncü kişilerle paylaşılamaz, indirimli enerji yeniden satış veya kiralama gibi ticari amaçlarla kullanılamaz.",
+   "Kampanya, diğer indirim, kampanya, puan veya hediye çeki uygulamalarıyla birleştirilemez.",
+   "Aksa Şarj, önceden bildirimde bulunmaksızın kampanya süresini, kapsamdaki istasyonları, indirim oranlarını ve diğer koşulları değiştirme hakkını saklı tutar."
+  ],
+  "url": "https://www.aksasarj.com.tr/tr/kampanyalar"
  }
 ]
