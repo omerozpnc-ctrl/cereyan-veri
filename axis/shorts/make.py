@@ -181,6 +181,65 @@ def icon(ax,ic,p,col,li,s):
         for k in range(6,0,-1): ax.add_patch(Circle((54,74),14+k*3.5,color=col,alpha=.05*g*q))
         ax.add_patch(Circle((54,74),14*q,color="#2A3B55")); ax.add_patch(Circle((49,77),1.6,color=FG)); ax.add_patch(Circle((59,77),1.6,color=FG))
         t=np.linspace(np.pi*1.15,np.pi*1.85,20); ax.plot(54+7*np.cos(t),72+5*np.sin(t),color=FG,lw=4)
+    elif ic=="sunset":
+        ax.add_patch(Rectangle((0,40),108,30,color="#8A3B22"))
+        sy=92-12*ease(p); 
+        for k in range(6,0,-1): ax.add_patch(Circle((54,sy),6+k*4,color="#5AA9FF",alpha=.07))
+        ax.add_patch(Circle((54,sy),6,color="#DDEEFF")); ax.add_patch(Rectangle((0,40),108,30,color="#8A3B22",zorder=0))
+        ax.add_patch(Polygon([[0,70],[20,74],[40,71],[62,75],[84,72],[108,74],[108,40],[0,40]],color="#A4482A"))
+    elif ic in ("crow","mask"):
+        x,y=54,74
+        if ic=="crow":
+            hop=2*abs(np.sin(p*8))
+            ax.add_patch(Ellipse((x,y+hop),26*q,16*q,color="#5A6488")); ax.add_patch(Circle((x+11*q,y+7*q+hop),6*q,color="#5A6488"))
+            ax.add_patch(Polygon([[x+16*q,y+8*q+hop],[x+24*q,y+6*q+hop],[x+16*q,y+5*q+hop]],color="#444B5C"))
+            ax.add_patch(Circle((x+12.5*q,y+8.5*q+hop),1.2,color=FG))
+            ax.add_patch(Polygon([[x-12*q,y+hop],[x-24*q,y+5*q+hop],[x-22*q,y-3*q+hop]],color="#5A6488"))
+        else:
+            ax.add_patch(Ellipse((x,y),30*q,38*q,color="#6FBF5B"))
+            for dx in (-6,6): ax.add_patch(Ellipse((x+dx*q,y+5*q),7*q,4*q,color=BG))
+            ax.add_patch(Polygon([[x-8*q,y-9*q],[x+8*q,y-9*q],[x+6*q,y-12*q],[x-6*q,y-12*q]],color=BG))
+            for dx in (-10,10): ax.add_patch(Polygon([[x+dx*q-3,y+16*q],[x+dx*q+3,y+16*q],[x+dx*q*1.4,y+26*q]],color="#EDE6D0"))
+    elif ic in ("koala","leaf"):
+        x,y=54,72
+        if ic=="koala":
+            z=.5+.5*np.sin(p*4)
+            for dx in (-14,14): ax.add_patch(Circle((x+dx*q,y+10*q),8*q,color="#8C99A6")); ax.add_patch(Circle((x+dx*q,y+10*q),4.5*q,color="#E8D8DE"))
+            ax.add_patch(Circle((x,y),15*q,color="#A9B8C6")); ax.add_patch(Ellipse((x,y-2*q),7*q,9*q,color="#2A2E36"))
+            for dx in (-6,6): ax.plot([x+dx*q-2.5,x+dx*q+2.5],[y+4*q,y+4*q],color="#2A2E36",lw=4)
+            ax.text(x+18,y+20+z*4,"z",fontsize=40,weight="black",color=FG,alpha=z); ax.text(x+25,y+28+z*4,"Z",fontsize=52,weight="black",color=FG,alpha=z*.7)
+        else:
+            for k in range(3):
+                a_=-40+k*40; ax.add_patch(Ellipse((x+(k-1)*14,y+4*np.sin(p*5+k)),9*q,26*q,angle=a_,color="#6FA88A"))
+    elif ic=="rope":
+        sh=3*np.sin(p*10); ax.plot([8,100],[70,70+0*sh],color="#C9A26B",lw=10)
+        ax.plot([54+sh,54+sh],[64,76],color=RED,lw=6)
+        for s_ in (-1,1):
+            for k in range(2):
+                xx=54+s_*(22+k*12)+sh; ax.add_patch(Circle((xx,86),4,color=FG)); ax.plot([xx,xx-s_*4],[82,70],color=FG,lw=7); ax.plot([xx-s_*4,xx-s_*1],[70,58],color=FG,lw=6)
+    elif ic=="pineapple":
+        x,y=54,66
+        ax.add_patch(Ellipse((x,y),24*q,32*q,color="#E3A83A"))
+        for k in range(-2,3):
+            ax.plot([x-12*q,x+12*q],[y+k*6*q-6*q,y+k*6*q+6*q],color="#B07A20",lw=2); ax.plot([x-12*q,x+12*q],[y+k*6*q+6*q,y+k*6*q-6*q],color="#B07A20",lw=2)
+        for a_ in (-30,-12,0,12,30): 
+            t=np.deg2rad(90+a_); ax.add_patch(Polygon([[x-2,y+15*q],[x+2,y+15*q],[x+18*q*np.cos(t),y+15*q+18*q*np.sin(t)]],color="#3FB950"))
+    elif ic=="bolt":
+        fl=1 if (int(p*20)%5)!=0 else .3
+        P=np.array([[58,98],[44,72],[54,72],[46,46],[66,78],[56,78],[64,98]])
+        P=(P-[54,72])*q+[54,72]; ax.add_patch(Polygon(P,color=col,alpha=fl))
+        for k in range(5,0,-1): ax.add_patch(Circle((54,72),10+k*5,color=col,alpha=.04*fl))
+    elif ic in ("flamingo","chick"):
+        x,y=54,70
+        if ic=="chick":
+            ax.add_patch(Circle((x,y),13*q,color="#D8D8DC")); ax.add_patch(Circle((x+7*q,y+11*q),7*q,color="#D8D8DC"))
+            ax.add_patch(Polygon([[x+13*q,y+11*q],[x+19*q,y+9*q],[x+13*q,y+8*q]],color="#2A2E36")); ax.add_patch(Circle((x+9*q,y+13*q),1,color=BG))
+            ax.plot([x-3,x-3],[y-13*q,y-22*q],color="#888",lw=3); ax.plot([x+3,x+3],[y-13*q,y-22*q],color="#888",lw=3)
+        else:
+            ax.add_patch(Ellipse((x,y+4),22*q,13*q,color=col))
+            t=np.linspace(0,1,30); ax.plot(x+8*q+4*q*np.sin(t*np.pi*1.5),y+6+t*26*q,color=col,lw=8)
+            ax.add_patch(Circle((x+8*q+4*q*np.sin(np.pi*1.5),y+6+26*q),3.5*q,color=col))
+            ax.plot([x,x],[y-2,y-30*q],color=col,lw=4); ax.plot([x,x+7*q],[y-12*q,y-8*q],color=col,lw=4)
     elif ic=="banana":
         t=np.linspace(0.2,2.94,60); R=30; cx,cy=54,98
         outer=np.c_[cx+R*np.cos(t+np.pi),cy+R*np.sin(t+np.pi)*1.0]; inner=np.c_[cx+(R-9*np.sin(t))*np.cos(t+np.pi),cy+(R-9*np.sin(t))*np.sin(t+np.pi)][::-1]
