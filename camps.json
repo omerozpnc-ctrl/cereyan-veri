@@ -1180,5 +1180,34 @@
    "Banka kampanya koşullarının tamamında değişiklik yapma ve kampanyayı durdurma hakkına sahiptir."
   ],
   "url": "https://www.ziraatkatilim.com.tr/kart-kampanyalari/elektrikli-arac-sarj-istasyonlarinda-750-tl-bankkart-lira-5"
+ },
+ {
+  "id": "c_tkpay_enyakit",
+  "prov": "TKPAY",
+  "label": "TKPAY × En Yakıt",
+  "card": "TKPAY dijital kart (En Yakıt ve Miles&Smiles üyeleri)",
+  "net": [
+   "En Yakıt"
+  ],
+  "pct": 5,
+  "cap": 1000000000,
+  "per": "31 Ocak 2027'ye kadar",
+  "ch": "En Yakıt uygulaması › Tanımlı Kartlarım'a TKPAY dijital kartı ekle, ödemeyi uygulamadan TKPAY ile yap",
+  "until": "2027-01-31",
+  "checked": "2 Oca 2027",
+  "terms": [
+   "Kampanya, 31.01.2027 tarihine kadar En Yakıt mobil uygulaması üzerinden En Yakıt şarj istasyonlarında TKPAY dijital kart ile yapılacak işlemlerde geçerlidir.",
+   "Kampanyadan yararlanmak için En Yakıt ve Miles&Smiles üyesi olunmalıdır.",
+   "Katılım koşullarını sağlayan üyelerin, En Yakıt mobil uygulamasını indirip üye olduktan sonra TKPAY dijital kartını “Tanımlı Kartlarım” sekmesine eklemesi gerekmektedir.",
+   "En Yakıt mobil uygulamasının en güncel sürümünün kullanılması gerekmektedir.",
+   "Ödeme işleminin başarılı şekilde tamamlanmasının ardından, işlemin gerçekleştiği ayı takip eden ayın en geç 15. iş günü içerisinde kazanılan nakit iade tutarı TKPAY Cüzdan’ınıza yüklenecektir.",
+   "Hizmet iptal/iadesi veya kampanya şartlarının sağlanamaması durumunda nakit iade avantajı geçersiz olacaktır.",
+   "TKPAY tarafından düzenlenen kampanyalardan kazanılan nakit iade veya benzeri ödüller ile yapılan harcamalardan nakit iade kazanılamaz.",
+   "Kampanya kapsamında kazanılan nakit iadeler, hesaptan nakit olarak çekilemez veya başka bir hesaba transfer edilemez.",
+   "Resmi sayfada üst limit ve alt harcama yazmıyor.",
+   "Resmi koşullarda başka kampanyalarla birleşme kısıtı yok.",
+   "En Yakıt ve TKPAY kampanyayı durdurma ve kampanya koşullarında değişiklik yapma hakkını saklı tutar."
+  ],
+  "url": "https://tkpay.com/tr/campaign/enyakit"
  }
 ]

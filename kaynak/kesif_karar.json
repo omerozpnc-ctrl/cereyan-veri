@@ -74,5 +74,6 @@
  "https://www.bonus.com.tr/money-bonus-kampanyalari @ ": "elendi: kampanya liste sayfası; içinde yeni şarj kampanyası yok (Garanti Shell/Ovolt zaten yayında)",
  "https://on.com.tr/on-kredi-karti-elektrikli-arac-sarj-kampanyasi @ 01.01.2027 | 31.01.2027 | 01 temmuz 2026 - 31 aralık 2027": "yayında: c_on",
  "https://on.com.tr/kampanyalar/on-kredi-karti-market-kampanyasi @ 01.01.2027 | 31.01.2027 | 31 ocak 2027": "elendi: şarj kampanyası değil (market)",
- "https://www.vakifkart.com.tr/kampanyalar/mastercard-ticari-kart-ile-solarsarj-sarj-istasyonlarinda-10-indirim-41220 @ 31 ocak 2027": "elendi: yalnız Mastercard ticari kart; kod, form ve onay istiyor, uygulamada bireysel kullanıcıya indirim gibi görünür"
+ "https://www.vakifkart.com.tr/kampanyalar/mastercard-ticari-kart-ile-solarsarj-sarj-istasyonlarinda-10-indirim-41220 @ 31 ocak 2027": "elendi: yalnız Mastercard ticari kart; kod, form ve onay istiyor, uygulamada bireysel kullanıcıya indirim gibi görünür",
+ "https://kartavantaj.com/kampanya/en-yakitda-5-nakit-iade": "yayında: c_tkpay_enyakit"
 }
