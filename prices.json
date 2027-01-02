@@ -1147,14 +1147,14 @@
   "Otojet": {
    "st": "ok",
    "url": "apimobile.oto-jet.com.tr/exapi/charge_point/1",
-   "d": "1 Oca 2027",
+   "d": "2 Oca 2027",
    "marka": "Otojet",
    "kaynak": "resmi mobil uygulama (istasyon bazlı fiyat servisi)"
   },
   "Borenco": {
    "st": "ok",
    "url": "mobileapi.5smartportal.com.tr/api/v1/mobile/sites/1301",
-   "d": "1 Oca 2027",
+   "d": "2 Oca 2027",
    "marka": "5Şarj",
    "kaynak": "resmi mobil uygulama (istasyon bazlı fiyat servisi)"
   },
