@@ -6,6 +6,7 @@ Yeni fiyat ya da koşul ASLA kendiliğinden yazılmaz. Yalnızca "resmi sayfa so
 aynı" denebiliyorsa doğrulama tarihi ilerler. Durumlar:
   ayni        sayfadaki fiyat kümesi / kampanya satırları kayıttakiyle birebir aynı -> iso = bugün
   degisti     sayfa farklı -> tarih ilerlemez; günlük kontrol sayfayı okuyup düzeltir
+              (neden "ilk okuma" ise eski hâl hiç kaydedilmemiş; simdi kayıttaki tutarla karşılaştırılır)
   fiyat_yok   sayfa okundu ama uygulamadaki AC ya da DC fiyatı sayfada yok -> degisti gibi
   okunamadi   sayfa açılmadı -> tarih ilerlemez
 Kayıttaki hâl (s / l), günlük kontrol o ağı/kampanyayı sayfa değiştikten sonra doğruladığında
@@ -40,6 +41,8 @@ def karsilastir(k, okunan, alan, deger, dogrulandi, bugun, uygun=True):
     fark = k.get("fark_iso") or bugun
     if dogrulandi >= fark:
         return {alan: yeni, "deger": deger, "iso": dogrulandi, "durum": "ayni"}
+    if alan not in k:
+        k["neden"] = "ilk okuma: karşılaştırılacak eski hâl yok"
     return {**k, "durum": "degisti", "fark_iso": fark, "simdi": yeni}
 
 

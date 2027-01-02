@@ -27,11 +27,11 @@ function fiyatlar(t) {
 }
 const satirlar = t => [...new Set(t.split('\n').map(x => x.replace(/\s+/g, ' ').trim()).filter(x => x.length > 40 && !/çerez|cookie/i.test(x)))];
 
-// İşgal/bekleme ücreti satırları. Tablo hücresi gibi kısa satır, önceki ve sonraki satırla birlikte alınır.
-const EKRE = /işgal|İşgal|İŞGAL|[Dd]akika|DAKİKA|\bdk\b|bekleme ücret|[Pp]ark ücret|ek ücret|ilave/;
+// İşgal/bekleme ücreti satırları. Tablo hücresi gibi kısa satır, bir önceki ve iki sonraki satırla birlikte alınır (tutar iki satır aşağıda olabiliyor).
+const EKRE = /işgal|İşgal|İŞGAL|[Dd]akika|DAKİKA|\bdk\b|[Bb]ekleme|BEKLEME|[Pp]ark ücret|ek ücret|ilave/;
 function ekSatir(t) {
   const L = t.split('\n').map(x => x.replace(/\s+/g, ' ').trim()).filter(Boolean), s = new Set();
-  L.forEach((x, i) => { if (EKRE.test(x) || /^(AC|DC) ?(\d+ ?(TL|₺) ?){2,}/.test(x)) s.add(x.length < 30 ? [L[i - 1], x, L[i + 1]].filter(Boolean).map(y => y.slice(0, 120)).join(' ¦ ') : x.slice(0, 600)); });
+  L.forEach((x, i) => { if (EKRE.test(x) || /^(AC|DC) ?(\d+ ?(TL|₺) ?){2,}/.test(x)) s.add(x.length < 30 ? L.slice(Math.max(0, i - 1), i + 3).map(y => y.slice(0, 120)).join(' ¦ ') : x.slice(0, 600)); });
   return [...s];
 }
 if (YALNIZ.length) is.splice(0, is.length, ...is.filter(x => YALNIZ.includes(x.ad)));  // deneme için
