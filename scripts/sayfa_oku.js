@@ -25,6 +25,16 @@ function fiyatlar(t) {
     for (let m; (m = re.exec(t)); re.lastIndex = m.index + 1) { const x = parseFloat(m[1].replace(',', '.')); if (x >= 3 && x <= 40) s.add(x); }
   return [...s].sort((a, b) => a - b);
 }
+// Bu sayfaların düz HTML'inde fiyat hazır; tarayıcı açmadan, kimliğini gizlemeyen sade bir istekle (curl) okunur.
+// Site isteği reddederse ısrar edilmez, "hata" yazılır. Yeni ağ eklemeden önce düz HTML'deki fiyatın tarayıcıda görünenle aynı olduğunu doğrula.
+const DUZ = ['Migen Enerji', 'Desa Enerji', 'Tcdd Teknik'];
+function duzOku(url) {
+  return new Promise(ok => require('child_process').execFile('curl', ['-sSfL', '-m', '25', url], {maxBuffer: 2e7}, (e, t) => {
+    if (e) return ok({hata: 'düz okuma: ' + (e.message.match(/curl: .*/) || ['hata'])[0].slice(0, 80)});
+    const metin = t.replace(/<(script|style)[\s\S]*?<\/\1>/gi, ' ').replace(/\s+/g, ' ').replace(/<\/?(p|div|li|ul|td|tr|h\d|br|section)\b[^>]*>/gi, '\n').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ');
+    ok({metin, s: fiyatlar(metin.replace(/\s+/g, ' '))});
+  }));
+}
 const satirlar = t => [...new Set(t.split('\n').map(x => x.replace(/\s+/g, ' ').trim()).filter(x => x.length > 40 && !/çerez|cookie/i.test(x)))];
 
 // İşgal/bekleme ücreti satırları. Tablo hücresi gibi kısa satır, bir önceki ve iki sonraki satırla birlikte alınır (tutar iki satır aşağıda olabiliyor).
@@ -40,6 +50,12 @@ if (YALNIZ.length) is.splice(0, is.length, ...is.filter(x => YALNIZ.includes(x.a
   const out = {fiyat: {}, kampanya: {}, ek: {}};
   // Her işçinin kendi tarayıcısı var: biri çökerse yalnız o sayfa etkilenir, tarayıcı yeniden açılır.
   async function oku(isci, {tur, ad, url}) {
+    if (tur === 'fiyat' && DUZ.includes(ad)) {
+      const {metin, s, hata} = await duzOku(url);
+      if (hata) return {hata};
+      if (ekAyni(ad)) { const l = ekSatir(metin); out.ek[ad] = l.length ? {l} : {hata: 'ek ücret görünmüyor'}; }
+      return s.length ? {s} : {hata: 'fiyat görünmüyor'};
+    }
     let p;
     try {
       if (!isci.b || !isci.b.isConnected() || ++isci.n > 12) {
