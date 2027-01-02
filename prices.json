@@ -354,7 +354,7 @@
   ],
   "Şarjli Enerji": [
    10.9,
-   12.0
+   14.0
   ],
   "Solinved Güneş": [
    9.99,
@@ -1053,7 +1053,7 @@
   "Şarjli Enerji": {
    "st": "ok",
    "url": "sarjli.com/fiyatlar.html",
-   "d": "1 Oca 2027",
+   "d": "2 Oca 2027",
    "marka": "Şarjlı Enerji"
   },
   "Solinved Güneş": {
