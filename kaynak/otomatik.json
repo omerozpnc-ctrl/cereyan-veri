@@ -1,6 +1,19 @@
 {
- "tarih": "2027-01-01",
+ "tarih": "2027-01-02",
  "fiyat": {
+  "Eşarj": {
+   "s": [
+    9.9,
+    14.9
+   ],
+   "deger": [
+    9.9,
+    14.9
+   ],
+   "iso": "2027-01-01",
+   "durum": "okunamadi",
+   "neden": "HTTP 403"
+  },
   "Otowatt": {
    "durum": "fiyat_yok",
    "fark_iso": "2026-12-31",
@@ -9,23 +22,18 @@
     10.99
    ]
   },
-  "Astor": {
+  "Trugo": {
    "s": [
-    8.99,
-    10.9
+    9.95,
+    12,
+    14.98
    ],
    "deger": [
-    8.99,
-    10.9
+    9.95,
+    14.98
    ],
-   "iso": "2026-12-31",
-   "durum": "okunamadi",
-   "fark_iso": "2027-01-01",
-   "simdi": [
-    9.89,
-    12.49
-   ],
-   "neden": "fiyat görünmüyor"
+   "iso": "2027-01-02",
+   "durum": "ayni"
   },
   "Otopriz": {
    "s": [
@@ -41,20 +49,7 @@
     9.9,
     13.9
    ],
-   "iso": "2027-01-01",
-   "durum": "ayni"
-  },
-  "Trugo": {
-   "s": [
-    9.95,
-    12,
-    14.98
-   ],
-   "deger": [
-    9.95,
-    14.98
-   ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
   "D-Charge": {
@@ -66,7 +61,19 @@
     10.9,
     14.9
    ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
+   "durum": "ayni"
+  },
+  "En Yakıt": {
+   "s": [
+    10.9,
+    14.9
+   ],
+   "deger": [
+    14.9,
+    14.9
+   ],
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
   "Ovolt": {
@@ -80,31 +87,7 @@
     9.99,
     14.49
    ],
-   "iso": "2027-01-01",
-   "durum": "ayni"
-  },
-  "En Yakıt": {
-   "s": [
-    10.9,
-    14.9
-   ],
-   "deger": [
-    14.9,
-    14.9
-   ],
-   "iso": "2027-01-01",
-   "durum": "ayni"
-  },
-  "Eşarj": {
-   "s": [
-    9.9,
-    14.9
-   ],
-   "deger": [
-    9.9,
-    14.9
-   ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
   "WAT": {
@@ -118,21 +101,7 @@
     10.99,
     14.49
    ],
-   "iso": "2027-01-01",
-   "durum": "ayni"
-  },
-  "ZES": {
-   "s": [
-    10.99,
-    12.99,
-    16.49,
-    30
-   ],
-   "deger": [
-    10.99,
-    16.49
-   ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
   "Tunçmatik": {
@@ -146,9 +115,22 @@
     10.99,
     15.49
    ],
-   "iso": "2027-01-01",
-   "durum": "okunamadi",
-   "neden": "fiyat görünmüyor"
+   "iso": "2027-01-02",
+   "durum": "ayni"
+  },
+  "ZES": {
+   "s": [
+    10.99,
+    12.99,
+    16.49,
+    30
+   ],
+   "deger": [
+    10.99,
+    16.49
+   ],
+   "iso": "2027-01-02",
+   "durum": "ayni"
   },
   "Beefull": {
    "s": [
@@ -160,33 +142,7 @@
     9.9,
     13.99
    ],
-   "iso": "2027-01-01",
-   "durum": "ayni"
-  },
-  "Tora Teknik": {
-   "s": [
-    9.99,
-    13.49
-   ],
-   "deger": [
-    9.99,
-    13.49
-   ],
-   "iso": "2027-01-01",
-   "durum": "okunamadi",
-   "neden": "page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.torasarj.com/fiyatlar"
-  },
-  "Mionti Enerji": {
-   "s": [
-    5,
-    9.9,
-    13.39
-   ],
-   "deger": [
-    9.9,
-    13.39
-   ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
   "Aksa": {
@@ -203,7 +159,20 @@
     10.9,
     13.99
    ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
+   "durum": "ayni"
+  },
+  "Mionti Enerji": {
+   "s": [
+    5,
+    9.9,
+    13.39
+   ],
+   "deger": [
+    9.9,
+    13.39
+   ],
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
   "Cw Enerji": {
@@ -216,7 +185,68 @@
     9.99,
     13.49
    ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
+   "durum": "ayni"
+  },
+  "Şarjon Yenilenebilir": {
+   "s": [
+    8,
+    10.99,
+    11.99,
+    13.99,
+    22
+   ],
+   "deger": [
+    10.99,
+    13.99
+   ],
+   "iso": "2027-01-02",
+   "durum": "ayni"
+  },
+  "Tora Teknik": {
+   "s": [
+    9.99,
+    13.49
+   ],
+   "deger": [
+    9.99,
+    13.49
+   ],
+   "iso": "2027-01-02",
+   "durum": "ayni"
+  },
+  "Shell Recharge": {
+   "durum": "okunamadi",
+   "neden": "page.goto: Timeout 30000ms exceeded."
+  },
+  "Lumhouse Enerji": {
+   "s": [
+    9.99,
+    13.49
+   ],
+   "deger": [
+    9.99,
+    13.49
+   ],
+   "iso": "2027-01-02",
+   "durum": "ayni"
+  },
+  "Desa Enerji": {
+   "durum": "okunamadi",
+   "neden": "HTTP 500"
+  },
+  "Rst Teknoloji": {
+   "s": [
+    5.9,
+    13.99,
+    22,
+    33
+   ],
+   "deger": [
+    5.9,
+    13.99
+   ],
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
   "Evbee Elektrikli": {
@@ -228,8 +258,33 @@
     9.95,
     14.98
    ],
+   "iso": "2027-01-02",
+   "durum": "ayni"
+  },
+  "Astor": {
+   "s": [
+    9.89,
+    12.49
+   ],
+   "deger": [
+    9.89,
+    12.49
+   ],
    "iso": "2027-01-01",
    "durum": "ayni"
+  },
+  "İspirli Şarj": {
+   "s": [
+    9.98,
+    13.49
+   ],
+   "deger": [
+    9.98,
+    13.49
+   ],
+   "iso": "2026-12-31",
+   "durum": "okunamadi",
+   "neden": "page.goto: net::ERR_CERT_DATE_INVALID at https://www.ispirlisarj.com/tarifeler"
   },
   "Kalyon": {
    "s": [
@@ -245,16 +300,12 @@
     9.99,
     13.5
    ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
-  "Shell Recharge": {
+  "Alfamet Enerji": {
    "durum": "okunamadi",
-   "neden": "page.goto: Timeout 30000ms exceeded."
-  },
-  "Desa Enerji": {
-   "durum": "okunamadi",
-   "neden": "HTTP 500"
+   "neden": "HTTP 429"
   },
   "White Rose": {
    "s": [
@@ -265,190 +316,7 @@
     9.9,
     10.9
    ],
-   "iso": "2027-01-01",
-   "durum": "ayni"
-  },
-  "Ayhan Teknoloji": {
-   "s": [
-    5,
-    10,
-    10.9,
-    14.9,
-    15
-   ],
-   "deger": [
-    10.9,
-    14.9
-   ],
-   "iso": "2027-01-01",
-   "durum": "okunamadi",
-   "neden": "fiyat görünmüyor"
-  },
-  "İspirli Şarj": {
-   "s": [
-    9.98,
-    13.49
-   ],
-   "deger": [
-    9.98,
-    13.49
-   ],
-   "iso": "2026-12-31",
-   "durum": "okunamadi",
-   "neden": "page.goto: net::ERR_CERT_DATE_INVALID at https://www.ispirlisarj.com/tarifeler"
-  },
-  "Alfamet Enerji": {
-   "durum": "okunamadi",
-   "neden": "HTTP 429"
-  },
-  "Volnet Enerji": {
-   "s": [
-    9.99,
-    12.99,
-    15.7
-   ],
-   "deger": [
-    9.99,
-    15.7
-   ],
-   "iso": "2027-01-01",
-   "durum": "ayni"
-  },
-  "Neva İç": {
-   "s": [
-    9.9,
-    10,
-    13.9
-   ],
-   "deger": [
-    9.9,
-    13.9
-   ],
-   "iso": "2027-01-01",
-   "durum": "okunamadi",
-   "neden": "fiyat görünmüyor"
-  },
-  "Asplus Şarj": {
-   "s": [
-    7.5,
-    9.49,
-    13.9,
-    22
-   ],
-   "deger": [
-    9.49,
-    13.9
-   ],
-   "iso": "2027-01-01",
-   "durum": "okunamadi",
-   "neden": "fiyat görünmüyor"
-  },
-  "Voltgo Şarj": {
-   "s": [
-    9.5,
-    12.4
-   ],
-   "deger": [
-    9.5,
-    12.4
-   ],
-   "iso": "2027-01-01",
-   "durum": "ayni"
-  },
-  "Manas İplik": {
-   "s": [
-    5,
-    9.81,
-    13,
-    20,
-    36
-   ],
-   "deger": [
-    9.81,
-    13.0
-   ],
-   "iso": "2027-01-01",
-   "durum": "okunamadi",
-   "neden": "fiyat görünmüyor"
-  },
-  "Şarjon Yenilenebilir": {
-   "s": [
-    8,
-    10.99,
-    11.99,
-    13.99,
-    22
-   ],
-   "deger": [
-    10.99,
-    13.99
-   ],
-   "iso": "2027-01-01",
-   "durum": "okunamadi",
-   "neden": "page.goto: Timeout 30000ms exceeded."
-  },
-  "Lumhouse Enerji": {
-   "s": [
-    9.99,
-    13.49
-   ],
-   "deger": [
-    9.99,
-    13.49
-   ],
-   "iso": "2027-01-01",
-   "durum": "okunamadi",
-   "neden": "page.goto: Timeout 30000ms exceeded."
-  },
-  "Rst Teknoloji": {
-   "s": [
-    5.9,
-    13.99,
-    22,
-    33
-   ],
-   "deger": [
-    5.9,
-    13.99
-   ],
-   "iso": "2027-01-01",
-   "durum": "okunamadi",
-   "neden": "page.goto: Timeout 30000ms exceeded."
-  },
-  "Asm Dekorasyon": {
-   "s": [
-    9.9,
-    13.95
-   ],
-   "deger": [
-    9.9,
-    13.95
-   ],
-   "iso": "2027-01-01",
-   "durum": "ayni"
-  },
-  "Şarjmatik Enerji": {
-   "durum": "fiyat_yok",
-   "fark_iso": "2026-12-31",
-   "simdi": [
-    3,
-    4.5,
-    5,
-    7,
-    11,
-    32
-   ]
-  },
-  "Zeplin": {
-   "s": [
-    9.5,
-    12
-   ],
-   "deger": [
-    9.5,
-    12.0
-   ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
   "Elaris Enerji": {
@@ -463,41 +331,113 @@
     9.49,
     10.0
    ],
-   "iso": "2027-01-01",
-   "durum": "okunamadi",
-   "neden": "page.goto: Timeout 30000ms exceeded."
+   "iso": "2027-01-02",
+   "durum": "ayni"
   },
-  "Jetco Elektrik": {
+  "Volnet Enerji": {
    "s": [
     9.99,
-    12.99
+    12.99,
+    15.7
    ],
    "deger": [
     9.99,
-    12.99
+    15.7
    ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
-  "Wattarya Enerji": {
+  "Asplus Şarj": {
    "s": [
-    9.95,
-    13.45,
+    7.5,
+    9.49,
+    13.9,
     22
    ],
    "deger": [
-    9.95,
-    13.45
+    9.49,
+    13.9
    ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
-  "Aydem Plus": {
+  "Voltgo Şarj": {
+   "s": [
+    9.5,
+    12.4
+   ],
+   "deger": [
+    9.5,
+    12.4
+   ],
+   "iso": "2027-01-02",
+   "durum": "ayni"
+  },
+  "Neva İç": {
+   "s": [
+    9.9,
+    10,
+    13.9
+   ],
+   "deger": [
+    9.9,
+    13.9
+   ],
+   "iso": "2027-01-02",
+   "durum": "ayni"
+  },
+  "Ayhan Teknoloji": {
+   "s": [
+    5,
+    10,
+    10.9,
+    14.9,
+    15
+   ],
+   "deger": [
+    10.9,
+    14.9
+   ],
+   "iso": "2027-01-02",
+   "durum": "ayni"
+  },
+  "Asm Dekorasyon": {
+   "s": [
+    9.9,
+    13.95
+   ],
+   "deger": [
+    9.9,
+    13.95
+   ],
+   "iso": "2027-01-02",
+   "durum": "ayni"
+  },
+  "Manas İplik": {
+   "s": [
+    5,
+    9.81,
+    13,
+    20,
+    36
+   ],
+   "deger": [
+    9.81,
+    13.0
+   ],
+   "iso": "2027-01-02",
+   "durum": "ayni"
+  },
+  "Şarjmatik Enerji": {
    "durum": "fiyat_yok",
    "fark_iso": "2026-12-31",
    "simdi": [
-    9.49,
-    10.99
+    3,
+    4.5,
+    5,
+    7,
+    11,
+    32
    ]
   },
   "Enay Enerji": {
@@ -509,7 +449,19 @@
     9.99,
     12.9
    ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
+   "durum": "ayni"
+  },
+  "Jetco Elektrik": {
+   "s": [
+    9.99,
+    12.99
+   ],
+   "deger": [
+    9.99,
+    12.99
+   ],
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
   "Sepaş Akilli": {
@@ -522,7 +474,53 @@
     9.9,
     12.9
    ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
+   "durum": "ayni"
+  },
+  "Aydem Plus": {
+   "durum": "fiyat_yok",
+   "fark_iso": "2026-12-31",
+   "simdi": [
+    9.49,
+    10.99
+   ]
+  },
+  "Wattarya Enerji": {
+   "s": [
+    9.95,
+    13.45,
+    22
+   ],
+   "deger": [
+    9.95,
+    13.45
+   ],
+   "iso": "2027-01-02",
+   "durum": "ayni"
+  },
+  "Zeplin": {
+   "s": [
+    9.5,
+    12
+   ],
+   "deger": [
+    9.5,
+    12.0
+   ],
+   "iso": "2027-01-02",
+   "durum": "ayni"
+  },
+  "Pgd Enerji": {
+   "s": [
+    9.99,
+    12.99,
+    30
+   ],
+   "deger": [
+    9.99,
+    12.99
+   ],
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
   "360 Enerji": {
@@ -536,7 +534,7 @@
     9.49,
     12.49
    ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
   "Tedy Enerji": {
@@ -549,21 +547,36 @@
     9.9,
     12.9
    ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
-  "Pgd Enerji": {
+  "Charge Teknoloji": {
    "s": [
-    9.99,
-    12.99,
-    30
+    8.5,
+    11
    ],
    "deger": [
-    9.99,
-    12.99
+    8.5,
+    11.0
    ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
    "durum": "ayni"
+  },
+  "Monokon Elektrik": {
+   "s": [
+    9.5,
+    12.5
+   ],
+   "deger": [
+    9.5,
+    12.5
+   ],
+   "iso": "2027-01-02",
+   "durum": "ayni"
+  },
+  "Bölgem Mühendislik": {
+   "durum": "okunamadi",
+   "neden": "page.goto: net::ERR_CERT_DATE_INVALID at https://www.bolgem.com.tr/fiyat-tarifesi"
   },
   "Dicle Kök": {
    "s": [
@@ -579,38 +592,8 @@
     9.9,
     13.9
    ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
    "durum": "ayni"
-  },
-  "Solargize": {
-   "s": [
-    9.99,
-    11,
-    11.99
-   ],
-   "deger": [
-    9.99,
-    11.99
-   ],
-   "iso": "2027-01-01",
-   "durum": "okunamadi",
-   "neden": "fiyat görünmüyor"
-  },
-  "Tripy Mobility": {
-   "s": [
-    9.5,
-    12.99
-   ],
-   "deger": [
-    9.5,
-    12.99
-   ],
-   "iso": "2027-01-01",
-   "durum": "ayni"
-  },
-  "Bölgem Mühendislik": {
-   "durum": "okunamadi",
-   "neden": "page.goto: net::ERR_CERT_DATE_INVALID at https://www.bolgem.com.tr/fiyat-tarifesi"
   },
   "Bladeco Alüminyum": {
    "s": [
@@ -629,7 +612,21 @@
     9.98,
     12.98
    ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
+   "durum": "ayni"
+  },
+  "Mithra Pod": {
+   "s": [
+    5,
+    10.99,
+    15.59,
+    22
+   ],
+   "deger": [
+    10.99,
+    15.59
+   ],
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
   "Gioev Şarj": {
@@ -646,21 +643,44 @@
     9.99,
     13.73
    ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
-  "Mithra Pod": {
+  "Gs Mar": {
    "s": [
-    5,
-    10.99,
-    15.59,
+    9.99,
+    11.99
+   ],
+   "deger": [
+    9.99,
+    11.99
+   ],
+   "iso": "2027-01-02",
+   "durum": "ayni"
+  },
+  "Tripy Mobility": {
+   "s": [
+    9.5,
+    12.99
+   ],
+   "deger": [
+    9.5,
+    12.99
+   ],
+   "iso": "2027-01-02",
+   "durum": "ayni"
+  },
+  "Pirim Gida": {
+   "s": [
+    9.49,
+    12.49,
     22
    ],
    "deger": [
-    10.99,
-    15.59
+    9.49,
+    12.49
    ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
   "RHG Enertürk": {
@@ -673,9 +693,21 @@
     10.99,
     13.5
    ],
-   "iso": "2027-01-01",
-   "durum": "okunamadi",
-   "neden": "fiyat görünmüyor"
+   "iso": "2027-01-02",
+   "durum": "ayni"
+  },
+  "Solargize": {
+   "s": [
+    9.99,
+    11,
+    11.99
+   ],
+   "deger": [
+    9.99,
+    11.99
+   ],
+   "iso": "2027-01-02",
+   "durum": "ayni"
   },
   "Ekos Mobilite": {
    "s": [
@@ -686,38 +718,22 @@
     9.99,
     14.99
    ],
-   "iso": "2027-01-01",
-   "durum": "okunamadi",
-   "neden": "fiyat görünmüyor"
-  },
-  "Form Elektrik": {
-   "s": [
-    5,
-    9.9,
-    12.5,
-    17.5,
-    22,
-    30
-   ],
-   "deger": [
-    9.9,
-    12.5
-   ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
-  "Charge Teknoloji": {
+  "Federal Elektrik": {
    "s": [
-    8.5,
-    11
+    9.9,
+    11,
+    13.75,
+    22
    ],
    "deger": [
-    8.5,
-    11.0
+    9.9,
+    13.75
    ],
-   "iso": "2027-01-01",
-   "durum": "okunamadi",
-   "neden": "page.goto: Timeout 30000ms exceeded."
+   "iso": "2027-01-02",
+   "durum": "ayni"
   },
   "Checkpoint Şarj": {
    "s": [
@@ -742,52 +758,7 @@
     7.89,
     9.49
    ],
-   "iso": "2026-12-31",
-   "durum": "degisti",
-   "fark_iso": "2027-01-01",
-   "simdi": [
-    3,
-    4,
-    5,
-    6,
-    7,
-    7.89,
-    8,
-    9,
-    9.49,
-    10,
-    11,
-    20,
-    23,
-    30,
-    37.3,
-    38.5,
-    40
-   ]
-  },
-  "Monokon Elektrik": {
-   "s": [
-    9.5,
-    12.5
-   ],
-   "deger": [
-    9.5,
-    12.5
-   ],
-   "iso": "2027-01-01",
-   "durum": "okunamadi",
-   "neden": "page.goto: Timeout 30000ms exceeded."
-  },
-  "Petrol Ofisi": {
-   "s": [
-    8.99,
-    11.99
-   ],
-   "deger": [
-    8.99,
-    11.99
-   ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
   "Hes Group": {
@@ -799,19 +770,7 @@
     10.49,
     14.49
    ],
-   "iso": "2027-01-01",
-   "durum": "ayni"
-  },
-  "Stl Solar": {
-   "s": [
-    8.99,
-    11.99
-   ],
-   "deger": [
-    8.99,
-    11.99
-   ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
   "Tt Ventures": {
@@ -827,46 +786,48 @@
     10.99,
     15.99
    ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
-  "Enh Şarj": {
+  "Petrol Ofisi": {
    "s": [
-    9.49,
-    12.99
-   ],
-   "deger": [
-    9.49,
-    12.99
-   ],
-   "iso": "2027-01-01",
-   "durum": "ayni"
-  },
-  "Gs Mar": {
-   "s": [
-    9.99,
+    8.99,
     11.99
    ],
    "deger": [
-    9.99,
+    8.99,
     11.99
    ],
-   "iso": "2027-01-01",
-   "durum": "okunamadi",
-   "neden": "page.goto: Timeout 30000ms exceeded."
+   "iso": "2027-01-02",
+   "durum": "ayni"
   },
-  "Klr Enerji": {
+  "Stl Solar": {
    "s": [
-    11,
-    13
+    8.99,
+    11.99
    ],
    "deger": [
-    11.0,
-    13.0
+    8.99,
+    11.99
    ],
-   "iso": "2027-01-01",
-   "durum": "okunamadi",
-   "neden": "fiyat görünmüyor"
+   "iso": "2027-01-02",
+   "durum": "ayni"
+  },
+  "Form Elektrik": {
+   "s": [
+    5,
+    9.9,
+    12.5,
+    17.5,
+    22,
+    30
+   ],
+   "deger": [
+    9.9,
+    12.5
+   ],
+   "iso": "2027-01-02",
+   "durum": "ayni"
   },
   "Maksem Elektro": {
    "s": [
@@ -877,7 +838,7 @@
     9.49,
     13.99
    ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
   "Rds Gayrimenkul": {
@@ -889,22 +850,8 @@
     9.95,
     14.98
    ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
    "durum": "ayni"
-  },
-  "Pirim Gida": {
-   "s": [
-    9.49,
-    12.49,
-    22
-   ],
-   "deger": [
-    9.49,
-    12.49
-   ],
-   "iso": "2027-01-01",
-   "durum": "okunamadi",
-   "neden": "page.goto: Timeout 30000ms exceeded."
   },
   "Özka Enerji": {
    "s": [
@@ -916,24 +863,45 @@
     11.99,
     15.49
    ],
-   "iso": "2027-01-01",
-   "durum": "okunamadi",
-   "neden": "fiyat görünmüyor"
+   "iso": "2027-01-02",
+   "durum": "ayni"
   },
-  "Federal Elektrik": {
+  "Klr Enerji": {
    "s": [
-    9.9,
     11,
-    13.75,
-    22
+    13
    ],
    "deger": [
-    9.9,
-    13.75
+    11.0,
+    13.0
    ],
-   "iso": "2027-01-01",
-   "durum": "okunamadi",
-   "neden": "page.goto: Timeout 30000ms exceeded."
+   "iso": "2027-01-02",
+   "durum": "ayni"
+  },
+  "Enh Şarj": {
+   "s": [
+    9.49,
+    12.99
+   ],
+   "deger": [
+    9.49,
+    12.99
+   ],
+   "iso": "2027-01-02",
+   "durum": "ayni"
+  },
+  "Karakuşlar Hali": {
+   "s": [
+    9.99,
+    12.99,
+    30
+   ],
+   "deger": [
+    9.99,
+    12.99
+   ],
+   "iso": "2027-01-02",
+   "durum": "ayni"
   },
   "Şarjlan Teknoloji": {
    "s": [
@@ -948,7 +916,7 @@
     9.49,
     13.49
    ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
   "Santa Solar": {
@@ -962,21 +930,7 @@
     10.49,
     13.64
    ],
-   "iso": "2027-01-01",
-   "durum": "okunamadi",
-   "neden": "fiyat görünmüyor"
-  },
-  "Karakuşlar Hali": {
-   "s": [
-    9.99,
-    12.99,
-    30
-   ],
-   "deger": [
-    9.99,
-    12.99
-   ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
   "Koçaslanlar Akaryakit": {
@@ -988,7 +942,19 @@
     9.5,
     12.75
    ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
+   "durum": "ayni"
+  },
+  "Enerjiturk Enerji": {
+   "s": [
+    9.4,
+    11.8
+   ],
+   "deger": [
+    9.4,
+    11.8
+   ],
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
   "Tcdd Teknik": {
@@ -1004,7 +970,7 @@
     8.9,
     12.9
    ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
   "Tekno Metal": {
@@ -1016,20 +982,7 @@
     10.49,
     13.99
    ],
-   "iso": "2027-01-01",
-   "durum": "ayni"
-  },
-  "Magicline Enerji": {
-   "s": [
-    9,
-    13.5,
-    22
-   ],
-   "deger": [
-    9.0,
-    13.5
-   ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
   "Artaş Enerji": {
@@ -1044,7 +997,20 @@
     10.99,
     15.99
    ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
+   "durum": "ayni"
+  },
+  "Magicline Enerji": {
+   "s": [
+    9,
+    13.5,
+    22
+   ],
+   "deger": [
+    9.0,
+    13.5
+   ],
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
   "Evcil Yatirim": {
@@ -1057,7 +1023,7 @@
     9.79,
     13.79
    ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
   "Cns Solar": {
@@ -1069,19 +1035,7 @@
     9.15,
     10.0
    ],
-   "iso": "2027-01-01",
-   "durum": "ayni"
-  },
-  "Meta Mobilite": {
-   "s": [
-    9.95,
-    14.98
-   ],
-   "deger": [
-    9.95,
-    14.98
-   ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
   "Çelikler Global": {
@@ -1095,7 +1049,19 @@
     9.99,
     12.99
    ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
+   "durum": "ayni"
+  },
+  "Meta Mobilite": {
+   "s": [
+    9.95,
+    14.98
+   ],
+   "deger": [
+    9.95,
+    14.98
+   ],
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
   "Zey Enerji": {
@@ -1107,7 +1073,7 @@
     8.9,
     11.9
    ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
   "Şarjli Enerji": {
@@ -1121,7 +1087,13 @@
     12.0
    ],
    "iso": "2027-01-01",
-   "durum": "ayni"
+   "durum": "fiyat_yok",
+   "fark_iso": "2027-01-02",
+   "simdi": [
+    10.9,
+    14,
+    22
+   ]
   },
   "Gwesi Elektrikli": {
    "s": [
@@ -1132,7 +1104,19 @@
     8.99,
     10.99
    ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
+   "durum": "ayni"
+  },
+  "Solinved Güneş": {
+   "s": [
+    9.99,
+    13.99
+   ],
+   "deger": [
+    9.99,
+    13.99
+   ],
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
   "Beyttürk Enerji": {
@@ -1145,7 +1129,7 @@
     9.98,
     14.98
    ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
   "Erc Sistem": {
@@ -1157,19 +1141,7 @@
     8.9,
     10.9
    ],
-   "iso": "2027-01-01",
-   "durum": "ayni"
-  },
-  "Solinved Güneş": {
-   "s": [
-    9.99,
-    13.99
-   ],
-   "deger": [
-    9.99,
-    13.99
-   ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
   "Global İnovatif": {
@@ -1182,7 +1154,19 @@
     9.99,
     12.49
    ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
+   "durum": "ayni"
+  },
+  "Arsima Yenilenebilir": {
+   "s": [
+    13.99,
+    14.99
+   ],
+   "deger": [
+    13.99,
+    14.99
+   ],
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
   "Ultrametrik Enerji": {
@@ -1197,33 +1181,7 @@
     11.49,
     16.49
    ],
-   "iso": "2027-01-01",
-   "durum": "okunamadi",
-   "neden": "fiyat görünmüyor"
-  },
-  "Enerjiturk Enerji": {
-   "s": [
-    9.4,
-    11.8
-   ],
-   "deger": [
-    9.4,
-    11.8
-   ],
-   "iso": "2027-01-01",
-   "durum": "okunamadi",
-   "neden": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.turksarj.com.tr/ucretlendirme"
-  },
-  "Arsima Yenilenebilir": {
-   "s": [
-    13.99,
-    14.99
-   ],
-   "deger": [
-    13.99,
-    14.99
-   ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
   "Spur Enerji": {
@@ -1237,7 +1195,7 @@
     10.99,
     15.49
    ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
   "Gezcar Turizm": {
@@ -1250,7 +1208,7 @@
     11.0,
     13.0
    ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
   "Başari Global": {
@@ -1262,7 +1220,7 @@
     9.8,
     12.9
    ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
   "Myz Enerji": {
@@ -1276,7 +1234,7 @@
     9.9,
     13.9
    ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
   "İncharge Elektrikli": {
@@ -1290,7 +1248,20 @@
     10.9,
     14.0
    ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
+   "durum": "ayni"
+  },
+  "Mywest İnşaat": {
+   "s": [
+    11.4,
+    14.88,
+    22
+   ],
+   "deger": [
+    11.4,
+    14.88
+   ],
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
   "Mod Malkarlar": {
@@ -1302,7 +1273,19 @@
     11.11,
     13.61
    ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
+   "durum": "ayni"
+  },
+  "Fzy Enerji": {
+   "s": [
+    9.9,
+    12.3
+   ],
+   "deger": [
+    9.9,
+    12.3
+   ],
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
   "Köfteci Yusuf": {
@@ -1314,19 +1297,20 @@
     9.95,
     14.98
    ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
-  "Yeni Sürdürülebilir": {
+  "Avel Enerji": {
    "s": [
-    9.99,
-    12.99
+    5,
+    8.99,
+    10.99
    ],
    "deger": [
-    9.99,
-    12.99
+    8.99,
+    10.99
    ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
   "Sky World": {
@@ -1338,9 +1322,12 @@
     9.49,
     11.99
    ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
+   "durum": "ayni"
+  },
+  "Migen Enerji": {
    "durum": "okunamadi",
-   "neden": "fiyat görünmüyor"
+   "neden": "HTTP 500"
   },
   "Obişarj Elektrikli": {
    "s": [
@@ -1351,39 +1338,8 @@
     10.99,
     15.95
    ],
-   "iso": "2027-01-01",
-   "durum": "okunamadi",
-   "neden": "fiyat görünmüyor"
-  },
-  "Migen Enerji": {
-   "durum": "okunamadi",
-   "neden": "HTTP 500"
-  },
-  "3 Sm": {
-   "s": [
-    9.99,
-    13.49
-   ],
-   "deger": [
-    9.99,
-    13.49
-   ],
-   "iso": "2027-01-01",
-   "durum": "okunamadi",
-   "neden": "fiyat görünmüyor"
-  },
-  "Proşarj Araç": {
-   "s": [
-    9.9,
-    13.9
-   ],
-   "deger": [
-    9.9,
-    13.9
-   ],
-   "iso": "2027-01-01",
-   "durum": "okunamadi",
-   "neden": "fiyat görünmüyor"
+   "iso": "2027-01-02",
+   "durum": "ayni"
   },
   "Er Elektronik": {
    "s": [
@@ -1395,8 +1351,49 @@
     11.49,
     13.99
    ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
    "durum": "ayni"
+  },
+  "Proşarj Araç": {
+   "s": [
+    9.9,
+    13.9
+   ],
+   "deger": [
+    9.9,
+    13.9
+   ],
+   "iso": "2027-01-02",
+   "durum": "ayni"
+  },
+  "Yeni Sürdürülebilir": {
+   "s": [
+    9.99,
+    12.99
+   ],
+   "deger": [
+    9.99,
+    12.99
+   ],
+   "iso": "2027-01-02",
+   "durum": "ayni"
+  },
+  "Full Elektrikli": {
+   "s": [
+    10.5,
+    13.49,
+    22
+   ],
+   "deger": [
+    10.5,
+    13.49
+   ],
+   "iso": "2027-01-02",
+   "durum": "ayni"
+  },
+  "Tesla": {
+   "durum": "okunamadi",
+   "neden": "HTTP 403"
   },
   "Akden Gemi": {
    "s": [
@@ -1415,30 +1412,20 @@
     11.5,
     13.6
    ],
-   "iso": "2027-01-01",
-   "durum": "okunamadi",
-   "neden": "fiyat görünmüyor"
-  },
-  "Full Elektrikli": {
-   "s": [
-    10.5,
-    13.49,
-    22
-   ],
-   "deger": [
-    10.5,
-    13.49
-   ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
-  "Anttech Bilişim": {
-   "durum": "okunamadi",
-   "neden": "fiyat görünmüyor"
-  },
-  "Tesla": {
-   "durum": "okunamadi",
-   "neden": "HTTP 403"
+  "3 Sm": {
+   "s": [
+    9.99,
+    13.49
+   ],
+   "deger": [
+    9.99,
+    13.49
+   ],
+   "iso": "2027-01-02",
+   "durum": "ayni"
   },
   "Eka Enerji": {
    "s": [
@@ -1452,7 +1439,7 @@
     9.7,
     12.8
    ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
   "Tayran Grup": {
@@ -1466,35 +1453,23 @@
     10.99,
     14.99
    ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
-  "Mywest İnşaat": {
+  "Greenleaf Yenilenebilir": {
    "s": [
-    11.4,
-    14.88,
+    5,
+    11.21,
+    13.88,
+    20,
     22
    ],
    "deger": [
-    11.4,
-    14.88
+    11.21,
+    13.88
    ],
    "iso": "2027-01-01",
-   "durum": "okunamadi",
-   "neden": "page.goto: Timeout 30000ms exceeded."
-  },
-  "Fzy Enerji": {
-   "s": [
-    9.9,
-    12.3
-   ],
-   "deger": [
-    9.9,
-    12.3
-   ],
-   "iso": "2027-01-01",
-   "durum": "okunamadi",
-   "neden": "page.goto: Timeout 30000ms exceeded."
+   "durum": "ayni"
   },
   "Solar Araç": {
    "s": [
@@ -1510,9 +1485,8 @@
     12.99,
     16.49
    ],
-   "iso": "2027-01-01",
-   "durum": "okunamadi",
-   "neden": "fiyat görünmüyor"
+   "iso": "2027-01-02",
+   "durum": "ayni"
   },
   "Hunat": {
    "s": [
@@ -1523,34 +1497,12 @@
     9.15,
     11.65
    ],
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
-  "Avel Enerji": {
-   "s": [
-    5,
-    8.99,
-    10.99
-   ],
-   "deger": [
-    8.99,
-    10.99
-   ],
-   "iso": "2027-01-01",
+  "Anttech Bilişim": {
    "durum": "okunamadi",
-   "neden": "page.goto: Timeout 30000ms exceeded."
-  },
-  "Greenleaf Yenilenebilir": {
-   "durum": "okunamadi",
-   "fark_iso": "2027-01-01",
-   "simdi": [
-    5,
-    11.21,
-    13.88,
-    20,
-    22
-   ],
-   "neden": "page.goto: Timeout 30000ms exceeded."
+   "neden": "fiyat görünmüyor"
   },
   "Tüvturk Kuzey": {
    "durum": "okunamadi",
@@ -1694,7 +1646,7 @@
     ],
     "url": "https://otopriz.com.tr/kampanyalar/otopriz-gunu-kampanyasi/kampanya-detaylari"
    },
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
   "c_wat_ind": {
@@ -1844,7 +1796,7 @@
     "url": "https://www.watmobilite.com/cozumler/kamusal-alanlar#guncel-fiyat-ve-tarifeler",
     "not": "ids: WAT indirimli tarife listesindeki istasyonların EPDK numaraları (yeni sürümler bunu kullanır); pts: eski sürümler için konumları, komşusunda listede olmayan WAT istasyonu bulunan nokta yazılmaz. İkisi birlikte güncellenir (notlar/secili_istasyon.js). Yüzde, 14,49→11,99 farkıdır."
    },
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
   "c_ovolt_yb": {
@@ -1918,7 +1870,7 @@
     ],
     "url": "https://ovolt.com.tr"
    },
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
   "c_otowatt_yy": {
@@ -1951,7 +1903,7 @@
     ],
     "url": "https://www.otowatt.com.tr/haber/yeni-yila-ozel-tum-dcler-tek-fiyat"
    },
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
   "c_oncharge_flor": {
@@ -2061,7 +2013,46 @@
     "url": "https://on.com.tr/on-kredi-karti-elektrikli-arac-sarj-kampanyasi"
    },
    "iso": "2027-01-01",
-   "durum": "ayni"
+   "durum": "degisti",
+   "fark_iso": "2027-01-02",
+   "simdi": [
+    "ON Kredi Kartı Elektrikli Araç Şarj Kampanyası",
+    "KampanyalarON Kredi Kartı Elektrikli Araç Şarj Kampanyası",
+    "Elektrikli araç şarj istasyonlarında 500 TL’ye varan iade fırsatı!",
+    "Kampanya 01.01.2027 00:01 ile 31.01.2027 23:59 tarihleri arasında yapılan harcamalar için geçerli olacaktır.",
+    "Kampanyadan sadece ON Dijital müşterileri faydalanabilir.",
+    "Kampanyadan faydalanmaya başlamak için ilk harcamadan önce ON Dijital'den \"Hemen Katıl\" butonuna tıklayarak kampanyaya kaydolması gerekmektedir.",
+    "Kampanya kapsamında Elektrikli Araç Şarj sektöründe yapacağın harcamaların %20’si, en fazla 500 TL iade verilecektir.",
+    "Harcamanın Fiziki veya Sanal ON Kredi Kartı ile yapılması gerekmektedir.",
+    "Kampanya kapsamında bir müşteri en fazla 500 TL iade kazanabilir.",
+    "Kampanya kapsamında yapılan harcamalarda iade ve iptal işlemleri dikkate alınacaktır, iptal veya iade sonucu harcama tutarında değişiklik olması halinde yapılacak iade tutarı da değişiklik gösterebilir.",
+    "Kampanya kapsamında firmaların kendi cüzdan uygulamalarına para yüklenerek yapılan alışveriş işlemler ve cüzdan ödemeleri veya bakiye yüklemeleri kampanya kapsamı dışındadır.",
+    "Kampanyadan kazanılan nakit iadeler 5 iş gününde kredi kartına yansıtılacaktır.",
+    "Alışverişin gerçekleştirildiği iş yerinin sistemde kayıtlı sektör bilgisinin doğru olmasının sorumluluğu iş yerine aittir.",
+    "İadenin yüklenebilmesi için Kredi Kartının açık statüde olması gerekmektedir.",
+    "ON Dijital Burgan Bank kampanya koşullarında değişiklik yapma ve kampanyayı durdurma hakkını saklı tutar.",
+    "ON’un Kazandıran Dünyasında Sizi Başka Neler Bekliyor?",
+    "Tüm bankacılık işlemlerini ON Dijital rahatlığında dilediğin yerden dilediğin zaman gerçekleştirebilirsin.",
+    "Gündüz para çekip yatırsan da faiz kazanabileceğin, gündüz vadesiz gece vadeli ON Hesap ile birikimlerini “her zaman avantajlı oranlarda” değerlendirebilirsin.",
+    "3 aya kadar erteleme fırsatıyla uygun faiz oranlarıyla ON İhtiyaç Kredisi’nden faydalanabilirsin.",
+    "Hesabında nakit olmasa da Süper Ek Hesap ile acil ihtiyaçlarına anında çözüm bulabilirsin.",
+    "Avantajlı Vadeli Hesap faizi ile birikimlerini düzenli olarak büyütebilir, Hisse Senedi Hesabı açarak yıllık bakım ücreti ödemeden geleceğine yatırım yapabilirsin.",
+    "EFT, Havale ve FAST ile yapacağın 7/24 para transferlerine hiçbir zaman ücret ödemezsin.",
+    "ON Kredi Kartı ve ON Banka Kartı ile harcama yaptıkça iade kazanırsın.",
+    "Döviz ve kıymetli maden alım satım işlemlerini, haftanın her günü, her saati, canlı kurlar ve avantajlı makas aralığıyla ON FX’ten gerçekleştirirsin.",
+    "Sana özel kampanyalar ile ON’lu olmanın keyfini Avantajlar Dünyası’yla çıkarırsın.",
+    "Mi mağazalarında seçili ürünlere özel %0 faizli Alışveriş Kredisi şimdi ON'da!",
+    "MERHABAON davet kodu ile hemen ON’lu olun! Migros Uygulaması ve Migros Websitesinde ON Maximum Kredi Kartı ile yapacağınız harcamaların %50’si iade!",
+    "Ocak ayına özel favori Starbucks® kahveleriniz ON Prestige’den!",
+    "Ocak ayında keyifli molalarınızda favori Starbucks® kahveniz ON Prime’dan!",
+    "Mieko mağazalarından yapacağın alışverişe özel Alışveriş Kredisi ON'da!",
+    "ON Dijital müşterilerine özel dyson.com.tr’de seçili ürünlerde 6.000 TL kupon fırsatı!",
+    "ON Hesap | Gece ve Gündüz Ayrımı Olmadan Avantajlı Faiz",
+    "Güvenli Elektronik Bankacılık Hizmetlerimiz",
+    "Kıymetli Madenler Sorumlu Tedarik Zinciri Politikası",
+    "Kıymetli Madenler Tedarik Zinciri Raporları",
+    "Kişisel Verilerin Korunması Hakkında Aydınlatma Metni"
+   ]
   },
   "c_kuveytturk": {
    "l": [
@@ -2103,71 +2094,7 @@
     ],
     "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/elektrikli-arac-sarjiniza-ozel-1000-tlye-varan-indirim-3130"
    },
-   "iso": "2027-01-01",
-   "durum": "ayni"
-  },
-  "c_garanti_shell": {
-   "l": [
-    "SHELL RECHARGE'DA 600 TL VE ÜZERİ ALIŞVERİŞE %50 BONUS!",
-    "Shell Recharge'da 600 TL ve üzeri alışverişe %50 bonus!",
-    "İlk harcamadan önce, BonusFlaş'tan \"HEMEN KATIL\"ın tıklanması gerekmektedir.",
-    "Shell Recharge mobil uygulamasında tek seferde gerçekleştirilen, 600 TL ve üzeri harcamaya %50 bonus verilecektir.",
-    "Kampanya dahilindeki işlemlerin mutlaka Garanti BBVA POS'u kullanılarak gerçekleştirilmiş olması gerekmektedir.",
-    "Kampanyaya sadece Garanti BBVA Bonus kredi kartları, Bonus Genç, Money Bonus, Bonus Business, sanal ve ek kartlar dahildir.",
-    "Bonus Paracard'lar ve Bonus Flexi dahil değildir.",
-    "Kampanya Shell Recharge mobil uygulaması üzerinden yapılan şarj işlemleri dahildir.",
-    "Kampanya kapsamında bir müşteri, bir takvim gününde yapmış olduğu şarj işlemlerinde sadece 600 TL ve üzerindeki harcamasında %50 bonus, toplam 500 TL bonus kazanabilir.",
-    "Kampanya kapsamında aynı gün yapılan işlemlerden sadece 1 kez bonus kazanabilir.",
-    "Kampanya müşteri bazında olup kampanya süresince bir müşteri en fazla 500 TL bonus kazanabilir.",
-    "Kampanyadan yararlanabilmek için Shell Recharge Türkiye uygulamasına kayıt olunması gerekmektedir.",
-    "Kullanılmayan bonuslar 6 Mart 2027 tarihinde geri alınacaktır.",
-    "BonusFlaş katılımı haricindeki alışverişler kampanyaya dahil değildir.",
-    "Sadece şahıs şirketi sahibi müşteriler ticari kartları ile BonusFlaş'tan kampanyaya katılım sağlayabilmektedir. Tüzel müşteriler kampanyaya dahil değildir.",
-    "Ödül kullanımları kampanyaya dahil değildir.",
-    "Kampanya kapsamındaki ödül kazanımlarınızda iade ve iptal işlemleri dikkate alınacaktır.",
-    "Shell & Turcas A.Ş. ve Garanti BBVA kampanya koşullarında değişiklik yapma hakkını saklı tutar.",
-    "Garanti BBVA POS'u olan okullarda peşin ödemelerinize",
-    "Giyim, ayakkabı ve çanta alışverişlerinize toplam",
-    "Cüzdan | Kampanyalar | Ödemeler | Kartlar",
-    "BonusFlaş'ı indirmek için kodu kameranıza veya QR kod okuyucu uygulamasına taratın",
-    "Kredi kartları ve Kişisel veri Bilgilendirmesi",
-    "Yurtdışı Dijital Platform Üyeliklerinizin Kontrolü Sizde",
-    "KurumsalGizlilik SözleşmesiKontaklarSite Haritası",
-    "Kişisel Verilerin Korunması Kanunu uyarınca gerçekleştirilen ilgili “Bilgilendirme”yi okudum."
-   ],
-   "deger": {
-    "id": "c_garanti_shell",
-    "prov": "Garanti BBVA",
-    "label": "Garanti Bonus × Shell Recharge",
-    "card": "Garanti BBVA Bonus kredi kartları, Bonus Genç, Money Bonus, Bonus Business (sanal ve ek kartlar dahil)",
-    "net": [
-     "Shell Recharge"
-    ],
-    "pct": 50,
-    "min": 600,
-    "cap": 500,
-    "per": "1–31 Ocak 2027",
-    "ch": "BonusFlaş › HEMEN KATIL (ilk harcamadan önce)",
-    "until": "2027-01-31",
-    "terms": [
-     "İlk harcamadan önce, BonusFlaş'tan \"HEMEN KATIL\"ın tıklanması gerekmektedir.",
-     "Shell Recharge mobil uygulamasında tek seferde gerçekleştirilen, 600 TL ve üzeri harcamaya %50 bonus verilecektir.",
-     "Kampanya dahilindeki işlemlerin mutlaka Garanti BBVA POS'u kullanılarak gerçekleştirilmiş olması gerekmektedir.",
-     "Altın Bonus, Bonus Paracard'lar ve Bonus Flexi dahil değildir.",
-     "Kampanya Shell Recharge mobil uygulaması üzerinden yapılan şarj işlemleri dahildir. Shell Recharge Türkiye uygulamasına kayıt olunması gerekmektedir.",
-     "Aynı gün yapılan işlemlerden sadece 1 kez bonus kazanılabilir; kampanya süresince bir müşteri en fazla 500 TL bonus kazanabilir.",
-     "Kullanılmayan bonuslar 6 Mart 2027 tarihinde geri alınacaktır.",
-     "BonusFlaş katılımı haricindeki alışverişler kampanyaya dahil değildir.",
-     "Sadece şahıs şirketi sahibi müşteriler ticari kartları ile BonusFlaş'tan kampanyaya katılım sağlayabilmektedir. Tüzel müşteriler kampanyaya dahil değildir.",
-     "Ödül kullanımları kampanyaya dahil değildir.",
-     "Kampanya kapsamındaki ödül kazanımlarınızda iade ve iptal işlemleri dikkate alınacaktır.",
-     "Yurt içi işlemler dahildir.",
-     "Shell & Turcas A.Ş. ve Garanti BBVA kampanya koşullarında değişiklik yapma hakkını saklı tutar.",
-     "Resmi koşullarda başka kampanyalarla birleşme kısıtı yok."
-    ],
-    "url": "https://www.bonus.com.tr/kampanyalar/shell-recharge-bonus-kampanyalari"
-   },
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
   "c_ziraat": {
@@ -2234,12 +2161,72 @@
     ],
     "url": "https://bankkart.com.tr/kampanyalar/akaryakit/elektrikli-sarj-istasyonlarinda-750-tl-jest-lira"
    },
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
-  "c_paraf": {
-   "durum": "okunamadi",
-   "neden": "page.goto: Timeout 30000ms exceeded."
+  "c_garanti_shell": {
+   "l": [
+    "SHELL RECHARGE'DA 600 TL VE ÜZERİ ALIŞVERİŞE %50 BONUS!",
+    "Shell Recharge'da 600 TL ve üzeri alışverişe %50 bonus!",
+    "İlk harcamadan önce, BonusFlaş'tan \"HEMEN KATIL\"ın tıklanması gerekmektedir.",
+    "Shell Recharge mobil uygulamasında tek seferde gerçekleştirilen, 600 TL ve üzeri harcamaya %50 bonus verilecektir.",
+    "Kampanya dahilindeki işlemlerin mutlaka Garanti BBVA POS'u kullanılarak gerçekleştirilmiş olması gerekmektedir.",
+    "Kampanyaya sadece Garanti BBVA Bonus kredi kartları, Bonus Genç, Money Bonus, Bonus Business, sanal ve ek kartlar dahildir.",
+    "Bonus Paracard'lar ve Bonus Flexi dahil değildir.",
+    "Kampanya Shell Recharge mobil uygulaması üzerinden yapılan şarj işlemleri dahildir.",
+    "Kampanya kapsamında bir müşteri, bir takvim gününde yapmış olduğu şarj işlemlerinde sadece 600 TL ve üzerindeki harcamasında %50 bonus, toplam 500 TL bonus kazanabilir.",
+    "Kampanya kapsamında aynı gün yapılan işlemlerden sadece 1 kez bonus kazanabilir.",
+    "Kampanya müşteri bazında olup kampanya süresince bir müşteri en fazla 500 TL bonus kazanabilir.",
+    "Kampanyadan yararlanabilmek için Shell Recharge Türkiye uygulamasına kayıt olunması gerekmektedir.",
+    "Kullanılmayan bonuslar 6 Mart 2027 tarihinde geri alınacaktır.",
+    "BonusFlaş katılımı haricindeki alışverişler kampanyaya dahil değildir.",
+    "Sadece şahıs şirketi sahibi müşteriler ticari kartları ile BonusFlaş'tan kampanyaya katılım sağlayabilmektedir. Tüzel müşteriler kampanyaya dahil değildir.",
+    "Ödül kullanımları kampanyaya dahil değildir.",
+    "Kampanya kapsamındaki ödül kazanımlarınızda iade ve iptal işlemleri dikkate alınacaktır.",
+    "Shell & Turcas A.Ş. ve Garanti BBVA kampanya koşullarında değişiklik yapma hakkını saklı tutar.",
+    "Garanti BBVA POS'u olan okullarda peşin ödemelerinize",
+    "Giyim, ayakkabı ve çanta alışverişlerinize toplam",
+    "Cüzdan | Kampanyalar | Ödemeler | Kartlar",
+    "BonusFlaş'ı indirmek için kodu kameranıza veya QR kod okuyucu uygulamasına taratın",
+    "Kredi kartları ve Kişisel veri Bilgilendirmesi",
+    "Yurtdışı Dijital Platform Üyeliklerinizin Kontrolü Sizde",
+    "KurumsalGizlilik SözleşmesiKontaklarSite Haritası",
+    "Kişisel Verilerin Korunması Kanunu uyarınca gerçekleştirilen ilgili “Bilgilendirme”yi okudum."
+   ],
+   "deger": {
+    "id": "c_garanti_shell",
+    "prov": "Garanti BBVA",
+    "label": "Garanti Bonus × Shell Recharge",
+    "card": "Garanti BBVA Bonus kredi kartları, Bonus Genç, Money Bonus, Bonus Business (sanal ve ek kartlar dahil)",
+    "net": [
+     "Shell Recharge"
+    ],
+    "pct": 50,
+    "min": 600,
+    "cap": 500,
+    "per": "1–31 Ocak 2027",
+    "ch": "BonusFlaş › HEMEN KATIL (ilk harcamadan önce)",
+    "until": "2027-01-31",
+    "terms": [
+     "İlk harcamadan önce, BonusFlaş'tan \"HEMEN KATIL\"ın tıklanması gerekmektedir.",
+     "Shell Recharge mobil uygulamasında tek seferde gerçekleştirilen, 600 TL ve üzeri harcamaya %50 bonus verilecektir.",
+     "Kampanya dahilindeki işlemlerin mutlaka Garanti BBVA POS'u kullanılarak gerçekleştirilmiş olması gerekmektedir.",
+     "Altın Bonus, Bonus Paracard'lar ve Bonus Flexi dahil değildir.",
+     "Kampanya Shell Recharge mobil uygulaması üzerinden yapılan şarj işlemleri dahildir. Shell Recharge Türkiye uygulamasına kayıt olunması gerekmektedir.",
+     "Aynı gün yapılan işlemlerden sadece 1 kez bonus kazanılabilir; kampanya süresince bir müşteri en fazla 500 TL bonus kazanabilir.",
+     "Kullanılmayan bonuslar 6 Mart 2027 tarihinde geri alınacaktır.",
+     "BonusFlaş katılımı haricindeki alışverişler kampanyaya dahil değildir.",
+     "Sadece şahıs şirketi sahibi müşteriler ticari kartları ile BonusFlaş'tan kampanyaya katılım sağlayabilmektedir. Tüzel müşteriler kampanyaya dahil değildir.",
+     "Ödül kullanımları kampanyaya dahil değildir.",
+     "Kampanya kapsamındaki ödül kazanımlarınızda iade ve iptal işlemleri dikkate alınacaktır.",
+     "Yurt içi işlemler dahildir.",
+     "Shell & Turcas A.Ş. ve Garanti BBVA kampanya koşullarında değişiklik yapma hakkını saklı tutar.",
+     "Resmi koşullarda başka kampanyalarla birleşme kısıtı yok."
+    ],
+    "url": "https://www.bonus.com.tr/kampanyalar/shell-recharge-bonus-kampanyalari"
+   },
+   "iso": "2027-01-02",
+   "durum": "ayni"
   },
   "c_aksa_bicen": {
    "l": [
@@ -2431,7 +2418,7 @@
     ],
     "url": "https://www.aksasarj.com.tr/tr/kampanyalar"
    },
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
    "durum": "ayni"
   },
   "c_garanti_ovolt": {
@@ -2497,8 +2484,548 @@
     ],
     "url": "https://www.bonus.com.tr/kampanyalar/ovolt-akaryakit-bonus-kampanyalari"
    },
-   "iso": "2027-01-01",
+   "iso": "2027-01-02",
    "durum": "ayni"
+  },
+  "c_ziraat_katilim": {
+   "durum": "degisti",
+   "fark_iso": "2027-01-02",
+   "simdi": [
+    "The requested URL was rejected. Please consult with your administrator.",
+    "Your support ID is: <2593439557182297118>"
+   ]
+  },
+  "c_paraf": {
+   "durum": "okunamadi",
+   "neden": "page.goto: Timeout 30000ms exceeded."
+  },
+  "c_paraf450": {
+   "durum": "okunamadi",
+   "neden": "page.goto: Timeout 30000ms exceeded."
+  }
+ },
+ "ek": {
+  "Trugo": {
+   "durum": "okunamadi",
+   "neden": "ek ücret görünmüyor"
+  },
+  "Otopriz": {
+   "durum": "degisti",
+   "fark_iso": "2027-01-02",
+   "simdi": [
+    "Şarj hizmeti tamamlandığı halde istasyondan ayrılmayan kullanıcılara süreye bağlı işgaliye bedeli (5TL/dk) yansıtılabilir. İşgaliye Bedeli, şarj hizmeti tamamlandıktan 15 dakika sonra devreye girmektedir."
+   ]
+  },
+  "D-Charge": {
+   "durum": "degisti",
+   "fark_iso": "2027-01-02",
+   "simdi": [
+    "14,90 TL/KWh ¦ İşgaliye Bilgisi ¦ Şarj işlemi tamamlandıktan sonra aracınızı istasyonda bırakmanız, diğer elektrikli araçların kullanımını kısıtlar.",
+    "Şarjın bitimini takiben ilk 15 dakika ücretsizdir.",
+    "Bu sürenin ardından her 15 dakika için 150 TL işgaliye ücreti uygulanır.",
+    "Ücretlendirme en fazla 60 dakika ile sınırlıdır.",
+    "60 dakikadan sonra ilave ücret alınmaz."
+   ]
+  },
+  "Tunçmatik": {
+   "durum": "degisti",
+   "fark_iso": "2027-01-02",
+   "simdi": [
+    "Aracınızın istasyondan çektiği enerji kWh bazlı ölçülerek ücretlendirme yapılmaktadır.",
+    "Şarj cihazlarının daha efektif kullanılması ve gereksiz olarak işgal edilmemesi amacıyla, şarj yönetmeliğinde belirtilen işgaliye bedelleri 4 Eylül 2025 tarihinden itibaren istasyonlarımızda uygulanmaya başlanacaktır.",
+    "Şarj işlemi bittikten sonra 15 dakika içinde aracınızı çekmeniz beklenmektedir. İlk 15 dakika içinde çekilmediği durumda takip eden dakika başına, DC Cihazlar için 10TL, AC cihazlar için 4TL işgaliye bedeli tahsil edilecektir."
+   ]
+  },
+  "ZES": {
+   "durum": "degisti",
+   "fark_iso": "2027-01-02",
+   "simdi": [
+    "İşleminiz bittiğinde şarj cihazınızı çıkarmanız gerekir. Aksi takdirde şarj istasyonunu kullanmanız engellenecek ve ek ücret uygulanacaktır.",
+    "Enerji iletimi tamamlandıktan sonra aracınızı şarjdan çıkarmazsanız: ¦ 15 dk sonra 150 TL ¦ 30 dk sonra 300 TL",
+    "15 dk sonra 150 TL ¦ 30 dk sonra 300 TL ¦ 45 dk sonra 450 TL",
+    "30 dk sonra 300 TL ¦ 45 dk sonra 450 TL ¦ 60 dk sonra 500 TL",
+    "45 dk sonra 450 TL ¦ 60 dk sonra 500 TL ¦ ilave yansıtılacaktır.",
+    "60 dk sonra 500 TL ¦ ilave yansıtılacaktır. ¦ Mevcut rezervasyonunuzu kullanmaz ve iptal etmezseniz, diğer kullanıcıların mağduriyetini önlemek için ek ücret uygulana",
+    "Mevcut rezervasyonunuzu kullanmaz ve iptal etmezseniz, diğer kullanıcıların mağduriyetini önlemek için ek ücret uygulanacaktır."
+   ]
+  },
+  "Beefull": {
+   "durum": "degisti",
+   "fark_iso": "2027-01-02",
+   "simdi": [
+    "Şarj işleminizin tamamlanmasının veyahut şarj hizmetinin sonlandırılmasının ardından aracınızın istasyondan çıkarılması gerekmektedir. Belirtilen süre sonunda aracın şarj ünitesine bağlı kalmaya devam etmesi durumunda 1 Temmuz 2026 itibariyle aşağıdaki işgaliye ücretleri uygulanacaktır. Belirtilen tutarlar kullanım süresine bağlı olarak şarj hizmet bedeline ilave olarak yansıtılacaktır. Beefull, işgaliye süresi ve ücretlendirme koşullarında değişiklik yapma hakkını saklı tutar.",
+    "AC Tarife ¦ 0 -60 dk ücretsiz ¦ 60 dk sonra 150 TL",
+    "0 -60 dk ücretsiz ¦ 60 dk sonra 150 TL ¦ 120 dk sonra 300 TL",
+    "60 dk sonra 150 TL ¦ 120 dk sonra 300 TL ¦ 180 dk sonra 450 TL",
+    "120 dk sonra 300 TL ¦ 180 dk sonra 450 TL ¦ 240 dk sonra 500 TL",
+    "180 dk sonra 450 TL ¦ 240 dk sonra 500 TL ¦ DC Tarife",
+    "DC Tarife ¦ 0-15 dk ücretsiz ¦ 15 dk sonra 150 TL",
+    "0-15 dk ücretsiz ¦ 15 dk sonra 150 TL ¦ 30 dk sonra 300 TL",
+    "15 dk sonra 150 TL ¦ 30 dk sonra 300 TL ¦ 45 dk sonra 450 TL",
+    "30 dk sonra 300 TL ¦ 45 dk sonra 450 TL ¦ 60 dk sonra 600 TL",
+    "45 dk sonra 450 TL ¦ 60 dk sonra 600 TL ¦ Beefull; hayatımızın her anında yanımızda olan araçlardan telefon, tablet, bilgisayar, kulaklık gibi akıllı cihazlara ve"
+   ]
+  },
+  "Aksa": {
+   "durum": "degisti",
+   "fark_iso": "2027-01-02",
+   "simdi": [
+    "Şarj hizmeti, aracınızın tükettiği enerji miktarı (kWh) üzerinden ücretlendirilir. Ödenecek tutar, tüketilen enerji miktarının, ilgili istasyonda şarj hizmetinin başladığı saat diliminde geçerli olan TL/kWh tarifesi ile çarpılması ile hesaplanır. İşgaliye bedeline ilişkin Aksa Şarj web sitesinde belirtilen hususlar saklı kalmak kaydıyla sunulan şarj hizmeti karşılığında, şarj hizmeti fiyatı esas alınarak hesaplanan bedel dışında sizden ayrı bir bedel talep edilmez.",
+    "İşgal Ücreti ve Uygulama Koşulları",
+    "Şarj işlemi sonlandığında park alanından ayrılmanız gerekmektedir; kullanım yapılmaksızın park alanının işgal edilmesi halinde İşgal Ücreti uygulanabilir.",
+    "DC soketlerde İşgal Ücreti dakika başına 10 TL’dir.",
+    "İşgal Ücreti, şarj işlemi sona erdikten 15 dakika sonra uygulanmaya başlar; bu süre dolmadan park alanından ayrılmanız halinde ücret uygulanmaz.",
+    "Soketin işgal ücreti bilgisi, mobil uygulamada şarj başlatma ekranında Fiyatlandırma başlığı altında yer almaktadır."
+   ]
+  },
+  "Mionti Enerji": {
+   "durum": "degisti",
+   "fark_iso": "2027-01-02",
+   "simdi": [
+    "Şarj hizmeti tamamlandıktan sonra istasyondan ayrılmayan kullanıcılara, süreye bağlı olarak 5 TL/dakika işgaliye bedeli uygulanır. Bu ücret, şarj işlemi bittikten 15 dakika sonra devreye girer ve maksimum 450 TL (90 dakika) ile sınırlıdır."
+   ]
+  },
+  "Cw Enerji": {
+   "durum": "degisti",
+   "fark_iso": "2027-01-02",
+   "simdi": [
+    "Şarj işlemi bitiminde, kullanıcının ‘Elektrikli Şarj İstasyonu’ nu işgal etmesi durumunda istasyonun bulunduğu lokasyona ve geçirilen süreye bağlı olarak tl/dk üzerinden ek İşgaliye Bedeli yansıtılabilir. İstasyonlarımız sekmesinden şarj işlemini gerçekleştireceğiniz istasyonun işgaliye bedeline ulaşabilirsiniz.",
+    "İşgaliye bedeli şarj işleminin bitiminden 5dk sonra, kullanıcıya yapılan SMS bildirimi veya mobil bildirim sonucu yansıtılmaya başlar."
+   ]
+  },
+  "Şarjon Yenilenebilir": {
+   "durum": "degisti",
+   "fark_iso": "2027-01-02",
+   "simdi": [
+    "Şarj işleminiz bittiğinde 15 dakika içerisinde kablonuzu çekiniz ve şarj alanını boşaltınız. Aksi halde, dakika başına ₺2 işgal bedeli uygulanır. AC şarj işlemlerinizde 22.00-08.00 saatleri arasında işgal bedeli uygulanmayacaktır."
+   ]
+  },
+  "Tora Teknik": {
+   "durum": "degisti",
+   "fark_iso": "2027-01-02",
+   "simdi": [
+    "Yukarıdaki tarifeler yalnızca şarj hizmetini kapsar. İstasyonlarımızın bulunduğu AVM, otopark veya iş merkezlerinde uygulanabilecek otopark ücretleri ilgili işletmeci tarafından belirlenir ve tahsil edilir; Tora Şarj taraf değildir, itiraz ve iade talepleri doğrudan işletmeciye iletilmelidir.",
+    "İşgaliye bedeli: Şarj işlemi tamamlandıktan sonra aracın şarj ünitesinde bekletilmeye devam etmesi durumunda işgaliye bedeli uygulanabilir. Bedelin uygulandığı durumlarda tutar ve hesaplama koşulları, şarj işleminin başlangıcında mobil uygulama üzerinden kullanıcıya bildirilir."
+   ]
+  },
+  "Astor": {
+   "durum": "degisti",
+   "fark_iso": "2027-01-02",
+   "simdi": [
+    "DC / kWh ¦ // İŞGALİYE BEDELİ ¦ İŞGALİYE",
+    "// İŞGALİYE BEDELİ ¦ İŞGALİYE ¦ BEDELİ",
+    "Şarj işleminiz tamamlandıktan veya sonlandırıldıktan sonra aracınızı belirlenen süre içerisinde şarj ünitesinden ayırmazsanız, bu süre zarfında dakika başına işgaliye bedeli uygulanır.",
+    "₺0,00 ¦ AC / DAKİKA ¦ ₺0,00",
+    "₺0,00 ¦ DC / DAKİKA ¦ // MOBİL UYGULAMA"
+   ]
+  },
+  "Kalyon": {
+   "durum": "okunamadi",
+   "neden": "ek ücret görünmüyor"
+  },
+  "White Rose": {
+   "durum": "degisti",
+   "fark_iso": "2027-01-02",
+   "simdi": [
+    "İşleminiz tamamlandığında soketinizi çekmeniz gerekir. Aksi halde şarj istasyonunun kullanımını engellemiş olacağınızdan ilave bedel yansıtılacaktır. Powerşarj önceden haber vermeksizin fiyatlarda değişiklik yapma ve kampanyayı durdurma hakkı saklıdır."
+   ]
+  },
+  "Volnet Enerji": {
+   "durum": "degisti",
+   "fark_iso": "2027-01-02",
+   "simdi": [
+    "Şarj istasyonlarımızda işgaliye ücreti uygulanmamaktadır. Ancak diğer kullanıcıları mağdur etmemek adına şarj işlemi bittikten sonra soketinizi çekmeniz ve istasyon alanını terk etmeniz gerekir."
+   ]
+  },
+  "Neva İç": {
+   "durum": "degisti",
+   "fark_iso": "2027-01-02",
+   "simdi": [
+    "-Şarj fiyat tarifleri 17 Şubat 2026 tarihi itibariyle geçerlidir. ¦ İşgal Tarifesi Uygulaması ¦ Değerli Müşterilerimiz,",
+    "Şarj istasyonlarımızın tüm kullanıcılarımız tarafından adil ve verimli şekilde kullanılabilmesi amacıyla, şarj işlemi tamamlandıktan sonra istasyonda beklemeye devam eden araçlar için işgaliye ücreti uygulanacaktır.",
+    "Şarj istasyonlarımızın tüm kullanıcılarımız tarafından adil ve verimli şekilde kullanılabilmesi amacıyla, şarj işlemi ta ¦ İlk 15 dakika: Ücretsiz ¦ 15 dakikadan sonra: Dakika başına 10 TL",
+    "15 dakikadan sonra: Dakika başına 10 TL",
+    "Maksimum işgal ücreti: 1.000 TL"
+   ]
+  },
+  "Ayhan Teknoloji": {
+   "durum": "degisti",
+   "fark_iso": "2027-01-02",
+   "simdi": [
+    "İşleminiz bittiğinde şarj cihazınızı çıkarmanız gerekir. Aksi takdirde ek ücret uygulanabilir.",
+    "Enerji iletimi tamamlandıktan sonra aracınızı şarjdan çıkarmazsanız: ¦ 0 – 15 dakika arası kullanım ¦ Ücretsiz",
+    "15 dakikadan sonra dakika başı",
+    "İlk 15 dakika ücretsizdir. 15 dakikayı aşan kullanımlarda her dakika için 5 TL ek ücret uygulanır.",
+    "Mevcut rezervasyonunuzu kullanmaz ve iptal etmezseniz, diğer kullanıcıların mağduriyetini önlemek için ek ücret uygulanacaktır."
+   ]
+  },
+  "Manas İplik": {
+   "durum": "degisti",
+   "fark_iso": "2027-01-02",
+   "simdi": [
+    "AC ve DC birim fiyatları, işgaliye ve rezervasyon bedelleri. Hepsi tarihiyle birlikte.",
+    "9,81 ₺/kWh ¦ İşgaliye ¦ 1,00 ₺/dk",
+    "İşgaliye ¦ 1,00 ₺/dk ¦ Blokaj (rezervasyon)",
+    "Blokaj (rezervasyon) ¦ 1,00 ₺/dk ¦ DC hızlı şarj",
+    "13,00 ₺/kWh ¦ İşgaliye ¦ 5,00 ₺/dk",
+    "İşgaliye ¦ 5,00 ₺/dk ¦ Blokaj (rezervasyon)",
+    "Blokaj (rezervasyon) ¦ 5,00 ₺/dk ¦ 01.11.2026 tarihinden itibaren geçerli. İşgaliye bedeli, şarj bittikten 5 dakika sonra başlar. İstasyona özel bedelleri ",
+    "01.11.2026 tarihinden itibaren geçerli. İşgaliye bedeli, şarj bittikten 5 dakika sonra başlar. İstasyona özel bedelleri uygulamadaki istasyon haritasında görebilirsiniz.",
+    "İşgaliye ve blokaj bedeli nedir?",
+    "İşgaliye, şarjı biten aracın soketi meşgul etmeye devam etmesi halinde dakika başına alınır. Şarjın bittiği size SMS veya mobil bildirimle haber verilir. İşgaliye bedeli yazımızda örnek hesap var.",
+    "Şarj yarıda kalırsa ne öderim? ¦ İşgaliye hemen başlar mı? ¦ AC mi DC mi daha ucuz?"
+   ]
+  },
+  "Wattarya Enerji": {
+   "durum": "degisti",
+   "fark_iso": "2027-01-02",
+   "simdi": [
+    "Elektrikli araç şarj istasyonunda işlem tamamlandığında, soketinizi çekmeniz gerekmektedir. Aksi takdirde, şarj istasyonunun kullanımını engellemiş olacağınız için ek ücret yansıtılacaktır."
+   ]
+  },
+  "Pgd Enerji": {
+   "durum": "degisti",
+   "fark_iso": "2027-01-02",
+   "simdi": [
+    "İşleminiz bittiğinde şarj cihazını çıkarmanız gerekmektedir. Aksi takdirde şarj istasyonunu kullanmanız engellenecek ve ek ücret uygulanacaktır.",
+    "Enerji iletimi tamamlandıktan sonra aracınız şarjları çıkartmazsanız: ¦ 15 dk sonra 150 TL ¦ 30 dk sonra 300 TL",
+    "15 dk sonra 150 TL ¦ 30 dk sonra 300 TL ¦ 45 dk sonra 450 TL",
+    "30 dk sonra 300 TL ¦ 45 dk sonra 450 TL ¦ 60 dk sonra 600 TL",
+    "45 dk sonra 450 TL ¦ 60 dk sonra 600 TL ¦ ceza yansıtılacaktır.",
+    "Mevcut rezervasyonunuzu kullanmaz ve iptal etmezseniz, diğer kullanıcıların mağduriyetini önlemek için ek ücret uygulanacaktır."
+   ]
+  },
+  "360 Enerji": {
+   "durum": "degisti",
+   "fark_iso": "2027-01-02",
+   "simdi": [
+    "/kWh ¦ İŞGALİYE BEDELİ ¦ Şarj işlemi sonrası soket çıkarılmadığı takdirde 30 dakika sonrası için uygulanır.",
+    "Şarj işlemi sonrası soket çıkarılmadığı takdirde 30 dakika sonrası için uygulanır.",
+    "3 ¦ /dk ¦ Güncellenme Tarihi : 17.12.2026 günü saat 00:00’dan itibaren geçerlidir."
+   ]
+  },
+  "Tedy Enerji": {
+   "durum": "okunamadi",
+   "neden": "ek ücret görünmüyor"
+  },
+  "Dicle Kök": {
+   "durum": "degisti",
+   "fark_iso": "2027-01-02",
+   "simdi": [
+    "Şarj hizmeti tamamlandığı halde istasyondan ayrılmayan kullanıcılara süreye bağlı işgaliye bedeli (5TL/dk) yansıtılabilir. İşgaliye Bedeli, şarj hizmeti tamamlandıktan 15 dakika sonra devreye girmektedir."
+   ]
+  },
+  "Bladeco Alüminyum": {
+   "durum": "degisti",
+   "fark_iso": "2027-01-02",
+   "simdi": [
+    "1 Ocak 2027 tarihinden itibaren AC istasyonlarda da şarjı biten araçlar için park ücreti uygulanır. İlk 15 dakika ücretsiz; sonrası dakikası 6 ₺ (KDV dahil, en fazla 600 ₺). 00:00–06:00 arası ücretsizdir.",
+    "DC Şarj İstasyonları Park Ücreti Bilgilendirmesi: DC şarj işleminin tamamlanmasının ardından ilk 15 dakika ücretsizdir. Bu sürenin aşılması durumunda, sonraki her dakika için KDV dâhil 12 TL (en fazla 1.200 TL) park ücreti uygulanır; 00:00–06:00 saatleri arasında ücretsizdir.",
+    "AC Şarj İstasyonları Park Ücreti Bilgilendirmesi: AC şarj işleminin tamamlanmasının ardından ilk 15 dakika ücretsizdir. Bu sürenin aşılması durumunda, sonraki her dakika için KDV dâhil 6 TL (en fazla 600 TL) park ücreti uygulanır; 00:00–06:00 saatleri arasında ücretsizdir."
+   ]
+  },
+  "Gioev Şarj": {
+   "durum": "degisti",
+   "fark_iso": "2027-01-02",
+   "simdi": [
+    "Concord B ¦ İŞGALİYE ÜCRETİ ¦ Şarj bitti mi? Yeri sıradakine bırakın.",
+    "Şarj tamamlandıktan sonra aracınızı 10 dakika içinde istasyondan çekmezseniz, beklediğiniz süre ve devamı için dakika başına işgaliye ücreti uygulanır.",
+    "10 dakika içinde aracınızı çekin",
+    "10 dakika içinde aracınızı çekin ¦ Aksi hâlde dakika başı ücret ¦ DC",
+    "5,00 ¦ TL/dk ¦ AC",
+    "5,00 ¦ TL/dk ¦ TARİFE BİLGİLENDİRMESİ"
+   ]
+  },
+  "Gs Mar": {
+   "durum": "degisti",
+   "fark_iso": "2027-01-02",
+   "simdi": [
+    "Şarj işleminiz tamamlandığında cihaz kullanımını sonlandırınız. Aksi durumda dakika başına 2 TL ücret tahsil edilir."
+   ]
+  },
+  "Ekos Mobilite": {
+   "durum": "degisti",
+   "fark_iso": "2027-01-02",
+   "simdi": [
+    "Şarj işlemini tamamladığınızda soketinizi çıkartmanız ve aracınızı şarj peronundan çekmeniz gerekir. Aksi halde şarj istasyonu işgaliye bedeli tarafınıza yansıtılabilir."
+   ]
+  },
+  "Hes Group": {
+   "durum": "degisti",
+   "fark_iso": "2027-01-02",
+   "simdi": [
+    "ŞARJ İŞLEMİ TAMAMLANDIĞINDA 15 DAKİKA İÇERİSİNDE ŞARJ KABLONUZU ÇEKİP ARACINIZI ŞARJ ALANINDAN ÇIKARMANIZ GEREKMEKTEDİR.",
+    "AKSİ HALDE DAKİKA BAŞINA 2,50 TRY İŞGALİYE BEDELİ YANSITILIR."
+   ]
+  },
+  "Stl Solar": {
+   "durum": "degisti",
+   "fark_iso": "2027-01-02",
+   "simdi": [
+    "İşleminiz tamamlandığında soketinizi çekmeniz gerekir. Aksi halde şarj istasyonunun kullanımını engellemiş olacağınızdan ilave bedel yansıtılacaktır. Evsolt'un önceden haber vermeksizin fiyatlarda değişiklik yapma ve kampanyayı durdurma hakkı saklıdır."
+   ]
+  },
+  "Form Elektrik": {
+   "durum": "degisti",
+   "fark_iso": "2027-01-02",
+   "simdi": [
+    "Üyelik ücretsiz ¦ Aracım Kaç Dakikada Dolar? ¦ Tasarrufunuzu Hesaplayın",
+    "Tasarrufunuzu Hesaplayın ¦ İşgaliye Ücreti ¦ 15",
+    "15 ¦ dk ¦ İlk 15 Dakika Ücretsiz",
+    "dk ¦ İlk 15 Dakika Ücretsiz ¦ Süre şarj bittikten hemen sonra başlar. Bu sürede aracınızı istasyondan çekin; 15. dakikadan sonra işgaliye ücreti başla",
+    "Süre şarj bittikten hemen sonra başlar. Bu sürede aracınızı istasyondan çekin; 15. dakikadan sonra işgaliye ücreti başlar.",
+    "Ücretsiz ¦ İşgaliye ücreti ¦ 15. dakika",
+    "İşgaliye ücreti ¦ 15. dakika ¦ 0-15. dakika",
+    "15. dakika ¦ 0-15. dakika ¦ Ücretsiz bekleme",
+    "Şarj bittikten hemen sonra başlar. Bu sürede aracınızı istasyondan çekin. ¦ 15. dakikadan sonra ¦ İşgaliye ücreti başlar",
+    "15. dakikadan sonra ¦ İşgaliye ücreti başlar ¦ AC",
+    "AC ¦ 2 ₺/dk ¦ DC",
+    "DC ¦ 5 ₺/dk ¦ Üst limit",
+    "Bir şarj işlemi için işgaliye üst limiti.",
+    "İşgaliye süresi şarjın bittiği anda başlar: şarj tamamlandığında ya da uygulamadan siz bitirdiğinizde. Ücretsiz 15 dakika da ücretli dakikalar da bu andan itibaren sayılır.",
+    "Şarj bittikten sonra saati 01:00-09:00 arasına denk gelen dakikalar için işgaliye ücreti alınmaz."
+   ]
+  },
+  "Maksem Elektro": {
+   "durum": "degisti",
+   "fark_iso": "2027-01-02",
+   "simdi": [
+    "İşleminiz tamamlandığında soketinizi çekmeniz gerekir. Aksi halde şarj istasyonunun kullanımını engellemiş olacağınızdan ilave bedel yansıtılacaktır. Maksem Elektro Şarj'ın önceden haber vermeksizin fiyatlarda değişiklik yapma ve kampanyayı durdurma hakkı saklıdır."
+   ]
+  },
+  "Özka Enerji": {
+   "durum": "degisti",
+   "fark_iso": "2027-01-02",
+   "simdi": [
+    "DC 15.49 TL ¦ İşgaliye Bedeli Bildirimi ¦ Şarj istasyonlarımızın daha verimli kullanılmasını sağlamak ve tüm kullanıcılarımıza kesintisiz hizmet verebilmek amacıy",
+    "Şarj istasyonlarımızın daha verimli kullanılmasını sağlamak ve tüm kullanıcılarımıza kesintisiz hizmet verebilmek amacıyla, site içerisindeki istasyonlarımız hariç olmak üzere tüm Pleco şarj istasyonlarında işgaliye ücreti uygulanmaktadır.",
+    "•⁠ ⁠Şarj işleminizin tamamlanmasının ardından 30 dakika ücretsiz bekleme süresi tanınacaktır.",
+    "⁠•⁠ ⁠Bu sürenin sonunda aracın istasyondan ayrılmaması durumunda dakika başına 2₺ işgaliye ücreti uygulanacaktır.",
+    "•⁠ ⁠⁠İşgaliye ücreti en fazla 500₺ ile sınırlandırılmıştır."
+   ]
+  },
+  "Karakuşlar Hali": {
+   "durum": "degisti",
+   "fark_iso": "2027-01-02",
+   "simdi": [
+    "Enerji iletimi tamamlandıktan sonra aracınızı şarjdan çıkarmadığın durumda diğer elektrikli araçların kullanımını engell ¦ 15 dk sonra 100 TL, ¦ 30 dk sonra 150 TL,",
+    "15 dk sonra 100 TL, ¦ 30 dk sonra 150 TL, ¦ 45 dk sonra 200 TL,",
+    "30 dk sonra 150 TL, ¦ 45 dk sonra 200 TL, ¦ 60 dk sonra 250 TL ilave park ücreti yansıtılacaktır.",
+    "60 dk sonra 250 TL ilave park ücreti yansıtılacaktır."
+   ]
+  },
+  "Şarjlan Teknoloji": {
+   "durum": "degisti",
+   "fark_iso": "2027-01-02",
+   "simdi": [
+    "10.99 - 13.49₺/kWh ¦ Park ücreti ¦ Şarj tamamlandıktan sonra aracın istasyonda bırakılması durumunda ilave ücretler uygulanır",
+    "Şarj tamamlandıktan sonra aracın istasyonda bırakılması durumunda ilave ücretler uygulanır",
+    "Şarj tamamlandıktan sonra aracın istasyonda bırakılması durumunda ilave ücretler uygulanır ¦ 15 dk ¦ 15.00 ₺",
+    "15.00 ₺ ¦ 30 dk ¦ 30.00 ₺",
+    "30.00 ₺ ¦ 45 dk ¦ 45.00 ₺",
+    "45.00 ₺ ¦ 60 dk ¦ 50.00 ₺"
+   ]
+  },
+  "Santa Solar": {
+   "durum": "degisti",
+   "fark_iso": "2027-01-02",
+   "simdi": [
+    "BEKLEME ÜCRETİ POLİTİKASI ¦ 0-30 Dakika ¦ Bekleme Süresi",
+    "Ücretsiz ¦ 31-60 Dakika ¦ Bekleme Süresi",
+    "100.00 ₺ ¦ 61-120 Dakika ¦ Bekleme Süresi",
+    "200.00 ₺ ¦ 121+ Dakika ¦ Bekleme Süresi",
+    "Şarj işleminiz tamamlandığında konektörü çıkararak alanı boşaltınız. Aksi durumda ilgili tarifeye göre bekleme ücreti yansıtılır."
+   ]
+  },
+  "Artaş Enerji": {
+   "durum": "degisti",
+   "fark_iso": "2027-01-02",
+   "simdi": [
+    "İşgaliye Ücretleri (Dakika Bazlı)",
+    "AC Ünite ¦ 5,00 TL/dk ¦ DC Ünite",
+    "DC Ünite ¦ 10,00 TL/dk ¦ 21 Ekim 2026 tarihli güncel fiyatlamadır.",
+    "DC ¦ 21 dk ¦ 300kW",
+    "300kW ¦ 47 dk ¦ 120kW",
+    "120kW ¦ 1 sa 52 dk ¦ 50kW",
+    "AC ¦ 8 sa 30 dk ¦ 22kW",
+    "22kW ¦ 8 sa 30 dk ¦ 11kW",
+    "11kW ¦ 12 sa 59 dk ¦ 7.20kW"
+   ]
+  },
+  "Evcil Yatirim": {
+   "durum": "degisti",
+   "fark_iso": "2027-01-02",
+   "simdi": [
+    "13,79 ₺ ¦ İŞGALİYE BEDELİ ¦ 27.07.2026 tarihinden itibaren geçerlidir.",
+    "27.07.2026 tarihinden itibaren geçerlidir. ¦ İstasyon Türü İşgaliye Bedeli ¦ AC İstasyonlar 2 TL/dakika",
+    "İstasyon Türü İşgaliye Bedeli ¦ AC İstasyonlar 2 TL/dakika ¦ DC İstasyonlar 5 TL/dakika",
+    "AC İstasyonlar 2 TL/dakika ¦ DC İstasyonlar 5 TL/dakika ¦ Şarj işlemi tamamlandıktan sonra 15 dakikalık ücretsiz tolerans süresi tanınır.",
+    "Şarj işlemi tamamlandıktan sonra 15 dakikalık ücretsiz tolerans süresi tanınır.",
+    "Bu süre aşılırsa işgaliye bedeli, şarj işleminin tamamlandığı andan itibaren geçen toplam süre üzerinden hesaplanır.",
+    "Bir şarj işlemi için işgaliye bedeli en fazla 600 TL olarak uygulanır.",
+    "İşgaliye süresi ve bedeli sistem tarafından otomatik olarak hesaplanır.",
+    "Enerji ve işgaliye ücretlerini mobil uygulamamız üzerinden görüntüleyebilirsiniz.",
+    "Şarj işleminiz tamamlandığında aracınızı 15 dakika içinde istasyondan ayırmanızı rica ederiz."
+   ]
+  },
+  "Cns Solar": {
+   "durum": "degisti",
+   "fark_iso": "2027-01-02",
+   "simdi": [
+    "TL / kWh ¦ İşgaliye bedeli hakkında ¦ Şarj işlemi tamamlandıktan sonra aracın istasyon alanını işgal etmeye devam etmesi durumunda, belirli bir sürenin ardınd",
+    "Şarj işlemi tamamlandıktan sonra aracın istasyon alanını işgal etmeye devam etmesi durumunda, belirli bir sürenin ardından ek işgaliye bedeli yansıtılabilir. Lütfen şarj işlemi biten aracınızı istasyon alanından çekiniz."
+   ]
+  },
+  "Çelikler Global": {
+   "durum": "degisti",
+   "fark_iso": "2027-01-02",
+   "simdi": [
+    "Şarj işlemi sonrası aracınızı 15 dakika içinde almanızı rica ederiz. Sürenin aşılması halinde dakika başına 2 TL işgaliye bedeli uygulanacaktır."
+   ]
+  },
+  "Beyttürk Enerji": {
+   "durum": "degisti",
+   "fark_iso": "2027-01-02",
+   "simdi": [
+    "⚠️ Uyarı: Şarj sonrası tolerans süre 20 DK'dır, sonrasında işgaliye bedeli yansıtılır.",
+    "Bu sürenin aşılması halinde 100 TL sabit ücret + her dakika için 5 TL işgaliye ücreti yansıtılır."
+   ]
+  },
+  "Global İnovatif": {
+   "durum": "degisti",
+   "fark_iso": "2027-01-02",
+   "simdi": [
+    "#Şarj tamamlandıktan sonra alanın işgal edilmeye devam etmesi durumunda. 5.00 ₺/dk."
+   ]
+  },
+  "Spur Enerji": {
+   "durum": "degisti",
+   "fark_iso": "2027-01-02",
+   "simdi": [
+    "20-60 dakika ortalama %100 şarj süresi",
+    "Tercih edilen lokasyonlar: Otoyol-Akaryakıt istasyonları-Restoran-Hareketli şehir içi otoparklar ¦ İşgaliye Bedeli Bildirimi ¦ Uygulama detayları:",
+    "•⁠ ⁠Şarj işleminizin tamamlanmasının ardından 30 dakika ücretsiz bekleme süresi tanınacaktır.",
+    "⁠•⁠ ⁠Bu sürenin sonunda aracın istasyondan ayrılmaması durumunda dakika başına 1.5₺ işgaliye ücreti uygulanacaktır.",
+    "•⁠ ⁠⁠İşgaliye ücreti en fazla 500₺ ile sınırlandırılmıştır."
+   ]
+  },
+  "Gezcar Turizm": {
+   "durum": "degisti",
+   "fark_iso": "2027-01-02",
+   "simdi": [
+    "AC/DC Soketler işgaliye bedeli 3 TL/Dk dır"
+   ]
+  },
+  "Köfteci Yusuf": {
+   "durum": "degisti",
+   "fark_iso": "2027-01-02",
+   "simdi": [
+    "İşleminiz tamamlandığında soketinizi çekmeniz gerekir. Aksi halde şarj istasyonunun kullanımını engellemiş olacağınızdan ilave işgal bedeli yansıtılacaktır."
+   ]
+  },
+  "Avel Enerji": {
+   "durum": "degisti",
+   "fark_iso": "2027-01-02",
+   "simdi": [
+    "EPDK mevzuatı gereği, şarj işlemleri tüketilen kWh üzerinden ücretlendirilmektedir. Fiyatlar istasyon soketine göre farklılık gösterebilmektedir. Mevcut batarya teknolojilerinden kaynaklanan nedenlerle, araç bataryası doldukça aracın enerji çekiş gücü düşebilir. Tüm fiyatlarımıza KDV dahildir. Şarj işleminin tamamlanmasının ardından ilk 15 dakika park süresi ücretsizdir. Bu sürenin aşılması halinde, devam eden park süresi dakika başına 5 TL ve maksimum 4 saat olarak ücretlendirilecektir. Üye olmayan sürücüler, yukarıda belirtilen fiyatlar üzerinden ön-ödemeli şarj hizmeti alabilirler.",
+    "Çinli elektrikli otomobil üreticisi XPeng, 5 dakikalık şarj ile 300 kilometreden fazla menzil sunacak olan ultra hızlı şarj istasyonu geliştirdi. Kaynak: Elektrikli araçlar 5 dakika şarjla 300 km gidebilecek",
+    "İngiltere'de her 25 dakikada yeni bir elektrikli araç şarj istasyonu kuruluyor.Verilere göre İngiltere'de şu anda yaklaşık 1 milyon elektrikli araç şarj cihazı bulunuyor. Kaynak: İngiltere’de 25 dakikada bir EV şarj istasyonu kuruluyor"
+   ]
+  },
+  "Obişarj Elektrikli": {
+   "durum": "degisti",
+   "fark_iso": "2027-01-02",
+   "simdi": [
+    "İşgaliye bedeli, şarj hizmeti tamamlandıktan veya sonlandırıldıktan 15 dakika sonra devreye girmektedir."
+   ]
+  },
+  "Er Elektronik": {
+   "durum": "degisti",
+   "fark_iso": "2027-01-02",
+   "simdi": [
+    "İşgaliye Tarifesi Hakkında Not:Şarj işlemi tamamlandıktan veya sonlandırıldıktan 45 dakika sonra, araç istasyondan ayrılmadığı takdirde süreye veya lokasyona bağlı İşgaliye Bedeli (TL/dk) uygulanır. Kullanıcılar Mobil Bildirim ile bilgilendirilmektedir."
+   ]
+  },
+  "Tayran Grup": {
+   "durum": "degisti",
+   "fark_iso": "2027-01-02",
+   "simdi": [
+    "5. Bekleme Ücreti (İşgal Ücreti) Uygulaması",
+    "Bu nedenle, ilgili istasyonlarda ve uygulamada önceden belirtilmesi koşuluyla aşağıdaki bekleme ücreti uygulanabilir:",
+    "Bekleme Ücreti: 3,00 TL / dakika",
+    "Hesaplama: Bekleme süresi dakika bazında hesaplanır.",
+    "Bekleme ücreti uygulamasının amacı, şarj noktalarının gereksiz yere işgal edilmesini önlemek ve tüm elektrikli araç kullanıcılarının istasyonlara erişimini kolaylaştırmaktır.",
+    "KULLANIM VE İŞGALİYE BEDELİ SÖZLEŞMESİ"
+   ]
+  },
+  "Greenleaf Yenilenebilir": {
+   "durum": "degisti",
+   "fark_iso": "2027-01-02",
+   "simdi": [
+    "DC ENERJİ FİYATLAMA 100 KW ALTI 11,568 ₺ %20 13,88 ₺ ¦ İŞGALİYE ÜCRETLENDİRMESİ ¦ Şarj noktalarımızın tüm kullanıcılarımız tarafından adil ve verimli şekilde kullanılabilmesi amacıyla, şarj işlemi tamam",
+    "Şarj noktalarımızın tüm kullanıcılarımız tarafından adil ve verimli şekilde kullanılabilmesi amacıyla, şarj işlemi tamamlandıktan sonra araçların istasyonda uzun süre bekletilmesi durumunda işgaliye ücreti uygulanmaktadır.",
+    "AC ŞARJ İSTASYONLARI ¦ İlk 45 dakika ücretsiz ¦ Sonrasında: 2 TL/dakika",
+    "İlk 45 dakika ücretsiz ¦ Sonrasında: 2 TL/dakika ¦ DC ŞARJ İSTASYONLARI",
+    "DC ŞARJ İSTASYONLARI ¦ İlk 30 dakika ücretsiz ¦ Sonrasında: 5 TL/dakika",
+    "İlk 30 dakika ücretsiz ¦ Sonrasında: 5 TL/dakika ¦ EPDK BİLGİLENDİRMESİ",
+    "EPDK mevzuatı gereği, şarj işlemleri tüketilen kWh üzerinden ücretlendirilmektedir. Tarife ve işgaliye ücretleri; istasyon lokasyonu ve soket tipine bagli olarak bağlı olarak farklılık gösterebilmektedir. Mevcut batarya teknolojilerinden kaynaklanan nedenlerle, araç bataryası doldukça aracın enerji çekiş gücü düşebilir. Tüm fiyatlarımız KDV dahildir.",
+    "İşgaliye Ücreti Uygulaması Duyurusu",
+    "Şarj istasyonlarımızın verimli kullanımı amacıyla, şarj işlemi tamamlandıktan sonra belirlenen ücretsiz sürenin aşılması durumunda işgaliye ücreti uygulanacaktır. 🔹 AC: İlk 45 dakika ücretsiz, ardından 2 TL/dakika 🔹 DC: İlk 30 dakika ücretsiz, ardından 5 TL/dakika İşgaliye ücretleri, istasyon lokasyonu ve şarj noktası özelliklerine göre farklılık gösterebilmektedir. Detaylı bilgi için Tarifeler sayfamızı ziyaret edebilirsiniz. Anlayışınız için teşekkür ederiz."
+   ]
+  },
+  "Solar Araç": {
+   "durum": "degisti",
+   "fark_iso": "2027-01-02",
+   "simdi": [
+    "İşleminiz tamamlandığında soketinizi çekmeniz gerekir. 15 dakika sonrası halen aracınızın çekilmemesi durumunda şarj istasyonunun kullanımını engellemiş olacağınızdan ilave her dakika başına 10 TL bedel yansıtılacaktır."
+   ]
+  },
+  "Yeni Sürdürülebilir": {
+   "durum": "degisti",
+   "fark_iso": "2027-01-02",
+   "simdi": [
+    "5.5. Hizmet alınan istasyon veya cihazlarda Ecojet tarafından şarj hizmetinin tamamlandığına ilişkin Üye’ye bilgi verildiği halde şarj istasyonundan ayrılmayan Üye’den şarj işleminin bitiminden yirmi (20) dakika sonra, her bir dakika başına Uygulama’da listelenen işgaliyet cezası alınacaktır.",
+    "5.7. Üye tarafından şarj hizmetinin mevzuat, Sözleşme, Uygulama ve Web Sitesi’nde belirtilen düzenlemelere uygun alınmaması halinde ise, Ecojet tarafından Sözleşme’nin 5.4. maddesi uyarınca Üye’nin kredi kartından bloke edilen blokaj bedelinden hizmet bedeli, işgaliyet cezası, ceza koşulu, faiz ve diğer bedelleri tahsil edilecek, bakiye tutar kalması halinde bu bakiye tutar üzerindeki bloke gecikmeksizin kaldırılacaktır. Blokaj bedelinin, Ecojet tarafından tahsil edilmesi gereken hizmet bedeli, işgaliyet cezası, ceza koşulu, faiz ve diğer bedelleri karşılamaması halinde Ecojet’in tahsil edilem",
+    "6.2. Üye, Uygulama’nın soket ve istasyonların bulunduğu bölümde listelenen şarj hizmeti ücreti, masraf ve diğer tüm ücretleri ödeyeceğini, süreli olarak ilan edilen tüm ücret ve masrafların belirtilen süre sonuna kadar geçerli olduğunu, Uygulama’da listelenen ve ilan edilen şarj hizmeti fiyatları, blokaj ücreti, işgaliyet cezası, masraflar ve yaptırımların güncelleme yapılana ve değiştirilene kadar geçerli olduğunu bildiğini kabul, beyan ve taahhüt eder.",
+    "6.4. Uygulama ve Web Sitesi, işbu Sözleşme’nin ayrılmaz bir parçasını oluşturur. Uygulama’da yer alan şarj hizmeti ücretleri, ilave ücretler, masraflar ve yaptırımlar istasyon lokasyonu veya soket bazlı değişiklik gösterebilir. Bu durumlarda istasyon sayfasındaki ücret, ilave ücret, masraf ve yaptırımlar geçerlidir."
+   ]
+  },
+  "Otojet": {
+   "durum": "degisti",
+   "fark_iso": "2027-01-02",
+   "simdi": [
+    "İşgaliye Bedeli Hakkında Bilgilendirme",
+    "Seçili istasyonlarımızda, şarj hizmeti tamamlandığı veya sonlandırıldığı halde aracın istasyondan ayrılmaması durumunda İşgaliye Bedeli uygulanabilir.",
+    "İşgaliye Bedeli; şarj hizmetinin tamamlanması veya sonlandırılmasının ardından AC cihazlarda 30. dakikadan sonra dakika başına 3 TL/dk , DC cihazlarda ise 15. dakikadan sonra dakika başına 5 TL/dk olarak yansıtılmaktadır."
+   ]
+  },
+  "Eka Enerji": {
+   "durum": "degisti",
+   "fark_iso": "2027-01-02",
+   "simdi": [
+    "5.5. Üye, aracını şarj süresi bitiminde derhal çekmekle yükümlüdür. Gecikme durumunda EKA Enerji, ilave kullanım bedeli veya park ücreti uygulayabilir."
+   ]
+  },
+  "Solargize": {
+   "durum": "degisti",
+   "fark_iso": "2027-01-02",
+   "simdi": [
+    "Yeniden açılan hesaplardan kart aktivasyon ücretleri tekrar alınır. Yukarıda belirtilen üyelik ücretlerine ilaveten her istasyonda değişken oranlarda ‘Hizmet Bedeli’ ve ‘Elektrik Bedeli’ alınabilir. Hizmet bedeli istasyon sahibi (ŞİRKET) tarafından serbestçe belirlenmekte olup bu çerçevede, her bir Üye, Hizmetler’i kullanırken, her bir Hizmet alımı öncesinde, uygulanacak hizmet bedellerini Şirket’in sunduğu imkanlarla öğrenme şansına sahip olup, bu şansı kullansa da kullanmasa da alacağı her bir Hizmet ile ilgili hizmet bedellerini biliyor addedilecektir.",
+    "Roaming Aboneliği: Abone üyeler, seçtikleri takdirde ek ücret karşılığı ŞİRKET RFID kartlarını, ŞİRKET’in anlaşmalı olduğu başka istasyon ağlarında kullanabilirler. Roaming abonelik bedeli ŞİRKET abone üyesinin faturasına yansıtılır.",
+    "Üye, yapmış olduğu ileri tarihli rezervasyona rağmen Şarj İstasyonunu kullanmadığı ve/veya şarj işlemi sonrasında park yerini fuzuli olarak işgal etmesi durumlarında ŞİRKET her 5 dakika için 1 kW kullanım bedelini Üye’ye yansıtma hakkı saklıdır."
+   ]
+  },
+  "Eşarj": {
+   "durum": "okunamadi",
+   "neden": "HTTP 403"
+  },
+  "Tcdd Teknik": {
+   "durum": "okunamadi",
+   "neden": "HTTP 500"
+  },
+  "Tesla": {
+   "durum": "okunamadi",
+   "neden": "HTTP 403"
   }
  }
 }

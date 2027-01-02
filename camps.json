@@ -54,7 +54,7 @@
   "per": "1–31 Ocak 2027",
   "ch": "Bankkart Mobil veya bankkart.com.tr (ödemeden önce katıl)",
   "until": "2027-01-31",
-  "checked": "1 Oca 2027",
+  "checked": "2 Oca 2027",
   "terms": [
    "Bireysel Bankkart kredi kartıyla, Bankkart anlaşmalı şarj istasyonlarında Bankkart POS'undan 1–31 Ocak 2027'de tek seferde yapılan her ödemeye %20 Jest Lira, toplam en fazla 750 TL.",
    "Anlaşmalı ağlar (Bankkart resmi listesi): Trugo, Eşarj, WAT Mobilite, Astor, Petrol Ofisi, Voltrun, Otopriz, Otojet, EPSIS, efish, Porty, Zeplin, Tunçmatik, Miggo, Wattarya, Mercury Şarj, K-Şarj, RHG Enertürk, Konya Elektrikli Araçlar.",
@@ -134,7 +134,7 @@
   "per": "Her ayın son günü (31 Aralık)",
   "ch": "Otomatik · kayıt veya kod gerekmez",
   "until": "",
-  "checked": "1 Oca 2027",
+  "checked": "2 Oca 2027",
   "terms": [
    "Kampanya yalnızca DC (hızlı şarj) cihazlarında gerçekleştirilen şarj işlemlerinde geçerlidir; AC kapsam dışıdır. İndirim oranı %30.",
    "Her ayın son günü 00:00–23:59 arasında geçerlidir.",
@@ -706,7 +706,7 @@
   "per": "WAT tarife sayfasında listelendiği sürece",
   "ch": "Otomatik · WAT uygulamasıyla başlatılan DC şarjda indirimli tarife uygulanır",
   "until": "2027-01-31",
-  "checked": "1 Oca 2027",
+  "checked": "2 Oca 2027",
   "terms": [
    "WAT Mobilite'nin resmi tarife sayfasındaki 'İndirimli Tarifeler' listesinde yer alan 144 lokasyonda DC şarj 11,99 ₺/kWh (standart DC tarifesi en fazla 14,49 ₺/kWh).",
    "İndirim yalnız listedeki lokasyonlarda ve DC soketlerde geçerlidir; bu istasyon listede.",
@@ -872,7 +872,7 @@
   "per": "26 Aralık 2026 – 3 Ocak 2027",
   "ch": "Otomatik · indirimli fiyat ekranda görünür",
   "until": "2027-01-03",
-  "checked": "1 Oca 2027",
+  "checked": "2 Oca 2027",
   "terms": [
    "26 Aralık 2026 00:00 – 3 Ocak 2027 23:59 arasında tüm Otowatt DC şarj istasyonlarında fiyat 10,99 TL/kWh (normal DC tarifesi 13,99 TL/kWh).",
    "Kod veya kayıt gerekmez; güncel tarife şarjdan önce Otowatt sitesinde ve uygulamasında görünür.",
@@ -898,7 +898,7 @@
   "per": "29 Aralık 2026 – 3 Ocak 2027",
   "ch": "Ovolt uygulaması › Kupon ve İndirimler › 'ovolt27' kodunu tanımla, şarjdan önce kuponu seç",
   "until": "2027-01-03",
-  "checked": "1 Oca 2027",
+  "checked": "2 Oca 2027",
   "terms": [
    "29 Aralık 2026 – 3 Ocak 2027 (dahil) arasında Ovolt uygulamasıyla tek seferde 400 TL ve üzeri her şarjda 50 TL Voltpuan; aynı şarjın ödemesinde toplam bedelden düşülür.",
    "Şarjı başlatmadan önce 'ovolt27' kodunu 'Kupon ve İndirimler' alanına tanımlayıp kuponu seçmek gerekir; sonradan girilen kod geriye dönük uygulanmaz.",
@@ -979,7 +979,7 @@
   "per": "1–31 Ocak 2027",
   "ch": "Otomatik · resmi sayfada ayrıca katılım adımı yazmıyor",
   "until": "2027-01-31",
-  "checked": "1 Oca 2027",
+  "checked": "2 Oca 2027",
   "tek": true,
   "terms": [
    "Kuveyt Türk bireysel kredi kartları, 1-31 Ocak 2027 tarihleri arasında elektrikli araç şarj istasyonlarından yapacağınız 300 TL ve üzeri harcamalarınızda %10, toplamda 750 TL indirim kazandırıyor.",
@@ -1007,7 +1007,7 @@
   "per": "1–31 Ocak 2027",
   "ch": "BonusFlaş › HEMEN KATIL (ilk harcamadan önce)",
   "until": "2027-01-31",
-  "checked": "1 Oca 2027",
+  "checked": "2 Oca 2027",
   "terms": [
    "İlk harcamadan önce, BonusFlaş'tan \"HEMEN KATIL\"ın tıklanması gerekmektedir.",
    "Shell Recharge mobil uygulamasında tek seferde gerçekleştirilen, 600 TL ve üzeri harcamaya %50 bonus verilecektir.",
@@ -1043,7 +1043,7 @@
   "per": "1–31 Ocak 2027",
   "ch": "BonusFlaş › HEMEN KATIL (ilk harcamadan önce)",
   "until": "2027-01-31",
-  "checked": "1 Oca 2027",
+  "checked": "2 Oca 2027",
   "terms": [
    "İlk harcamadan önce, BonusFlaş'tan \"HEMEN KATIL\"ın tıklanması gerekmektedir.",
    "Ovolt'ta tek seferde gerçekleştirilen, 350 TL ve üzeri harcamaya 75 TL bonus verilecektir.",
@@ -1078,7 +1078,7 @@
   "per": "21 Aralık 2026 – 21 Ocak 2027",
   "ch": "Aksa Şarj uygulaması › Şarj Başlat › Kampanya Seç (şarjdan önce veya şarj sırasında)",
   "until": "2027-01-21",
-  "checked": "1 Oca 2027",
+  "checked": "2 Oca 2027",
   "ids": [
    "ŞRJ/23530"
   ],
